@@ -525,7 +525,9 @@
 "https://forklog.com/news/svyazannyj-s-trampom-token-wlfi-obvalilsya-bolee-chem-na-50",
 "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://ru.beincrypto.com/deficzit-pamyati-dlya-ii-prodlitsya-do-2028-goda/",
-"https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking"
+"https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
+"https://ru.beincrypto.com/pochemu-osnovatel-binance-chto-chasto-menyaet-smartfony/",
+"https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization"
 ],
 "recent_titles": [
 "Криптосообщество возмутил сериал Netflix о крахе FTX и роли Binance",
@@ -578,9 +580,10 @@
 "Связанный с Трампом токен WLFI обвалился более чем на 50%",
 "Джастин Сан призывает исключить из листинга токен WLFI, связанный с семьей Трампа",
 "Дефицит памяти и дорогие чипы: ИИ-бум продлится минимум до 2028 года",
-"Банк Японии изучает возможность внедрения стейблкоинов и токенизированных финансовых инструментов в традиционную банковскую систему"
+"Банк Японии изучает возможность внедрения стейблкоинов и токенизированных финансовых инструментов в традиционную банковскую систему",
+"Центральный банк Латвии отказывается от планов по созданию резервов в биткоинах и занимает осторожную позицию в отношении токенизации"
 ],
-"last_source": "Decrypt",
+"last_source": "CoinDesk",
 "posted": [
 {
 "title": "FCC разрешила SpaceX создать ИИ-дата-центры в космосе",
@@ -742,6 +745,13 @@
 "source": "Decrypt",
 "link": "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
 "ts": 1795887246
+},
+{
+"title": "Центральный банк Латвии отказывается от планов по созданию резервов в биткоинах и занимает осторожную позицию в отношении токенизации",
+"summary": "",
+"source": "CoinDesk",
+"link": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
+"ts": 1795894895
 }
 ]
 }
