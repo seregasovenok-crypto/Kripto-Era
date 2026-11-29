@@ -527,7 +527,31 @@
 "https://ru.beincrypto.com/deficzit-pamyati-dlya-ii-prodlitsya-do-2028-goda/",
 "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
 "https://ru.beincrypto.com/pochemu-osnovatel-binance-chto-chasto-menyaet-smartfony/",
-"https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization"
+"https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
+"https://forklog.com/exclusive/cz-nyneshnij-medvezhij-rynok-luchshe-lyubogo-drugogo-medvezhego-rynka",
+"https://forklog.com/news/v-politsii-tailanda-predlozhili-sozdat-mezhdunarodnyj-standart-zamorozki-kriptoaktivov",
+"https://forklog.com/news/ai/goldman-sachs-uvidel-risk-pereotsenki-aktsij-unitree-na-48",
+"https://forklog.com/bloomberg-sap-rassmatrivaet-sokrashhenie-ne-menee-10-000-sotrudnikov-na-fone-razvitiya-ii",
+"https://forklog.com/news/na-bbw-rasskazali-ob-ispolzovanii-ii-vo-vremya-vzloma-binance",
+"https://forklog.com/news/ai/etsb-zayavil-o-sopostavimom-s-ssha-urovne-ispolzovaniya-ii-evropejskimi-rabotnikami",
+"https://forklog.com/v-niderlandah-potrebovali-zapretit-prodazhi-umnyh-ochkov-meta",
+"https://forklog.com/razrabotchiki-solana-prizvali-srochno-obnovit-po-uzlov-seti",
+"https://forklog.com/news/kakie-trebovaniya-k-kriptorynku-vveli-ukraina-rossiya-i-ssha",
+"https://forklog.com/v-malajzii-zapustyat-pervyj-v-mire-shariatskij-spotovyj-bitkoin-etf",
+"https://forklog.com/cryptorium/chto-takoe-postkvantovye-sertifikaty",
+"https://forklog.com/news/ai/openai-obvinila-apple-v-krazhe-kommercheskih-tajn-i-davlenii-na-postavshhikov",
+"https://bits.media/token-trampa-wlfi-upal-na-55-a-steyblkoin-usd1-teryal-privyazku-k-dollaru/",
+"https://bits.media/chanpen-chzhao-nazval-60-000-za-bitkoin-khoroshey-tsenoy/",
+"https://ru.beincrypto.com/sap-sokrashenie-10000-sotrudnikov-restrukturizaciya-i-ispolzovanie-ai/",
+"https://ru.beincrypto.com/bitkoin-idet-za-zolotom-metally-podali-signal-k-otskoku/",
+"https://ru.beincrypto.com/justin-sun-ftx-rescue-late/",
+"https://ru.beincrypto.com/solo-majner-dvazhdy-za-7-nedel-dobyl-blok-bitkoina/",
+"https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
+"https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
+"https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
+"https://cointelegraph.com/news/asean3-agrees-on-initiative-to-explore-crypto-payments-cooperation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://decrypt.co/384126/russia-pigeons-icyborg-drones-you-can-now-hire-them",
+"https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter"
 ],
 "recent_titles": [
 "Криптосообщество возмутил сериал Netflix о крахе FTX и роли Binance",
@@ -581,9 +605,10 @@
 "Джастин Сан призывает исключить из листинга токен WLFI, связанный с семьей Трампа",
 "Дефицит памяти и дорогие чипы: ИИ-бум продлится минимум до 2028 года",
 "Банк Японии изучает возможность внедрения стейблкоинов и токенизированных финансовых инструментов в традиционную банковскую систему",
-"Центральный банк Латвии отказывается от планов по созданию резервов в биткоинах и занимает осторожную позицию в отношении токенизации"
+"Центральный банк Латвии отказывается от планов по созданию резервов в биткоинах и занимает осторожную позицию в отношении токенизации",
+"Использование ИИ стремительно растет, но расходы застопорились. Вот что это значит"
 ],
-"last_source": "CoinDesk",
+"last_source": "Decrypt",
 "posted": [
 {
 "title": "FCC разрешила SpaceX создать ИИ-дата-центры в космосе",
@@ -752,6 +777,13 @@
 "source": "CoinDesk",
 "link": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
 "ts": 1795894895
+},
+{
+"title": "Использование ИИ стремительно растет, но расходы застопорились. Вот что это значит",
+"summary": "В этом году использование платных токенов ИИ на платформе OpenRouter резко возросло на фоне падения цен, однако с октября расходы практически не увеличились, что ставит под сомнение ключевое предположение, лежащее в основе бума инвестиций в инфраструктуру ИИ.",
+"source": "Decrypt",
+"link": "https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter",
+"ts": 1795931271
 }
 ]
 }
