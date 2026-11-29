@@ -556,7 +556,8 @@
 "https://forklog.com/news/v-cryptoquant-nazvali-rost-predlozheniya-usdt-usloviem-ustojchivogo-vosstanovleniya-bitkoina",
 "https://cointelegraph.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://forklog.com/news/ai/v-yaponii-uchastilis-krazhi-medi-s-sintoistskih-hramov-na-fone-ii-buma",
-"https://ru.beincrypto.com/binance-asia-bhutan-gelephu-central-bank/"
+"https://ru.beincrypto.com/binance-asia-bhutan-gelephu-central-bank/",
+"https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion"
 ],
 "recent_titles": [
 "Криптосообщество возмутил сериал Netflix о крахе FTX и роли Binance",
@@ -616,17 +617,11 @@
 "В CryptoQuant назвали рост предложения USDT условием устойчивого восстановления биткоина",
 "Агенты с ИИ уже могут переводить деньги — кто несет ответственность, когда они ошибаются?",
 "В Японии участились кражи меди с синтоистских храмов на фоне ИИ-бума",
-"Binance выбрала для азиатского хаба Бутан вместо Сингапура и Гонконга"
+"Binance выбрала для азиатского хаба Бутан вместо Сингапура и Гонконга",
+"ETF на биткоин побили месячный рекорд оттока средств, составивший в ноябре 5,5 млрд долларов США"
 ],
-"last_source": "BeInCrypto",
+"last_source": "Decrypt",
 "posted": [
-{
-"title": "FCC разрешила SpaceX создать ИИ-дата-центры в космосе",
-"summary": "Федеральная комиссия по связи США (FCC) одобрила план SpaceX по созданию орбитальной сети дата-центров. Компания сможет развернуть до миллиона спутников с вычислительными мощностями для ИИ. Они будут работать на солнечной энергии и обмениваться данными по лазерной связи. SpaceX должна начать…",
-"source": "ForkLog",
-"link": "https://forklog.com/fcc-razreshila-spacex-sozdat-ii-data-tsentry-v-kosmose",
-"ts": 1795672169
-},
 {
 "title": "В пятницу истекает срок действия опционов на биткоин на сумму 7 миллиардов долларов, и самые крупные ставки сильно отличаются от октябрьских",
 "summary": "",
@@ -829,6 +824,13 @@
 "source": "BeInCrypto",
 "link": "https://ru.beincrypto.com/binance-asia-bhutan-gelephu-central-bank/",
 "ts": 1795966393
+},
+{
+"title": "ETF на биткоин побили месячный рекорд оттока средств, составивший в ноябре 5,5 млрд долларов США",
+"summary": "В ноябре спотовые биткоин-ETF в США потеряли около 5,5 млрд долларов, что превысило июньский рекорд в 4,51 млрд долларов, после восьмого дня подряд оттока средств в пятницу.",
+"source": "Decrypt",
+"link": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
+"ts": 1795973640
 }
 ]
 }
