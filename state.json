@@ -554,7 +554,8 @@
 "https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter",
 "https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://forklog.com/news/v-cryptoquant-nazvali-rost-predlozheniya-usdt-usloviem-ustojchivogo-vosstanovleniya-bitkoina",
-"https://cointelegraph.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+"https://cointelegraph.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://forklog.com/news/ai/v-yaponii-uchastilis-krazhi-medi-s-sintoistskih-hramov-na-fone-ii-buma"
 ],
 "recent_titles": [
 "Криптосообщество возмутил сериал Netflix о крахе FTX и роли Binance",
@@ -612,9 +613,10 @@
 "Использование ИИ стремительно растет, но расходы застопорились. Вот что это значит",
 "Маск заявляет, что Google заинтересована в аренде дополнительных вычислительных мощностей у SpaceX",
 "В CryptoQuant назвали рост предложения USDT условием устойчивого восстановления биткоина",
-"Агенты с ИИ уже могут переводить деньги — кто несет ответственность, когда они ошибаются?"
+"Агенты с ИИ уже могут переводить деньги — кто несет ответственность, когда они ошибаются?",
+"В Японии участились кражи меди с синтоистских храмов на фоне ИИ-бума"
 ],
-"last_source": "Cointelegraph",
+"last_source": "ForkLog",
 "posted": [
 {
 "title": "FCC разрешила SpaceX создать ИИ-дата-центры в космосе",
@@ -811,6 +813,13 @@
 "source": "Cointelegraph",
 "link": "https://cointelegraph.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "ts": 1795952492
+},
+{
+"title": "В Японии участились кражи меди с синтоистских храмов на фоне ИИ-бума",
+"summary": "В Японии участились кражи медной кровли с синтоистских храмов. Металл подорожал из-за бума искусственного интеллекта и строительства дата-центров, поэтому часть святилищ отказалась от традиционной меди в пользу нержавеющей стали, пишет Financial Times (FT).",
+"source": "ForkLog",
+"link": "https://forklog.com/news/ai/v-yaponii-uchastilis-krazhi-medi-s-sintoistskih-hramov-na-fone-ii-buma",
+"ts": 1795960599
 }
 ]
 }
