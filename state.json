@@ -557,7 +557,10 @@
 "https://cointelegraph.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://forklog.com/news/ai/v-yaponii-uchastilis-krazhi-medi-s-sintoistskih-hramov-na-fone-ii-buma",
 "https://ru.beincrypto.com/binance-asia-bhutan-gelephu-central-bank/",
-"https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion"
+"https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
+"https://bits.media/odin-klyuch-na-vsekh-kak-rabotaet-threshold-signature-scheme/",
+"https://ru.beincrypto.com/okx-ceo-oproverg-rasskaz-o-vzlome-na-2-milliarda/",
+"https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption"
 ],
 "recent_titles": [
 "Криптосообщество возмутил сериал Netflix о крахе FTX и роли Binance",
@@ -618,17 +621,11 @@
 "Агенты с ИИ уже могут переводить деньги — кто несет ответственность, когда они ошибаются?",
 "В Японии участились кражи меди с синтоистских храмов на фоне ИИ-бума",
 "Binance выбрала для азиатского хаба Бутан вместо Сингапура и Гонконга",
-"ETF на биткоин побили месячный рекорд оттока средств, составивший в ноябре 5,5 млрд долларов США"
+"ETF на биткоин побили месячный рекорд оттока средств, составивший в ноябре 5,5 млрд долларов США",
+"Ведущие криптографы создают экспертную группу на фоне слухов о прорывах ИИ в области шифрования"
 ],
-"last_source": "Decrypt",
+"last_source": "CoinDesk",
 "posted": [
-{
-"title": "В пятницу истекает срок действия опционов на биткоин на сумму 7 миллиардов долларов, и самые крупные ставки сильно отличаются от октябрьских",
-"summary": "",
-"source": "CoinDesk",
-"link": "https://www.coindesk.com/markets/2026/11/26/usd7-billion-of-bitcoin-options-expire-friday-and-the-biggest-bets-look-starkly-different-from-october",
-"ts": 1795681395
-},
 {
 "title": "Отток средств из биткоин-ETF в ноябре превысил 5 млрд долларов, а Morgan Stanley пошел против тренда",
 "summary": "По состоянию на среду фонд Morgan Stanley Bitcoin Trust привлек 114,1 млн $ чистого ежемесячного притока, в то время как отток из спотовых биткоин-ETF в США достиг 5,39 млрд $.",
@@ -831,6 +828,13 @@
 "source": "Decrypt",
 "link": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
 "ts": 1795973640
+},
+{
+"title": "Ведущие криптографы создают экспертную группу на фоне слухов о прорывах ИИ в области шифрования",
+"summary": "",
+"source": "CoinDesk",
+"link": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
+"ts": 1795981392
 }
 ]
 }
