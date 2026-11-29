@@ -551,7 +551,8 @@
 "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
 "https://cointelegraph.com/news/asean3-agrees-on-initiative-to-explore-crypto-payments-cooperation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://decrypt.co/384126/russia-pigeons-icyborg-drones-you-can-now-hire-them",
-"https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter"
+"https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter",
+"https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ],
 "recent_titles": [
 "Криптосообщество возмутил сериал Netflix о крахе FTX и роли Binance",
@@ -606,9 +607,10 @@
 "Дефицит памяти и дорогие чипы: ИИ-бум продлится минимум до 2028 года",
 "Банк Японии изучает возможность внедрения стейблкоинов и токенизированных финансовых инструментов в традиционную банковскую систему",
 "Центральный банк Латвии отказывается от планов по созданию резервов в биткоинах и занимает осторожную позицию в отношении токенизации",
-"Использование ИИ стремительно растет, но расходы застопорились. Вот что это значит"
+"Использование ИИ стремительно растет, но расходы застопорились. Вот что это значит",
+"Маск заявляет, что Google заинтересована в аренде дополнительных вычислительных мощностей у SpaceX"
 ],
-"last_source": "Decrypt",
+"last_source": "Cointelegraph",
 "posted": [
 {
 "title": "FCC разрешила SpaceX создать ИИ-дата-центры в космосе",
@@ -784,6 +786,13 @@
 "source": "Decrypt",
 "link": "https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter",
 "ts": 1795931271
+},
+{
+"title": "Маск заявляет, что Google заинтересована в аренде дополнительных вычислительных мощностей у SpaceX",
+"summary": "С ростом числа компаний, занимающихся искусственным интеллектом, увеличился спрос, что привело к масштабным инвестициям в центры обработки данных.",
+"source": "Cointelegraph",
+"link": "https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"ts": 1795939525
 }
 ]
 }
