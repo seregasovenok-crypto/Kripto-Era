@@ -555,7 +555,8 @@
 "https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://forklog.com/news/v-cryptoquant-nazvali-rost-predlozheniya-usdt-usloviem-ustojchivogo-vosstanovleniya-bitkoina",
 "https://cointelegraph.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://forklog.com/news/ai/v-yaponii-uchastilis-krazhi-medi-s-sintoistskih-hramov-na-fone-ii-buma"
+"https://forklog.com/news/ai/v-yaponii-uchastilis-krazhi-medi-s-sintoistskih-hramov-na-fone-ii-buma",
+"https://ru.beincrypto.com/binance-asia-bhutan-gelephu-central-bank/"
 ],
 "recent_titles": [
 "Криптосообщество возмутил сериал Netflix о крахе FTX и роли Binance",
@@ -614,9 +615,10 @@
 "Маск заявляет, что Google заинтересована в аренде дополнительных вычислительных мощностей у SpaceX",
 "В CryptoQuant назвали рост предложения USDT условием устойчивого восстановления биткоина",
 "Агенты с ИИ уже могут переводить деньги — кто несет ответственность, когда они ошибаются?",
-"В Японии участились кражи меди с синтоистских храмов на фоне ИИ-бума"
+"В Японии участились кражи меди с синтоистских храмов на фоне ИИ-бума",
+"Binance выбрала для азиатского хаба Бутан вместо Сингапура и Гонконга"
 ],
-"last_source": "ForkLog",
+"last_source": "BeInCrypto",
 "posted": [
 {
 "title": "FCC разрешила SpaceX создать ИИ-дата-центры в космосе",
@@ -820,6 +822,13 @@
 "source": "ForkLog",
 "link": "https://forklog.com/news/ai/v-yaponii-uchastilis-krazhi-medi-s-sintoistskih-hramov-na-fone-ii-buma",
 "ts": 1795960599
+},
+{
+"title": "Binance выбрала для азиатского хаба Бутан вместо Сингапура и Гонконга",
+"summary": "Binance получила предварительное одобрение в Бутане от центрального банка, который работает всего 26 дней. Вот что разрешено и что запрещено.",
+"source": "BeInCrypto",
+"link": "https://ru.beincrypto.com/binance-asia-bhutan-gelephu-central-bank/",
+"ts": 1795966393
 }
 ]
 }
