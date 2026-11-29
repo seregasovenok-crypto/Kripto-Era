@@ -552,7 +552,8 @@
 "https://cointelegraph.com/news/asean3-agrees-on-initiative-to-explore-crypto-payments-cooperation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://decrypt.co/384126/russia-pigeons-icyborg-drones-you-can-now-hire-them",
 "https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter",
-"https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+"https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://forklog.com/news/v-cryptoquant-nazvali-rost-predlozheniya-usdt-usloviem-ustojchivogo-vosstanovleniya-bitkoina"
 ],
 "recent_titles": [
 "Криптосообщество возмутил сериал Netflix о крахе FTX и роли Binance",
@@ -608,9 +609,10 @@
 "Банк Японии изучает возможность внедрения стейблкоинов и токенизированных финансовых инструментов в традиционную банковскую систему",
 "Центральный банк Латвии отказывается от планов по созданию резервов в биткоинах и занимает осторожную позицию в отношении токенизации",
 "Использование ИИ стремительно растет, но расходы застопорились. Вот что это значит",
-"Маск заявляет, что Google заинтересована в аренде дополнительных вычислительных мощностей у SpaceX"
+"Маск заявляет, что Google заинтересована в аренде дополнительных вычислительных мощностей у SpaceX",
+"В CryptoQuant назвали рост предложения USDT условием устойчивого восстановления биткоина"
 ],
-"last_source": "Cointelegraph",
+"last_source": "ForkLog",
 "posted": [
 {
 "title": "FCC разрешила SpaceX создать ИИ-дата-центры в космосе",
@@ -793,6 +795,13 @@
 "source": "Cointelegraph",
 "link": "https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "ts": 1795939525
+},
+{
+"title": "В CryptoQuant назвали рост предложения USDT условием устойчивого восстановления биткоина",
+"summary": "Устойчивое восстановление котировок первой криптовалюты возможно только при возобновлении роста предложения USDT. К такому выводу пришли аналитики CryptoQuant.",
+"source": "ForkLog",
+"link": "https://forklog.com/news/v-cryptoquant-nazvali-rost-predlozheniya-usdt-usloviem-ustojchivogo-vosstanovleniya-bitkoina",
+"ts": 1795945462
 }
 ]
 }
