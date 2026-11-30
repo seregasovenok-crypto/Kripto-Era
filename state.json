@@ -577,10 +577,10 @@
 "https://cointelegraph.com/news/crypto-atm-kiosks-face-potential-january-deadline-in-massachusetts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://decrypt.co/resources/what-is-qwen-guide-alibaba-ai-model-family",
-"https://ru.beincrypto.com/pavel-durov-ispaniya-gdpr-rassledovanie-telegram/"
+"https://ru.beincrypto.com/pavel-durov-ispaniya-gdpr-rassledovanie-telegram/",
+"https://forklog.com/ryad-rossijskih-brokerov-otlozhil-zapusk-torgov-usdt-iz-za-nds"
 ],
 "recent_titles": [
-"Итоги недели: тест биткоином $56 000 и рекордное IPO Anthropic на $81,3 млрд",
 "Золото падает вместе с акциями и идет к худшему году с 2013-го",
 "Подробнее о предстоящих слушаниях по надзору: State of Crypto",
 "Редкую карточку Pokémon продали за $630 000 — вдвое дороже прошлого рекорда",
@@ -639,17 +639,11 @@
 "Binance выбрала для азиатского хаба Бутан вместо Сингапура и Гонконга",
 "ETF на биткоин побили месячный рекорд оттока средств, составивший в ноябре 5,5 млрд долларов США",
 "Ведущие криптографы создают экспертную группу на фоне слухов о прорывах ИИ в области шифрования",
-"Испания проверяет Telegram из-за рассылки о новых правилах для соцсетей"
+"Испания проверяет Telegram из-за рассылки о новых правилах для соцсетей",
+"Ряд российских брокеров отложил запуск торгов USDT из-за НДС"
 ],
-"last_source": "BeInCrypto",
+"last_source": "ForkLog",
 "posted": [
-{
-"title": "Galaxy пересмотрела прогноз по биткоину и назвала ключевым уровень $58 525",
-"summary": "Глава исследовательского отдела Galaxy Алекс Торн отозвал октябрьский вывод о том, что медвежья фаза первой криптовалюты завершилась в июне. По его оценке, спад «весьма вероятно» не закончился, а дневное закрытие ниже $58 525 эксперт предложил считать сигналом к дальнейшему снижению.",
-"source": "ForkLog",
-"link": "https://forklog.com/news/galaxy-peresmotrela-prognoz-po-bitkoinu-i-nazvala-klyuchevym-uroven-58-525",
-"ts": 1795693753
-},
 {
 "title": "Испания наделила подразделение по борьбе с отмыванием денег полномочиями замораживать криптосчета без решения суда",
 "summary": "",
@@ -852,6 +846,13 @@
 "source": "BeInCrypto",
 "link": "https://ru.beincrypto.com/pavel-durov-ispaniya-gdpr-rassledovanie-telegram/",
 "ts": 1796018377
+},
+{
+"title": "Ряд российских брокеров отложил запуск торгов USDT из-за НДС",
+"summary": "«Т-Инвестиции», ВТБ и «Риком-Траст» не откроют клиентам доступ к USDT на старте биржевых криптоторгов 1 декабря, выяснили «РБК Инвестиции». Сделки со стейблкоином облагаются НДС 22%. Освобождение от налога распространяется на цифровые валюты, такие как биткоин и Ethereum, а USDT относится к…",
+"source": "ForkLog",
+"link": "https://forklog.com/ryad-rossijskih-brokerov-otlozhil-zapusk-torgov-usdt-iz-za-nds",
+"ts": 1796027468
 }
 ]
 }
