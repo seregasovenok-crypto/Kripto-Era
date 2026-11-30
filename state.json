@@ -590,10 +590,14 @@
 "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger",
 "https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks",
 "https://cointelegraph.com/news/buda-says-hacker-accessed-190k-customers-data-by-guessing-password?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://decrypt.co/384260/tom-lee-bitmine-ethereum-fears-encryption-may-be-cracked"
+"https://decrypt.co/384260/tom-lee-bitmine-ethereum-fears-encryption-may-be-cracked",
+"https://bits.media/v-rossii-brokery-otkazyvayutsya-zapuskat-torgi-usdt-iz-za-nds/",
+"https://bits.media/byvshiy-top-menedzher-laboratorii-kasperskogo-okazalsya-odnim-iz-glavnykh-aktsionerov-tether-/",
+"https://bits.media/neizvestnyy-pokhitil-5-71-mln-u-protokola-pots-money/",
+"https://bits.media/dzhastin-san-prizval-kriptobirzhi-provesti-delisting-tokenov-trampa/",
+"https://bits.media/v-rossii-nekotorym-inostrantsam-zapretili-pokupku-kriptovalyuty/"
 ],
 "recent_titles": [
-"Япония усилит налоговые проверки в сфере криптовалют после выявления скрытых доходов на сумму 24,5 млн $",
 "ИИ-агенты взялись за задачу тысячелетия с премией в $1 млн",
 "Майнеры нашли блок BTC, который подошел бы при сложности в 12 598 раз выше",
 "Куомо заявляет, что конкуренты призывали компании отказаться от токенизированных акций OKXICE",
@@ -652,17 +656,11 @@
 "Отстающие правительства рискуют стать «частью угрозы» в сфере криптопреступности: RUSI",
 "Bitmine докупила 7640 ETH",
 "ЦБ пообещал убрать НДС на USDT, но замедлить переводы",
-"Компания Bitmine Тома Ли добавляет 12,5 млн $ в Ethereum, ссылаясь на опасения, что шифрование может быть взломано"
+"Компания Bitmine Тома Ли добавляет 12,5 млн $ в Ethereum, ссылаясь на опасения, что шифрование может быть взломано",
+"В России иностранцам из десятков стран запретили покупку криптовалют"
 ],
-"last_source": "Decrypt",
+"last_source": "Bits.media",
 "posted": [
-{
-"title": "ESMA планирует пересмотреть реестр криптоактивов ЕС в рамках MiCA в 2027 году",
-"summary": "Новый реестр MiCA, созданный ESMA, заменит ручную отчетность и внедрит автоматизированные проверки данных, а также историю версий для криптографических технико-экономических обоснований.",
-"source": "Cointelegraph",
-"link": "https://cointelegraph.com/news/esma-overhaul-eu-mica-crypto-register-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"ts": 1795767669
-},
 {
 "title": "Биткоин превысил отметку в 61 000 $, поскольку фьючерсы на индекс Nasdaq продолжили рост, начавшийся в среду",
 "summary": "",
@@ -865,6 +863,13 @@
 "source": "Decrypt",
 "link": "https://decrypt.co/384260/tom-lee-bitmine-ethereum-fears-encryption-may-be-cracked",
 "ts": 1796061265
+},
+{
+"title": "В России иностранцам из десятков стран запретили покупку криптовалют",
+"summary": "Банк России запретил покупку криптовалюты и передачу цифровых прав за рубеж для иностранцев из так называемых недружественных стран. Запрет формально действует до июня, то есть почти до вступления в силу уголовного наказания за нелегальный оборот криптоактивов.",
+"source": "Bits.media",
+"link": "https://bits.media/v-rossii-nekotorym-inostrantsam-zapretili-pokupku-kriptovalyuty/",
+"ts": 1796068665
 }
 ]
 }
