@@ -578,10 +578,10 @@
 "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://decrypt.co/resources/what-is-qwen-guide-alibaba-ai-model-family",
 "https://ru.beincrypto.com/pavel-durov-ispaniya-gdpr-rassledovanie-telegram/",
-"https://forklog.com/ryad-rossijskih-brokerov-otlozhil-zapusk-torgov-usdt-iz-za-nds"
+"https://forklog.com/ryad-rossijskih-brokerov-otlozhil-zapusk-torgov-usdt-iz-za-nds",
+"https://ru.beincrypto.com/kriptografiya-eksperty-podgotovka-k-shifrovaniyu-krizisa-cirg/"
 ],
 "recent_titles": [
-"Золото падает вместе с акциями и идет к худшему году с 2013-го",
 "Подробнее о предстоящих слушаниях по надзору: State of Crypto",
 "Редкую карточку Pokémon продали за $630 000 — вдвое дороже прошлого рекорда",
 "ETF на биткоин потеряли 1,8 млрд $ в результате третьего по величине недельного оттока средств",
@@ -640,17 +640,11 @@
 "ETF на биткоин побили месячный рекорд оттока средств, составивший в ноябре 5,5 млрд долларов США",
 "Ведущие криптографы создают экспертную группу на фоне слухов о прорывах ИИ в области шифрования",
 "Испания проверяет Telegram из-за рассылки о новых правилах для соцсетей",
-"Ряд российских брокеров отложил запуск торгов USDT из-за НДС"
+"Ряд российских брокеров отложил запуск торгов USDT из-за НДС",
+"Криптографы создали группу на случай взлома шифрования"
 ],
-"last_source": "ForkLog",
+"last_source": "BeInCrypto",
 "posted": [
-{
-"title": "Испания наделила подразделение по борьбе с отмыванием денег полномочиями замораживать криптосчета без решения суда",
-"summary": "",
-"source": "CoinDesk",
-"link": "https://www.coindesk.com/business/2026/11/26/spain-gives-anti-laundering-unit-power-to-freeze-crypto-accounts-without-a-judge",
-"ts": 1795702161
-},
 {
 "title": "Neuralink получила разрешение FDA на ключевые испытания мозгового импланта",
 "summary": "Компания Neuralink получила одобрение Управления по санитарному надзору за качеством пищевых продуктов и медикаментов США (FDA) на запуск ключевого клинического исследования LINK. Оно станет первым в стране испытанием такого этапа для имплантируемого интерфейса «мозг — компьютер». Исследование…",
@@ -853,6 +847,13 @@
 "source": "ForkLog",
 "link": "https://forklog.com/ryad-rossijskih-brokerov-otlozhil-zapusk-torgov-usdt-iz-za-nds",
 "ts": 1796027468
+},
+{
+"title": "Криптографы создали группу на случай взлома шифрования",
+"summary": "21 ведущий криптограф создали CIRG для реагирования на возможный взлом шифрования на фоне слухов об успехах ИИ. Как это скажется на биткоине.",
+"source": "BeInCrypto",
+"link": "https://ru.beincrypto.com/kriptografiya-eksperty-podgotovka-k-shifrovaniyu-krizisa-cirg/",
+"ts": 1796033254
 }
 ]
 }
