@@ -579,10 +579,13 @@
 "https://decrypt.co/resources/what-is-qwen-guide-alibaba-ai-model-family",
 "https://ru.beincrypto.com/pavel-durov-ispaniya-gdpr-rassledovanie-telegram/",
 "https://forklog.com/ryad-rossijskih-brokerov-otlozhil-zapusk-torgov-usdt-iz-za-nds",
-"https://ru.beincrypto.com/kriptografiya-eksperty-podgotovka-k-shifrovaniyu-krizisa-cirg/"
+"https://ru.beincrypto.com/kriptografiya-eksperty-podgotovka-k-shifrovaniyu-krizisa-cirg/",
+"https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says",
+"https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto",
+"https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://decrypt.co/384239/lagging-governments-risk-becoming-part-of-the-threat-on-crypto-crime-rusi"
 ],
 "recent_titles": [
-"Подробнее о предстоящих слушаниях по надзору: State of Crypto",
 "Редкую карточку Pokémon продали за $630 000 — вдвое дороже прошлого рекорда",
 "ETF на биткоин потеряли 1,8 млрд $ в результате третьего по величине недельного оттока средств",
 "Rotonium представила фотонный квантовый компьютер, работающий при комнатной температуре",
@@ -641,17 +644,11 @@
 "Ведущие криптографы создают экспертную группу на фоне слухов о прорывах ИИ в области шифрования",
 "Испания проверяет Telegram из-за рассылки о новых правилах для соцсетей",
 "Ряд российских брокеров отложил запуск торгов USDT из-за НДС",
-"Криптографы создали группу на случай взлома шифрования"
+"Криптографы создали группу на случай взлома шифрования",
+"Отстающие правительства рискуют стать «частью угрозы» в сфере криптопреступности: RUSI"
 ],
-"last_source": "BeInCrypto",
+"last_source": "Decrypt",
 "posted": [
-{
-"title": "Neuralink получила разрешение FDA на ключевые испытания мозгового импланта",
-"summary": "Компания Neuralink получила одобрение Управления по санитарному надзору за качеством пищевых продуктов и медикаментов США (FDA) на запуск ключевого клинического исследования LINK. Оно станет первым в стране испытанием такого этапа для имплантируемого интерфейса «мозг — компьютер». Исследование…",
-"source": "ForkLog",
-"link": "https://forklog.com/neuralink-poluchila-razreshenie-fda-na-klyuchevye-ispytaniya-mozgovogo-implanta",
-"ts": 1795708238
-},
 {
 "title": "Криптовалюты начеку: «ястребиная» позиция ФРС грозит «обвалом» в декабре",
 "summary": "Экономист Робин Брукс предупредил о серьезных последствиях для акций, если Федеральная резервная система не даст сигналов о смягчении политики до начала периода информационной тишины перед заседанием Федерального комитета по открытым рынкам (FOMC).",
@@ -854,6 +851,13 @@
 "source": "BeInCrypto",
 "link": "https://ru.beincrypto.com/kriptografiya-eksperty-podgotovka-k-shifrovaniyu-krizisa-cirg/",
 "ts": 1796033254
+},
+{
+"title": "Отстающие правительства рискуют стать «частью угрозы» в сфере криптопреступности: RUSI",
+"summary": "В докладе RUSI содержится предупреждение о том, что наркоторговцы, лица, уклоняющиеся от санкций, и шпионы всё чаще используют одну и ту же криптоинфраструктуру для перемещения денежных средств.",
+"source": "Decrypt",
+"link": "https://decrypt.co/384239/lagging-governments-risk-becoming-part-of-the-threat-on-crypto-crime-rusi",
+"ts": 1796039483
 }
 ]
 }
