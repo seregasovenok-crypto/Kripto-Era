@@ -584,10 +584,11 @@
 "https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto",
 "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://decrypt.co/384239/lagging-governments-risk-becoming-part-of-the-threat-on-crypto-crime-rusi",
-"https://forklog.com/bitmine-dokupila-7640-eth"
+"https://forklog.com/bitmine-dokupila-7640-eth",
+"https://cointelegraph.com/news/spacex-tesla-merger-could-come-as-early-as-year-end-wsj?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://ru.beincrypto.com/nds-na-usdt-otmenyat-a-perevody-za-rubezh-pritormozyat/"
 ],
 "recent_titles": [
-"ETF на биткоин потеряли 1,8 млрд $ в результате третьего по величине недельного оттока средств",
 "Rotonium представила фотонный квантовый компьютер, работающий при комнатной температуре",
 "Япония усилит налоговые проверки в сфере криптовалют после выявления скрытых доходов на сумму 24,5 млн $",
 "ИИ-агенты взялись за задачу тысячелетия с премией в $1 млн",
@@ -646,17 +647,11 @@
 "Ряд российских брокеров отложил запуск торгов USDT из-за НДС",
 "Криптографы создали группу на случай взлома шифрования",
 "Отстающие правительства рискуют стать «частью угрозы» в сфере криптопреступности: RUSI",
-"Bitmine докупила 7640 ETH"
+"Bitmine докупила 7640 ETH",
+"ЦБ пообещал убрать НДС на USDT, но замедлить переводы"
 ],
-"last_source": "ForkLog",
+"last_source": "BeInCrypto",
 "posted": [
-{
-"title": "Исследование: до распродажи акции компаний, связанных с ИИ, демонстрировали признаки пузыря, сравнимые с пузырем доткомов",
-"summary": "Исследование, охватывающее 170 лет финансовой журналистики, показывает, что акции компаний, связанных с ИИ, достигли уровней, сравнимых с пузырем доткомов, однако оценки разнятся.",
-"source": "Decrypt",
-"link": "https://decrypt.co/384066/before-the-sell-off-ai-stocks-showed-dot-com-level-bubble-signals-study",
-"ts": 1795722832
-},
 {
 "title": "Китай, Япония, Южная Корея и АСЕАН создадут рабочую группу по трансграничным платежам в цифровых активах",
 "summary": "Страны АСЕАН, Китай, Япония и Южная Корея договорились создать рабочую группу по трансграничным цифровым платежам и регулированию цифровых активов. Решение приняли заместители министров финансов и глав центробанков на встрече в Киото, следует из заявления сопредседателей.",
@@ -859,6 +854,13 @@
 "source": "ForkLog",
 "link": "https://forklog.com/bitmine-dokupila-7640-eth",
 "ts": 1796048410
+},
+{
+"title": "ЦБ пообещал убрать НДС на USDT, но замедлить переводы",
+"summary": "Банк России накануне запуска биржевых торгов криптовалютами уточнил, как будет работать новый рынок. Налог на USDT обещают убрать, переводы замедлят, а лимит для начинающих инвесторов оказался мягче, чем считалось. Об этом 30 ноября рассказал первый заместитель председателя Центрального банка…",
+"source": "BeInCrypto",
+"link": "https://ru.beincrypto.com/nds-na-usdt-otmenyat-a-perevody-za-rubezh-pritormozyat/",
+"ts": 1796053918
 }
 ]
 }
