@@ -665,10 +665,13 @@
 "https://decrypt.co/384286/bitcoin-researchers-propose-quantum-resistant-signatures",
 "https://www.coindesk.com/policy/2026/12/01/las-vegas-fraudster-gets-12-years-in-prison-for-usd24-million-fake-ai-crypto-mining-scheme",
 "https://cointelegraph.com/news/crypto-exchanges-hold-139b-in-bitcoin-outside-of-cold-storage?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://ru.beincrypto.com/kriptobank-belarus-uait-bank-produkty-dlya-biznesa/"
+"https://ru.beincrypto.com/kriptobank-belarus-uait-bank-produkty-dlya-biznesa/",
+"https://bits.media/mosbirzha-i-spb-birzha-otkryli-torgi-kriptovalyutami/",
+"https://bits.media/grustnyy-kriptonoyabr-chem-obernulsya-mesyats-dlya-aktsiy-kriptokompaniy/",
+"https://www.coindesk.com/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical",
+"https://bits.media/pervyy-den-kriptotorgov-na-rossiyskikh-fondovykh-birzhakh-zavershilsya-bez-sdelok-s-usdt/"
 ],
 "recent_titles": [
-"Биткоин не удержал рост до $64 446 после возвращения главы Nvidia",
 "Z.ai представила ИИ-модель с повторным использованием слоев",
 "Биткоин снова опустился ниже 60 000 $, а золото зафиксировало худший результат за 60 дней с 1980-х годов",
 "Криптоинфлюенсер Ansem подтвердил взлом его Pump Wallet",
@@ -727,17 +730,11 @@
 "Эксперты призвали расширить набор постквантовых алгоритмов",
 "ETH потерял 42% с начала года: ноябрь — второй худший в истории",
 "Мошенник из Лас-Вегаса получил 12 лет тюрьмы за схему майнинга криптовалюты с использованием поддельного ИИ на сумму 24 млн долларов",
-"Криптобанки вместо платежных агентов: что ждет белорусский бизнес"
+"Криптобанки вместо платежных агентов: что ждет белорусский бизнес",
+"Первый день криптоторгов на российских фондовых биржах завершился без сделок с USDT"
 ],
-"last_source": "BeInCrypto",
+"last_source": "Bits.media",
 "posted": [
-{
-"title": "Хакеры взломали облачную систему ВВС США, в которой хранятся данные о противовоздушной обороне и боеприпасах",
-"summary": "В результате взлома системы Cloud One, обнаруженного во время обновления системы, Киберкомандование США провело оценку ущерба, а работа платформы, на которой обрабатываются данные радаров ПВО, информация об отслеживании боеприпасов и данные о личном составе, была нарушена.",
-"source": "Decrypt",
-"link": "https://decrypt.co/384174/us-air-force-hack-cloud-system-air-defense-munitions-data",
-"ts": 1795801529
-},
 {
 "title": "Криптокиты накапливают BTC, несмотря на сокращение подушки прибыли",
 "summary": "Данные CryptoQuant показывают, что киты биткоина нарушают исторические закономерности продаж в четвертом квартале, несмотря на спад на рынке.",
@@ -940,6 +937,13 @@
 "source": "BeInCrypto",
 "link": "https://ru.beincrypto.com/kriptobank-belarus-uait-bank-produkty-dlya-biznesa/",
 "ts": 1796143558
+},
+{
+"title": "Первый день криптоторгов на российских фондовых биржах завершился без сделок с USDT",
+"summary": "Ни одной сделки со стейблкоином USDT не заключили российские инвесторы в день начала госрегулируемых торгов криптовалютами, показывают данные Московской биржи и Санкт-Петербургской биржи.",
+"source": "Bits.media",
+"link": "https://bits.media/pervyy-den-kriptotorgov-na-rossiyskikh-fondovykh-birzhakh-zavershilsya-bez-sdelok-s-usdt/",
+"ts": 1796150773
 }
 ]
 }
