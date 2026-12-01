@@ -663,10 +663,11 @@
 "https://cointelegraph.com/news/anthropic-tests-14-day-speed-limit-on-ai-models-building-successors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://decrypt.co/384286/bitcoin-researchers-propose-quantum-resistant-signatures",
-"https://www.coindesk.com/policy/2026/12/01/las-vegas-fraudster-gets-12-years-in-prison-for-usd24-million-fake-ai-crypto-mining-scheme"
+"https://www.coindesk.com/policy/2026/12/01/las-vegas-fraudster-gets-12-years-in-prison-for-usd24-million-fake-ai-crypto-mining-scheme",
+"https://cointelegraph.com/news/crypto-exchanges-hold-139b-in-bitcoin-outside-of-cold-storage?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://ru.beincrypto.com/kriptobank-belarus-uait-bank-produkty-dlya-biznesa/"
 ],
 "recent_titles": [
-"Воскрешение Иисуса GPU: возвращение Дженсена Хуанга в Nvidia сопровождается парадом мемов",
 "Биткоин не удержал рост до $64 446 после возвращения главы Nvidia",
 "Z.ai представила ИИ-модель с повторным использованием слоев",
 "Биткоин снова опустился ниже 60 000 $, а золото зафиксировало худший результат за 60 дней с 1980-х годов",
@@ -725,17 +726,11 @@
 "В России иностранцам из десятков стран запретили покупку криптовалют",
 "Эксперты призвали расширить набор постквантовых алгоритмов",
 "ETH потерял 42% с начала года: ноябрь — второй худший в истории",
-"Мошенник из Лас-Вегаса получил 12 лет тюрьмы за схему майнинга криптовалюты с использованием поддельного ИИ на сумму 24 млн долларов"
+"Мошенник из Лас-Вегаса получил 12 лет тюрьмы за схему майнинга криптовалюты с использованием поддельного ИИ на сумму 24 млн долларов",
+"Криптобанки вместо платежных агентов: что ждет белорусский бизнес"
 ],
-"last_source": "CoinDesk",
+"last_source": "BeInCrypto",
 "posted": [
-{
-"title": "Сложность майнинга биткоина выросла на 7,61%",
-"summary": "В результате очередного перерасчета на высоте блока 977 760 сложность добычи первой криптовалюты увеличилась на 7,61%, до 145,09 Т. Это второе по величине повышение с начала 2026 года, которое частично нивелировало снижение на 9,13%, зафиксированное 14 ноября. Показатель остается примерно на 7%…",
-"source": "ForkLog",
-"link": "https://forklog.com/slozhnost-majninga-bitkoina-vyrosla-na-7-61",
-"ts": 1795794580
-},
 {
 "title": "Хакеры взломали облачную систему ВВС США, в которой хранятся данные о противовоздушной обороне и боеприпасах",
 "summary": "В результате взлома системы Cloud One, обнаруженного во время обновления системы, Киберкомандование США провело оценку ущерба, а работа платформы, на которой обрабатываются данные радаров ПВО, информация об отслеживании боеприпасов и данные о личном составе, была нарушена.",
@@ -938,6 +933,13 @@
 "source": "CoinDesk",
 "link": "https://www.coindesk.com/policy/2026/12/01/las-vegas-fraudster-gets-12-years-in-prison-for-usd24-million-fake-ai-crypto-mining-scheme",
 "ts": 1796136992
+},
+{
+"title": "Криптобанки вместо платежных агентов: что ждет белорусский бизнес",
+"summary": "В Беларуси формируется новый сегмент — криптобанки. Один из претендентов на этот статус — ЗАО «Уайт Бэнк». В организации рассказали, что готовы предложить экспортерам. Компания заявляет о 10 продуктах для бизнеса — от расчетов по внешнеторговым сделкам до криптогарантий, которые могут стать…",
+"source": "BeInCrypto",
+"link": "https://ru.beincrypto.com/kriptobank-belarus-uait-bank-produkty-dlya-biznesa/",
+"ts": 1796143558
 }
 ]
 }
