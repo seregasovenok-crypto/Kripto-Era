@@ -644,10 +644,22 @@
 "https://decrypt.co/384248/strategy-buys-71-5m-in-bitcoin-as-it-faces-removal-from-msci-stock-indexes",
 "https://decrypt.co/384245/morning-minute-ai-encryption-panic-real-or-fud",
 "https://decrypt.co/384242/coinbase-ceo-says-bitcoin-has-probably-bottomed-as-it-heads-for-worst-month-since-2022",
-"https://forklog.com/news/ai/eksperty-prizvali-rasshirit-nabor-postkvantovyh-algoritmov"
+"https://forklog.com/news/ai/eksperty-prizvali-rasshirit-nabor-postkvantovyh-algoritmov",
+"https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
+"https://www.coindesk.com/business/2026/11/30/ai-shopping-agents-reached-half-of-black-friday-merchants-but-handled-under-1-of-orders",
+"https://cointelegraph.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/galaxy-leads-103m-sky-token-deal-to-repay-sky-co-founders-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/anthropic-plans-announcement-post-quantum-encryption-security-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/xrp-ledgers-tokenized-fund-market-posts-10x-annual-growth-credit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://decrypt.co/384276/ai-chatbot-process-encrypted-prompts-dont-share-your-secrets",
+"https://decrypt.co/384277/jensen-huang-affair-scandal-nvidia-board-could-lose-seats",
+"https://decrypt.co/384274/anthropic-delays-next-ai-models-training-puts-speed-limit-self-improving-ai",
+"https://decrypt.co/384267/bitcoin-worst-month-since-june-2022-price-crashes",
+"https://decrypt.co/384265/ai-system-circumvolve-beat-nation-state-internet-censorship",
+"https://ru.beincrypto.com/kurs-eth-upal-noyabr-2026/"
 ],
 "recent_titles": [
-"Майнеры нашли блок BTC, который подошел бы при сложности в 12 598 раз выше",
 "Куомо заявляет, что конкуренты призывали компании отказаться от токенизированных акций OKXICE",
 "Воскрешение Иисуса GPU: возвращение Дженсена Хуанга в Nvidia сопровождается парадом мемов",
 "Биткоин не удержал рост до $64 446 после возвращения главы Nvidia",
@@ -706,17 +718,11 @@
 "ЦБ пообещал убрать НДС на USDT, но замедлить переводы",
 "Компания Bitmine Тома Ли добавляет 12,5 млн $ в Ethereum, ссылаясь на опасения, что шифрование может быть взломано",
 "В России иностранцам из десятков стран запретили покупку криптовалют",
-"Эксперты призвали расширить набор постквантовых алгоритмов"
+"Эксперты призвали расширить набор постквантовых алгоритмов",
+"ETH потерял 42% с начала года: ноябрь — второй худший в истории"
 ],
-"last_source": "ForkLog",
+"last_source": "BeInCrypto",
 "posted": [
-{
-"title": "Бразильская фондовая биржа B3 выпустит стейблкоин совместно с банками",
-"summary": "Фондовая биржа B3 и шесть финансовых организаций, включая Bradesco, BTG Pactual, Itaú Unibanco и Santander, объединились для разработки привязанного к бразильскому реалу стейблкоина Open BRL. Его планируют использовать для расчетов по операциям с цифровыми активами, включая токенизированные акции…",
-"source": "ForkLog",
-"link": "https://forklog.com/brazilskaya-fondovaya-birzha-b3-vypustit-stejblkoin-sovmestno-s-bankami",
-"ts": 1795779892
-},
 {
 "title": "Что входит в дорожную карту Ethereum: Glamsterdam, Hegotá и многое другое",
 "summary": "С 2022 года Ethereum регулярно выпускает обновления. Давайте посмотрим, как эти изменения соотносятся друг с другом, и что еще предстоит сделать.",
@@ -919,6 +925,13 @@
 "source": "ForkLog",
 "link": "https://forklog.com/news/ai/eksperty-prizvali-rasshirit-nabor-postkvantovyh-algoritmov",
 "ts": 1796108651
+},
+{
+"title": "ETH потерял 42% с начала года: ноябрь — второй худший в истории",
+"summary": "Криптовалюта Ethereum (ETH) завершила ноябрь 2026 года падением на 26,18%. Для держателей монеты это худший месяц года, а для новых покупателей это возможность войти в рынок на четверть дешевле, чем в начале ноября. С начала года курс ETH упал на 42,52%, поэтому инвесторы, купившие монету в январе…",
+"source": "BeInCrypto",
+"link": "https://ru.beincrypto.com/kurs-eth-upal-noyabr-2026/",
+"ts": 1796123467
 }
 ]
 }
