@@ -657,10 +657,15 @@
 "https://decrypt.co/384274/anthropic-delays-next-ai-models-training-puts-speed-limit-self-improving-ai",
 "https://decrypt.co/384267/bitcoin-worst-month-since-june-2022-price-crashes",
 "https://decrypt.co/384265/ai-system-circumvolve-beat-nation-state-internet-censorship",
-"https://ru.beincrypto.com/kurs-eth-upal-noyabr-2026/"
+"https://ru.beincrypto.com/kurs-eth-upal-noyabr-2026/",
+"https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences",
+"https://www.coindesk.com/policy/2026/11/30/u-s-senate-committee-advances-cftc-nominees-to-final-vote",
+"https://cointelegraph.com/news/anthropic-tests-14-day-speed-limit-on-ai-models-building-successors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://decrypt.co/384286/bitcoin-researchers-propose-quantum-resistant-signatures",
+"https://www.coindesk.com/policy/2026/12/01/las-vegas-fraudster-gets-12-years-in-prison-for-usd24-million-fake-ai-crypto-mining-scheme"
 ],
 "recent_titles": [
-"Куомо заявляет, что конкуренты призывали компании отказаться от токенизированных акций OKXICE",
 "Воскрешение Иисуса GPU: возвращение Дженсена Хуанга в Nvidia сопровождается парадом мемов",
 "Биткоин не удержал рост до $64 446 после возвращения главы Nvidia",
 "Z.ai представила ИИ-модель с повторным использованием слоев",
@@ -719,17 +724,11 @@
 "Компания Bitmine Тома Ли добавляет 12,5 млн $ в Ethereum, ссылаясь на опасения, что шифрование может быть взломано",
 "В России иностранцам из десятков стран запретили покупку криптовалют",
 "Эксперты призвали расширить набор постквантовых алгоритмов",
-"ETH потерял 42% с начала года: ноябрь — второй худший в истории"
+"ETH потерял 42% с начала года: ноябрь — второй худший в истории",
+"Мошенник из Лас-Вегаса получил 12 лет тюрьмы за схему майнинга криптовалюты с использованием поддельного ИИ на сумму 24 млн долларов"
 ],
-"last_source": "BeInCrypto",
+"last_source": "CoinDesk",
 "posted": [
-{
-"title": "Что входит в дорожную карту Ethereum: Glamsterdam, Hegotá и многое другое",
-"summary": "С 2022 года Ethereum регулярно выпускает обновления. Давайте посмотрим, как эти изменения соотносятся друг с другом, и что еще предстоит сделать.",
-"source": "Decrypt",
-"link": "https://decrypt.co/resources/whats-on-ethereum-roadmap-glamsterdam-hegota-beyond",
-"ts": 1795788747
-},
 {
 "title": "Сложность майнинга биткоина выросла на 7,61%",
 "summary": "В результате очередного перерасчета на высоте блока 977 760 сложность добычи первой криптовалюты увеличилась на 7,61%, до 145,09 Т. Это второе по величине повышение с начала 2026 года, которое частично нивелировало снижение на 9,13%, зафиксированное 14 ноября. Показатель остается примерно на 7%…",
@@ -932,6 +931,13 @@
 "source": "BeInCrypto",
 "link": "https://ru.beincrypto.com/kurs-eth-upal-noyabr-2026/",
 "ts": 1796123467
+},
+{
+"title": "Мошенник из Лас-Вегаса получил 12 лет тюрьмы за схему майнинга криптовалюты с использованием поддельного ИИ на сумму 24 млн долларов",
+"summary": "",
+"source": "CoinDesk",
+"link": "https://www.coindesk.com/policy/2026/12/01/las-vegas-fraudster-gets-12-years-in-prison-for-usd24-million-fake-ai-crypto-mining-scheme",
+"ts": 1796136992
 }
 ]
 }
