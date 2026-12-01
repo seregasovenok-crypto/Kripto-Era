@@ -669,10 +669,15 @@
 "https://bits.media/mosbirzha-i-spb-birzha-otkryli-torgi-kriptovalyutami/",
 "https://bits.media/grustnyy-kriptonoyabr-chem-obernulsya-mesyats-dlya-aktsiy-kriptokompaniy/",
 "https://www.coindesk.com/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical",
-"https://bits.media/pervyy-den-kriptotorgov-na-rossiyskikh-fondovykh-birzhakh-zavershilsya-bez-sdelok-s-usdt/"
+"https://bits.media/pervyy-den-kriptotorgov-na-rossiyskikh-fondovykh-birzhakh-zavershilsya-bez-sdelok-s-usdt/",
+"https://forklog.com/fbr-zapustilo-kampaniyu-po-protivodejstviyu-kiberatakam-s-primeneniem-ii",
+"https://forklog.com/news/dolya-holodnogo-hraneniya-bitkoinov-na-birzhah-prevysila-90",
+"https://forklog.com/mercado-bitcoin-vozobnovila-torgovlyu-posle-vzloma-na-49-mln",
+"https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/trump-media-borrows-450m-against-bitcoin-signals-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://decrypt.co/384377/binance-executive-moved-money-drug-traffickers-nyt"
 ],
 "recent_titles": [
-"Z.ai представила ИИ-модель с повторным использованием слоев",
 "Биткоин снова опустился ниже 60 000 $, а золото зафиксировало худший результат за 60 дней с 1980-х годов",
 "Криптоинфлюенсер Ansem подтвердил взлом его Pump Wallet",
 "Швейцарский центральный банк, UBS и SIX изучают реестр для токенизированных расчетов",
@@ -731,17 +736,11 @@
 "ETH потерял 42% с начала года: ноябрь — второй худший в истории",
 "Мошенник из Лас-Вегаса получил 12 лет тюрьмы за схему майнинга криптовалюты с использованием поддельного ИИ на сумму 24 млн долларов",
 "Криптобанки вместо платежных агентов: что ждет белорусский бизнес",
-"Первый день криптоторгов на российских фондовых биржах завершился без сделок с USDT"
+"Первый день криптоторгов на российских фондовых биржах завершился без сделок с USDT",
+"Binance более года держала на должности руководителя сотрудника, который переводил деньги, связанные с наркоторговцами: NYT"
 ],
-"last_source": "Bits.media",
+"last_source": "Decrypt",
 "posted": [
-{
-"title": "Криптокиты накапливают BTC, несмотря на сокращение подушки прибыли",
-"summary": "Данные CryptoQuant показывают, что киты биткоина нарушают исторические закономерности продаж в четвертом квартале, несмотря на спад на рынке.",
-"source": "Cointelegraph",
-"link": "https://cointelegraph.com/markets/bitcoin-whales-pile-btc-despite-shrinking-profit-cushion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"ts": 1795808939
-},
 {
 "title": "Квинтиллионы токенов ACE через мост Fusionist, утечка менеджера паролей 1Password и другие события кибербезопасности",
 "summary": "Мы собрали наиболее важные новости из мира кибербезопасности за неделю.",
@@ -944,6 +943,13 @@
 "source": "Bits.media",
 "link": "https://bits.media/pervyy-den-kriptotorgov-na-rossiyskikh-fondovykh-birzhakh-zavershilsya-bez-sdelok-s-usdt/",
 "ts": 1796150773
+},
+{
+"title": "Binance более года держала на должности руководителя сотрудника, который переводил деньги, связанные с наркоторговцами: NYT",
+"summary": "По данным The New York Times, Хосе Давид Роа Сантана совершал сделки на сотни тысяч долларов с пользователями, отправлявшими средства банде «Трен-де-Арагуа», однако Binance продолжала сотрудничать с ним более года после того, как власти США отметили его счет.",
+"source": "Decrypt",
+"link": "https://decrypt.co/384377/binance-executive-moved-money-drug-traffickers-nyt",
+"ts": 1796158566
 }
 ]
 }
