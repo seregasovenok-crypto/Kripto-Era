@@ -744,10 +744,14 @@
 "https://decrypt.co/384406/occ-to-look-into-world-libertys-usd1-depeg-comptroller-tells-congress",
 "https://cointelegraph.com/news/amazon-enters-open-weight-ai-race-with-first-frontier-model-ergo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/warren-buffett-billionaire-investor-dies-at-96?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://cointelegraph.com/features/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+"https://cointelegraph.com/features/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://forklog.com/news/ai/openai-prizvala-ii-razrabotchikov-vyrabotat-obshhie-standarty-dlya-superintellekta",
+"https://forklog.com/aws-nachala-sdavat-v-arendu-nvidia-vera-rubin",
+"https://bits.media/minfin-rossii-otkazyvaetsya-sozdavat-gosrezerv-kriptovalyut/",
+"https://cointelegraph.com/news/new-york-judge-bars-kalshi-from-offering-sports-contracts-to-under-21s?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://decrypt.co/384439/clock-ticking-trump-sec-picks-cement-crypto-rules"
 ],
 "recent_titles": [
-"CertiK научила Интерпол находить похищенную криптовалюту и добиваться ее заморозки",
 "Мем-токен Ansem обвалился после кражи 2,57 млн долларов из кошельков. Bullpen подтверждает факт взлома системы безопасности.",
 "Распродажа биткоина обусловлена низким спросом и принудительной ликвидацией: 21Shares",
 "Венесуэла впервые за годы раскрыла внешний долг — $237,5 млрд, или 242% ВВП",
@@ -806,17 +810,11 @@
 "Binance более года держала на должности руководителя сотрудника, который переводил деньги, связанные с наркоторговцами: NYT",
 "Четыре из девяти индикаторов дна биткоина сработали — цена упала на 50% от максимума",
 "По словам контролера, OCC «проведет проверку» в связи с депегом стейблкоина World Liberty от 1 доллара США.",
-"ЭКСКЛЮЗИВ: Как THORChain возобновил торговлю эфиром после взлома Bybit на 1,5 млрд $"
+"ЭКСКЛЮЗИВ: Как THORChain возобновил торговлю эфиром после взлома Bybit на 1,5 млрд $",
+"Почему время идет для кандидатов Трампа в Комиссию по ценным бумагам и биржам (SEC), которые могут закрепить правила регулирования криптовалют"
 ],
-"last_source": "Cointelegraph",
+"last_source": "Decrypt",
 "posted": [
-{
-"title": "Связанный с Трампом токен WLFI обвалился более чем на 50%",
-"summary": "Нативный токен проекта World Liberty Financial (WLFI), связанного с семьей президента США Дональда Трампа, за сутки потерял более половины стоимости и обновил исторический минимум.",
-"source": "ForkLog",
-"link": "https://forklog.com/news/svyazannyj-s-trampom-token-wlfi-obvalilsya-bolee-chem-na-50",
-"ts": 1795865916
-},
 {
 "title": "Джастин Сан призывает исключить из листинга токен WLFI, связанный с семьей Трампа",
 "summary": "Сан также призвал биржи публиковать предупреждения, ограничивать депозиты и требовать раскрытия информации о том, куда были направлены средства.",
@@ -1019,6 +1017,13 @@
 "source": "Cointelegraph",
 "link": "https://cointelegraph.com/features/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "ts": 1796224105
+},
+{
+"title": "Почему время идет для кандидатов Трампа в Комиссию по ценным бумагам и биржам (SEC), которые могут закрепить правила регулирования криптовалют",
+"summary": "Голосование в комитете продвинуло кандидатов Трампа в Комиссию по ценным бумагам и биржам (SEC) и Комиссию по торговле товарными фьючерсами (CFTC), но полный состав Сената должен утвердить всех четверых до созыва нового Конгресса в январе. В противном случае процесс начнется заново, а органы, регулирующие сферу криптовалют, останутся недоукомплектованными.",
+"source": "Decrypt",
+"link": "https://decrypt.co/384439/clock-ticking-trump-sec-picks-cement-crypto-rules",
+"ts": 1796237097
 }
 ]
 }
