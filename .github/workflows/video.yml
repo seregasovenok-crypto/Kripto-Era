@@ -9,6 +9,9 @@ on:
       news:
         description: "Сколько новостей в ролике"
         default: "3"
+      voice:
+        description: "Голос (edge-tts), например ru-RU-DmitryNeural"
+        default: ""
       skip:
         description: "Пропустить столько самых свежих новостей (для второго ролика)"
         default: "0"
@@ -37,6 +40,7 @@ jobs:
         env:
           VIDEO_NEWS: ${{ github.event.inputs.news || '3' }}
           VIDEO_SKIP: ${{ github.event.inputs.skip || '0' }}
+          VIDEO_VOICE: ${{ github.event.inputs.voice || 'ru-RU-DmitryNeural' }}
           # в PR только собираем тестовый ролик, ничего не отправляем
           VIDEO_SEND: ${{ github.event_name == 'pull_request' && '0' || '1' }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
