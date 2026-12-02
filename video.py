@@ -289,6 +289,19 @@ def synth_all(texts, work):
 
     Возвращает список (путь к аудио или None, слова с таймингом или None).
     """
+    if os.environ.get("VIDEO_TTS") == "cosy":
+        try:
+            import cosy_tts
+            ref = cosy_tts.load(work, lambda t, p: edge_tts_retry(t, p) is not None)
+            result = []
+            for i, text in enumerate(texts):
+                t0 = time.time()
+                path = cosy_tts.synth(text, ref, os.path.join(work, f"c{i}.wav"))
+                print(f"CosyVoice: сегмент {i + 1}/{len(texts)} за {time.time() - t0:.0f} с")
+                result.append((path, None))
+            return result
+        except Exception as e:  # noqa: BLE001
+            print("CosyVoice не сработал, озвучиваю edge-tts:", repr(e)[:300])
     result = []
     for i, text in enumerate(texts):
         path = os.path.join(work, f"a{i}.mp3")

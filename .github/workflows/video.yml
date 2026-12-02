@@ -9,6 +9,9 @@ on:
       news:
         description: "Сколько новостей в ролике"
         default: "3"
+      tts:
+        description: "Озвучка: cosy (клон голоса, как в Игро Теме) или edge (быстро)"
+        default: "cosy"
       voice:
         description: "Голос (edge-tts), например ru-RU-DmitryNeural"
         default: ""
@@ -28,14 +31,35 @@ concurrency:
 jobs:
   video:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 60
+    env:
+      VIDEO_TTS: ${{ github.event.inputs.tts || 'cosy' }}
+      COSYVOICE_REF: 074ca6dc9e80a2f424f1f74b48bdd7d3fea531cc
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-liberation fonts-dejavu-core
+          python-version: "3.10"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg sox libsox-dev fonts-liberation fonts-dejavu-core
       - run: pip install -r requirements-video.txt
+      - name: "CosyVoice: код"
+        if: env.VIDEO_TTS == 'cosy'
+        run: |
+          git init -q CosyVoice && cd CosyVoice
+          git remote add origin https://github.com/FunAudioLLM/CosyVoice.git
+          git fetch -q --depth 1 origin "$COSYVOICE_REF" && git checkout -q FETCH_HEAD
+          git submodule update -q --init --recursive --depth 1
+      - name: "CosyVoice: кэш модели"
+        if: env.VIDEO_TTS == 'cosy'
+        uses: actions/cache@v4
+        with:
+          path: pretrained_models/CosyVoice2-0.5B
+          key: cosyvoice2-0.5b-v1
+      - name: "CosyVoice: зависимости и модель"
+        if: env.VIDEO_TTS == 'cosy'
+        run: |
+          pip install -r requirements-cosy.txt
+          python -c "from huggingface_hub import snapshot_download; snapshot_download('FunAudioLLM/CosyVoice2-0.5B', local_dir='pretrained_models/CosyVoice2-0.5B')"
       - run: python video.py
         env:
           VIDEO_NEWS: ${{ github.event.inputs.news || '3' }}
