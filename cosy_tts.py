@@ -73,13 +73,14 @@ def load(work, make_ref):
 
 
 def synth(text, ref_wav, out_wav):
-    import torch
-    import torchaudio
+    import numpy as np
+    import soundfile as sf
 
     chunks = []
     for part in sentences(prepare(text)):
         for j in _model.inference_zero_shot(part, REF_TEXT, ref_wav, text_frontend=False):
-            chunks.append(j["tts_speech"])
-        chunks.append(torch.zeros(1, int(_model.sample_rate * 0.15)))
-    torchaudio.save(out_wav, torch.cat(chunks, dim=1), _model.sample_rate)
+            chunks.append(j["tts_speech"].detach().cpu().numpy().reshape(-1))
+        chunks.append(np.zeros(int(_model.sample_rate * 0.15), dtype=np.float32))
+    # torchaudio.save падает (segfault) на раннерах GitHub, пишем через soundfile
+    sf.write(out_wav, np.concatenate(chunks).astype(np.float32), _model.sample_rate)
     return out_wav
