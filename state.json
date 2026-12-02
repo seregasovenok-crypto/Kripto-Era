@@ -741,10 +741,12 @@
 "https://decrypt.co/384379/nvidia-jensen-huang-congress-didnt-believe-alice-huang-was-chinese-spy",
 "https://decrypt.co/384360/anthropic-break-cryptography-why-nobody-panicking",
 "https://decrypt.co/384367/canada-detects-ai-powered-cyberattacks-government-networks",
-"https://decrypt.co/384406/occ-to-look-into-world-libertys-usd1-depeg-comptroller-tells-congress"
+"https://decrypt.co/384406/occ-to-look-into-world-libertys-usd1-depeg-comptroller-tells-congress",
+"https://cointelegraph.com/news/amazon-enters-open-weight-ai-race-with-first-frontier-model-ergo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/warren-buffett-billionaire-investor-dies-at-96?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/features/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ],
 "recent_titles": [
-"Швейцарский центральный банк, UBS и SIX изучают реестр для токенизированных расчетов",
 "CertiK научила Интерпол находить похищенную криптовалюту и добиваться ее заморозки",
 "Мем-токен Ansem обвалился после кражи 2,57 млн долларов из кошельков. Bullpen подтверждает факт взлома системы безопасности.",
 "Распродажа биткоина обусловлена низким спросом и принудительной ликвидацией: 21Shares",
@@ -803,17 +805,11 @@
 "Первый день криптоторгов на российских фондовых биржах завершился без сделок с USDT",
 "Binance более года держала на должности руководителя сотрудника, который переводил деньги, связанные с наркоторговцами: NYT",
 "Четыре из девяти индикаторов дна биткоина сработали — цена упала на 50% от максимума",
-"По словам контролера, OCC «проведет проверку» в связи с депегом стейблкоина World Liberty от 1 доллара США."
+"По словам контролера, OCC «проведет проверку» в связи с депегом стейблкоина World Liberty от 1 доллара США.",
+"ЭКСКЛЮЗИВ: Как THORChain возобновил торговлю эфиром после взлома Bybit на 1,5 млрд $"
 ],
-"last_source": "Decrypt",
+"last_source": "Cointelegraph",
 "posted": [
-{
-"title": "Связанный с Трампом криптотокен WLFI упал на 50% до рекордно низкого уровня",
-"summary": "",
-"source": "CoinDesk",
-"link": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50",
-"ts": 1795858882
-},
 {
 "title": "Связанный с Трампом токен WLFI обвалился более чем на 50%",
 "summary": "Нативный токен проекта World Liberty Financial (WLFI), связанного с семьей президента США Дональда Трампа, за сутки потерял более половины стоимости и обновил исторический минимум.",
@@ -1016,6 +1012,13 @@
 "source": "Decrypt",
 "link": "https://decrypt.co/384406/occ-to-look-into-world-libertys-usd1-depeg-comptroller-tells-congress",
 "ts": 1796209559
+},
+{
+"title": "ЭКСКЛЮЗИВ: Как THORChain возобновил торговлю эфиром после взлома Bybit на 1,5 млрд $",
+"summary": "Ноды, зарегистрированные в двух кошельках, отдали 11 из 19 голосов за возобновление свопов эфира, поскольку хакеры переводили украденные средства после взлома Bybit на сумму 1,5 миллиарда долларов. Один из двух кошельков был связан с соучредителем Чадом Баррафордом.",
+"source": "Cointelegraph",
+"link": "https://cointelegraph.com/features/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"ts": 1796224105
 }
 ]
 }
