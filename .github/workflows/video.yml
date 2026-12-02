@@ -59,6 +59,9 @@ jobs:
         if: env.VIDEO_TTS == 'cosy'
         run: |
           pip install -r requirements-cosy.txt
+          # openai-whisper собирается из исходников и требует старый setuptools
+          pip install "setuptools==69.5.1" wheel
+          pip install --no-build-isolation openai-whisper==20231117
           python -c "from huggingface_hub import snapshot_download; snapshot_download('FunAudioLLM/CosyVoice2-0.5B', local_dir='pretrained_models/CosyVoice2-0.5B')"
       - run: python video.py
         env:
