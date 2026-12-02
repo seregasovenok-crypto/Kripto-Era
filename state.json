@@ -730,10 +730,20 @@
 "https://decrypt.co/384300/jensen-huang-to-face-congress-amid-reports-megaspeed-booked-13b-for-nvidia-hardware",
 "https://decrypt.co/384297/bitcoin-looks-like-a-market-near-a-bottom-as-it-reclaims-61k",
 "https://decrypt.co/384290/las-vegas-man-gets-12-years-for-24m-ponzi-built-on-fake-ai-crypto-mining",
-"https://ru.beincrypto.com/bitcoin-dno-indikatory-slabyj-spadok-kapitulyaciya/"
+"https://ru.beincrypto.com/bitcoin-dno-indikatory-slabyj-spadok-kapitulyaciya/",
+"https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation",
+"https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/binance-admits-delay-firing-executive-suspicious-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/cftcs-new-commissioner-picks-mean-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/cypherpunk-zcash-mining-tennessee-8m-data-center-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://decrypt.co/384375/openai-wants-limit-how-much-smarter-ai-than-humans",
+"https://decrypt.co/384382/amazon-unveils-ergo-massive-open-ai-model-agentic-coding",
+"https://decrypt.co/384379/nvidia-jensen-huang-congress-didnt-believe-alice-huang-was-chinese-spy",
+"https://decrypt.co/384360/anthropic-break-cryptography-why-nobody-panicking",
+"https://decrypt.co/384367/canada-detects-ai-powered-cyberattacks-government-networks",
+"https://decrypt.co/384406/occ-to-look-into-world-libertys-usd1-depeg-comptroller-tells-congress"
 ],
 "recent_titles": [
-"Криптоинфлюенсер Ansem подтвердил взлом его Pump Wallet",
 "Швейцарский центральный банк, UBS и SIX изучают реестр для токенизированных расчетов",
 "CertiK научила Интерпол находить похищенную криптовалюту и добиваться ее заморозки",
 "Мем-токен Ansem обвалился после кражи 2,57 млн долларов из кошельков. Bullpen подтверждает факт взлома системы безопасности.",
@@ -792,17 +802,11 @@
 "Криптобанки вместо платежных агентов: что ждет белорусский бизнес",
 "Первый день криптоторгов на российских фондовых биржах завершился без сделок с USDT",
 "Binance более года держала на должности руководителя сотрудника, который переводил деньги, связанные с наркоторговцами: NYT",
-"Четыре из девяти индикаторов дна биткоина сработали — цена упала на 50% от максимума"
+"Четыре из девяти индикаторов дна биткоина сработали — цена упала на 50% от максимума",
+"По словам контролера, OCC «проведет проверку» в связи с депегом стейблкоина World Liberty от 1 доллара США."
 ],
-"last_source": "BeInCrypto",
+"last_source": "Decrypt",
 "posted": [
-{
-"title": "Binance получает предварительное одобрение и планирует открыть азиатский хаб в Бутане",
-"summary": "Это соглашение является важной вехой в усилиях Binance по расширению своего присутствия в Бутане с момента запуска национальной платежной системы для сферы туризма на базе криптовалют в 2025 году.",
-"source": "Cointelegraph",
-"link": "https://cointelegraph.com/news/binance-receives-in-principle-approval-plans-asia-hub-in-bhutan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"ts": 1795853199
-},
 {
 "title": "Связанный с Трампом криптотокен WLFI упал на 50% до рекордно низкого уровня",
 "summary": "",
@@ -1005,6 +1009,13 @@
 "source": "BeInCrypto",
 "link": "https://ru.beincrypto.com/bitcoin-dno-indikatory-slabyj-spadok-kapitulyaciya/",
 "ts": 1796194983
+},
+{
+"title": "По словам контролера, OCC «проведет проверку» в связи с депегом стейблкоина World Liberty от 1 доллара США.",
+"summary": "Джонатан Гулд заявил, что регулятор изучит падение курса стейблкоина, связанного с Трампом, до 0,94 доллара, поскольку законодатели также поставили под сомнение его банковскую лицензию.",
+"source": "Decrypt",
+"link": "https://decrypt.co/384406/occ-to-look-into-world-libertys-usd1-depeg-comptroller-tells-congress",
+"ts": 1796209559
 }
 ]
 }
