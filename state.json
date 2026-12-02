@@ -749,10 +749,17 @@
 "https://forklog.com/aws-nachala-sdavat-v-arendu-nvidia-vera-rubin",
 "https://bits.media/minfin-rossii-otkazyvaetsya-sozdavat-gosrezerv-kriptovalyut/",
 "https://cointelegraph.com/news/new-york-judge-bars-kalshi-from-offering-sports-contracts-to-under-21s?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://decrypt.co/384439/clock-ticking-trump-sec-picks-cement-crypto-rules"
+"https://decrypt.co/384439/clock-ticking-trump-sec-picks-cement-crypto-rules",
+"https://forklog.com/sud-nyu-jorka-zapretil-kalshi-predlagat-sportivnye-kontrakty-polzovatelyam-mladshe-21-goda",
+"https://forklog.com/news/ai/amazon-vypustila-otkrytuyu-ii-model-na-1-1-trln-parametrov",
+"https://forklog.com/news/world-liberty-pogasila-vse-zajmy-pod-zalog-wlfi-na-dolomite",
+"https://bits.media/upravlenie-kontrolera-denezhnogo-obrashcheniya-ssha-proverit-steyblkoin-trampa/",
+"https://bits.media/tsb-iordanii-razreshil-bankam-khranit-bitkoiny-klientov/",
+"https://www.coindesk.com/markets/2026/12/02/world-s-second-largest-perp-dex-opens-registrations-for-its-var-token-airdrop",
+"https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/why-coinbase-stablecoin-rewards-case-fed?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ],
 "recent_titles": [
-"Мем-токен Ansem обвалился после кражи 2,57 млн долларов из кошельков. Bullpen подтверждает факт взлома системы безопасности.",
 "Распродажа биткоина обусловлена низким спросом и принудительной ликвидацией: 21Shares",
 "Венесуэла впервые за годы раскрыла внешний долг — $237,5 млрд, или 242% ВВП",
 "GPT-6.2 Astra раскрыла двухвековую историческую тайну",
@@ -811,17 +818,11 @@
 "Четыре из девяти индикаторов дна биткоина сработали — цена упала на 50% от максимума",
 "По словам контролера, OCC «проведет проверку» в связи с депегом стейблкоина World Liberty от 1 доллара США.",
 "ЭКСКЛЮЗИВ: Как THORChain возобновил торговлю эфиром после взлома Bybit на 1,5 млрд $",
-"Почему время идет для кандидатов Трампа в Комиссию по ценным бумагам и биржам (SEC), которые могут закрепить правила регулирования криптовалют"
+"Почему время идет для кандидатов Трампа в Комиссию по ценным бумагам и биржам (SEC), которые могут закрепить правила регулирования криптовалют",
+"Почему Coinbase обратилась в ФРС по поводу вознаграждений в стейблкоинах"
 ],
-"last_source": "Decrypt",
+"last_source": "Cointelegraph",
 "posted": [
-{
-"title": "Джастин Сан призывает исключить из листинга токен WLFI, связанный с семьей Трампа",
-"summary": "Сан также призвал биржи публиковать предупреждения, ограничивать депозиты и требовать раскрытия информации о том, куда были направлены средства.",
-"source": "Cointelegraph",
-"link": "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"ts": 1795874063
-},
 {
 "title": "Дефицит памяти и дорогие чипы: ИИ-бум продлится минимум до 2028 года",
 "summary": "Спрос на ИИ в ближайшие годы будет опережать предложение. Так считает Джеймс Торн, главный рыночный стратег канадской инвестиционной компании Wellington-Altus Private Wealth. Он оспорил мнение скептиков, которые ждут спада интереса к ИИ в 2027–2028 годах, и привел данные по чипам и облачным…",
@@ -1024,6 +1025,13 @@
 "source": "Decrypt",
 "link": "https://decrypt.co/384439/clock-ticking-trump-sec-picks-cement-crypto-rules",
 "ts": 1796237097
+},
+{
+"title": "Почему Coinbase обратилась в ФРС по поводу вознаграждений в стейблкоинах",
+"summary": "В третьем квартале Coinbase потратила 129 миллионов долларов на вознаграждения в USDC, поскольку доля компании в обращении стейблкоина выросла до 30 %. Её сделка с Circle объясняет, что поставлено на карту.",
+"source": "Cointelegraph",
+"link": "https://cointelegraph.com/news/why-coinbase-stablecoin-rewards-case-fed?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"ts": 1796244862
 }
 ]
 }
