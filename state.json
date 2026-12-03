@@ -821,10 +821,12 @@
 "https://bits.media/minfin-rossii-nazval-sroki-izmeneniya-nds-na-isdt/",
 "https://cointelegraph.com/news/california-becomes-14th-state-to-sue-kalshi-over-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://forklog.com/ibm-i-aws-zajmutsya-vnedreniem-ii-v-kompaniyah-aziatsko-tihookeanskogo-regiona"
+"https://forklog.com/ibm-i-aws-zajmutsya-vnedreniem-ii-v-kompaniyah-aziatsko-tihookeanskogo-regiona",
+"https://bits.media/evropeyskiy-tsentrobank-peresmotrel-sroki-zapuska-tsifrovogo-evro/",
+"https://cointelegraph.com/news/ex-white-house-crypto-adviser-leaves-door-open-to-partial-clarity-revival?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://decrypt.co/resources/what-is-lattice-based-cryptography-inside-post-quantum-security"
 ],
 "recent_titles": [
-"Объем погашений стейблкоинов достиг 12 млрд $ за 30 дней, что напоминает медвежий рынок 2022 года",
 "Золото утратило статус актива-убежища по сравнению с биткоином, и виновата в этом ФРС",
 "Standard Chartered расширил программу квантовых исследований",
 "Глава Helius уверен, что криптовалюта станет основой всей цивилизации",
@@ -883,17 +885,11 @@
 "Почему Coinbase обратилась в ФРС по поводу вознаграждений в стейблкоинах",
 "ЦБ хочет знать, сколько криптовалюты держит бизнес: новая отчетность с 2028 года",
 "Algorand демонстрирует двузначный рост на фоне опасений по поводу угрозы, которую ИИ представляет для криптографии, что вызывает беспокойство в криптосообществе",
-"IBM и AWS займутся внедрением ИИ в компаниях Азиатско-Тихоокеанского региона"
+"IBM и AWS займутся внедрением ИИ в компаниях Азиатско-Тихоокеанского региона",
+"Что такое криптография на основе решеток? Внутри постквантовой безопасности"
 ],
-"last_source": "ForkLog",
+"last_source": "Decrypt",
 "posted": [
-{
-"title": "Использование ИИ стремительно растет, но расходы застопорились. Вот что это значит",
-"summary": "В этом году использование платных токенов ИИ на платформе OpenRouter резко возросло на фоне падения цен, однако с октября расходы практически не увеличились, что ставит под сомнение ключевое предположение, лежащее в основе бума инвестиций в инфраструктуру ИИ.",
-"source": "Decrypt",
-"link": "https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter",
-"ts": 1795931271
-},
 {
 "title": "Маск заявляет, что Google заинтересована в аренде дополнительных вычислительных мощностей у SpaceX",
 "summary": "С ростом числа компаний, занимающихся искусственным интеллектом, увеличился спрос, что привело к масштабным инвестициям в центры обработки данных.",
@@ -1096,6 +1092,13 @@
 "source": "ForkLog",
 "link": "https://forklog.com/ibm-i-aws-zajmutsya-vnedreniem-ii-v-kompaniyah-aziatsko-tihookeanskogo-regiona",
 "ts": 1796310828
+},
+{
+"title": "Что такое криптография на основе решеток? Внутри постквантовой безопасности",
+"summary": "Криптография на основе решеток лежит в основе новых стандартов, созданных для противостояния квантовым компьютерам. Рассказываем, как она работает и почему ИИ привлек к ней внимание.",
+"source": "Decrypt",
+"link": "https://decrypt.co/resources/what-is-lattice-based-cryptography-inside-post-quantum-security",
+"ts": 1796323656
 }
 ]
 }
