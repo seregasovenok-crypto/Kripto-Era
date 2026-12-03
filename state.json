@@ -824,10 +824,16 @@
 "https://forklog.com/ibm-i-aws-zajmutsya-vnedreniem-ii-v-kompaniyah-aziatsko-tihookeanskogo-regiona",
 "https://bits.media/evropeyskiy-tsentrobank-peresmotrel-sroki-zapuska-tsifrovogo-evro/",
 "https://cointelegraph.com/news/ex-white-house-crypto-adviser-leaves-door-open-to-partial-clarity-revival?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://decrypt.co/resources/what-is-lattice-based-cryptography-inside-post-quantum-security"
+"https://decrypt.co/resources/what-is-lattice-based-cryptography-inside-post-quantum-security",
+"https://forklog.com/news/ai/anb-prizvalo-uskorit-perehod-na-postkvantovuyu-kriptografiyu-posle-otkrytij-ii-kompanij",
+"https://bits.media/bank-rossii-khochet-obyazat-biznes-otchityvatsya-o-vlozheniyakh-v-kriptovalyutu/",
+"https://bits.media/yaponskaya-next-technology-prodala-1-300-bitkoinov-radi-raskhodov-na-ii/",
+"https://bits.media/apechain-priostanovila-rabotu-seti-posle-vzloma-na-9-87-mln/",
+"https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk",
+"https://cointelegraph.com/markets/bitcoin-price-drops-56-us-fuels-crypto-quantum-security-nerves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://bits.media/aktsii-strategy-obvalilis-do-rekordnykh-znacheniy/"
 ],
 "recent_titles": [
-"Золото утратило статус актива-убежища по сравнению с биткоином, и виновата в этом ФРС",
 "Standard Chartered расширил программу квантовых исследований",
 "Глава Helius уверен, что криптовалюта станет основой всей цивилизации",
 "«На этот раз всё действительно кажется иначе»: криптоветераны готовятся к новым трудностям на фоне падения биткоина",
@@ -886,17 +892,11 @@
 "ЦБ хочет знать, сколько криптовалюты держит бизнес: новая отчетность с 2028 года",
 "Algorand демонстрирует двузначный рост на фоне опасений по поводу угрозы, которую ИИ представляет для криптографии, что вызывает беспокойство в криптосообществе",
 "IBM и AWS займутся внедрением ИИ в компаниях Азиатско-Тихоокеанского региона",
-"Что такое криптография на основе решеток? Внутри постквантовой безопасности"
+"Что такое криптография на основе решеток? Внутри постквантовой безопасности",
+"Акции Strategy обвалились до рекордных значений"
 ],
-"last_source": "Decrypt",
+"last_source": "Bits.media",
 "posted": [
-{
-"title": "Маск заявляет, что Google заинтересована в аренде дополнительных вычислительных мощностей у SpaceX",
-"summary": "С ростом числа компаний, занимающихся искусственным интеллектом, увеличился спрос, что привело к масштабным инвестициям в центры обработки данных.",
-"source": "Cointelegraph",
-"link": "https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"ts": 1795939525
-},
 {
 "title": "В CryptoQuant назвали рост предложения USDT условием устойчивого восстановления биткоина",
 "summary": "Устойчивое восстановление котировок первой криптовалюты возможно только при возобновлении роста предложения USDT. К такому выводу пришли аналитики CryptoQuant.",
@@ -1099,6 +1099,13 @@
 "source": "Decrypt",
 "link": "https://decrypt.co/resources/what-is-lattice-based-cryptography-inside-post-quantum-security",
 "ts": 1796323656
+},
+{
+"title": "Акции Strategy обвалились до рекордных значений",
+"summary": "Компания Strategy, возглавляемая Майклом Сэйлором (Michael Saylor) не выдержала давления обвала биткоина. На открытии торгов в США в четверг, 3 декабря, ее акции упали на 17%. С начала года бумаги Strategy подешевели на 50% и сейчас торгуются около $72 за штуку.",
+"source": "Bits.media",
+"link": "https://bits.media/aktsii-strategy-obvalilis-do-rekordnykh-znacheniy/",
+"ts": 1796331342
 }
 ]
 }
