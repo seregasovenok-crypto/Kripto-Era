@@ -804,10 +804,22 @@
 "https://decrypt.co/384417/why-gta-6s-unofficial-pc-ports-only-run-well-on-high-end-machines",
 "https://decrypt.co/384414/morning-minute-amazon-and-google-release-open-sourced-frontier-ai-on-the-same-day",
 "https://decrypt.co/384410/fbi-warns-fake-european-vcs-are-luring-us-startups-into-crypto-scams",
-"https://ru.beincrypto.com/czb-obyazhet-biznes-raskryvat-vlozheniya-v-kriptovalyutu/"
+"https://ru.beincrypto.com/czb-obyazhet-biznes-raskryvat-vlozheniya-v-kriptovalyutu/",
+"https://www.coindesk.com/business/2026/12/02/crypto-prime-broker-falconx-weighs-capital-raise-ahead-of-potential-u-s-listing",
+"https://www.coindesk.com/policy/2026/12/02/california-calls-out-kalshi-as-illegal-gambling-operation-in-latest-state-lawsuit",
+"https://cointelegraph.com/news/bitcoin-may-stay-60k90k-range-until-inflation-eases-coinshares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/nsa-shift-quantum-resistant-security-ai-breakthroughs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/brazil-probes-former-economy-minister-alleged-crypto-ponzi-scheme-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/metaplanet-expands-us-bitcoin-treasury-market-superplanet?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/magazine/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://decrypt.co/384448/openai-gpt-6-2-astra-cracked-uk-toughest-hacking-test",
+"https://decrypt.co/384450/nsa-urges-post-quantum-cryptography-ai-discoveries",
+"https://decrypt.co/384446/record-bitcoin-etf-exodus-isnt-entirely-what-it-looks-like-analysts",
+"https://decrypt.co/384444/perplexity-fended-off-autonomous-ai-hacker-using-ai",
+"https://decrypt.co/384441/bernie-sanders-ai-national-emergency-demands-ban-superintelligence",
+"https://decrypt.co/384463/algorand-rallies-double-digits-as-fears-of-ai-threat-to-encryption-rattle-crypto"
 ],
 "recent_titles": [
-"Венесуэла впервые за годы раскрыла внешний долг — $237,5 млрд, или 242% ВВП",
 "GPT-6.2 Astra раскрыла двухвековую историческую тайну",
 "Объем погашений стейблкоинов достиг 12 млрд $ за 30 дней, что напоминает медвежий рынок 2022 года",
 "Золото утратило статус актива-убежища по сравнению с биткоином, и виновата в этом ФРС",
@@ -866,17 +878,11 @@
 "ЭКСКЛЮЗИВ: Как THORChain возобновил торговлю эфиром после взлома Bybit на 1,5 млрд $",
 "Почему время идет для кандидатов Трампа в Комиссию по ценным бумагам и биржам (SEC), которые могут закрепить правила регулирования криптовалют",
 "Почему Coinbase обратилась в ФРС по поводу вознаграждений в стейблкоинах",
-"ЦБ хочет знать, сколько криптовалюты держит бизнес: новая отчетность с 2028 года"
+"ЦБ хочет знать, сколько криптовалюты держит бизнес: новая отчетность с 2028 года",
+"Algorand демонстрирует двузначный рост на фоне опасений по поводу угрозы, которую ИИ представляет для криптографии, что вызывает беспокойство в криптосообществе"
 ],
-"last_source": "BeInCrypto",
+"last_source": "Decrypt",
 "posted": [
-{
-"title": "Банк Японии изучает возможность внедрения стейблкоинов и токенизированных финансовых инструментов в традиционную банковскую систему",
-"summary": "Центральный банк Японии изучает, как деньги на основе блокчейна могут взаимодействовать с традиционными платежными системами, поскольку официальные лица оценивают риски стейблкоинов и потенциальные преимущества более быстрого осуществления расчетов между банками.",
-"source": "Decrypt",
-"link": "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
-"ts": 1795887246
-},
 {
 "title": "Центральный банк Латвии отказывается от планов по созданию резервов в биткоинах и занимает осторожную позицию в отношении токенизации",
 "summary": "",
@@ -1079,6 +1085,13 @@
 "source": "BeInCrypto",
 "link": "https://ru.beincrypto.com/czb-obyazhet-biznes-raskryvat-vlozheniya-v-kriptovalyutu/",
 "ts": 1796282134
+},
+{
+"title": "Algorand демонстрирует двузначный рост на фоне опасений по поводу угрозы, которую ИИ представляет для криптографии, что вызывает беспокойство в криптосообществе",
+"summary": "ALGO продемонстрировал рост на фоне падающего рынка после того, как американские ведомства и технологические гиганты призвали к более быстрому переходу на квантово-устойчивую криптографию.",
+"source": "Decrypt",
+"link": "https://decrypt.co/384463/algorand-rallies-double-digits-as-fears-of-ai-threat-to-encryption-rattle-crypto",
+"ts": 1796296474
 }
 ]
 }
