@@ -817,10 +817,13 @@
 "https://decrypt.co/384446/record-bitcoin-etf-exodus-isnt-entirely-what-it-looks-like-analysts",
 "https://decrypt.co/384444/perplexity-fended-off-autonomous-ai-hacker-using-ai",
 "https://decrypt.co/384441/bernie-sanders-ai-national-emergency-demands-ban-superintelligence",
-"https://decrypt.co/384463/algorand-rallies-double-digits-as-fears-of-ai-threat-to-encryption-rattle-crypto"
+"https://decrypt.co/384463/algorand-rallies-double-digits-as-fears-of-ai-threat-to-encryption-rattle-crypto",
+"https://bits.media/minfin-rossii-nazval-sroki-izmeneniya-nds-na-isdt/",
+"https://cointelegraph.com/news/california-becomes-14th-state-to-sue-kalshi-over-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://forklog.com/ibm-i-aws-zajmutsya-vnedreniem-ii-v-kompaniyah-aziatsko-tihookeanskogo-regiona"
 ],
 "recent_titles": [
-"GPT-6.2 Astra раскрыла двухвековую историческую тайну",
 "Объем погашений стейблкоинов достиг 12 млрд $ за 30 дней, что напоминает медвежий рынок 2022 года",
 "Золото утратило статус актива-убежища по сравнению с биткоином, и виновата в этом ФРС",
 "Standard Chartered расширил программу квантовых исследований",
@@ -879,17 +882,11 @@
 "Почему время идет для кандидатов Трампа в Комиссию по ценным бумагам и биржам (SEC), которые могут закрепить правила регулирования криптовалют",
 "Почему Coinbase обратилась в ФРС по поводу вознаграждений в стейблкоинах",
 "ЦБ хочет знать, сколько криптовалюты держит бизнес: новая отчетность с 2028 года",
-"Algorand демонстрирует двузначный рост на фоне опасений по поводу угрозы, которую ИИ представляет для криптографии, что вызывает беспокойство в криптосообществе"
+"Algorand демонстрирует двузначный рост на фоне опасений по поводу угрозы, которую ИИ представляет для криптографии, что вызывает беспокойство в криптосообществе",
+"IBM и AWS займутся внедрением ИИ в компаниях Азиатско-Тихоокеанского региона"
 ],
-"last_source": "Decrypt",
+"last_source": "ForkLog",
 "posted": [
-{
-"title": "Центральный банк Латвии отказывается от планов по созданию резервов в биткоинах и занимает осторожную позицию в отношении токенизации",
-"summary": "",
-"source": "CoinDesk",
-"link": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
-"ts": 1795894895
-},
 {
 "title": "Использование ИИ стремительно растет, но расходы застопорились. Вот что это значит",
 "summary": "В этом году использование платных токенов ИИ на платформе OpenRouter резко возросло на фоне падения цен, однако с октября расходы практически не увеличились, что ставит под сомнение ключевое предположение, лежащее в основе бума инвестиций в инфраструктуру ИИ.",
@@ -1092,6 +1089,13 @@
 "source": "Decrypt",
 "link": "https://decrypt.co/384463/algorand-rallies-double-digits-as-fears-of-ai-threat-to-encryption-rattle-crypto",
 "ts": 1796296474
+},
+{
+"title": "IBM и AWS займутся внедрением ИИ в компаниях Азиатско-Тихоокеанского региона",
+"summary": "IBM и AWS открыли Азиатско-Тихоокеанский центр компетенций в рамках пятилетнего стратегического сотрудничества. Стуктура поможет организациям региона модернизировать технологическую инфраструктуру и внедрить ИИ в рабочие процессы. Клиенты получат доступ к библиотеке IBM Consulting Advantage, в…",
+"source": "ForkLog",
+"link": "https://forklog.com/ibm-i-aws-zajmutsya-vnedreniem-ii-v-kompaniyah-aziatsko-tihookeanskogo-regiona",
+"ts": 1796310828
 }
 ]
 }
