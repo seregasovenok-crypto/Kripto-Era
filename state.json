@@ -902,10 +902,14 @@
 "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum",
 "https://decrypt.co/384534/zcash-pumps-bitcoin-crashes-quantum-safe-upgrade",
-"https://www.coindesk.com/business/2026/12/04/hyperliquid-says-its-main-blockchain-is-well-positioned-to-move-to-post-quantum"
+"https://www.coindesk.com/business/2026/12/04/hyperliquid-says-its-main-blockchain-is-well-positioned-to-move-to-post-quantum",
+"https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://decrypt.co/384540/your-coins-are-fine-openai-anthropic-havent-broken-encryption",
+"https://forklog.com/news/ai/deepseek-i-moonshot-zanyalis-razrabotkoj-ii-dlya-robotov"
 ],
 "recent_titles": [
-"Nvidia выплатит 290 миллионов долларов для урегулирования затянувшегося судебного разбирательства по поводу доходов от майнинга криптовалют",
 "FCC разрешила SpaceX создать ИИ-дата-центры в космосе",
 "В пятницу истекает срок действия опционов на биткоин на сумму 7 миллиардов долларов, и самые крупные ставки сильно отличаются от октябрьских",
 "Отток средств из биткоин-ETF в ноябре превысил 5 млрд долларов, а Morgan Stanley пошел против тренда",
@@ -964,17 +968,11 @@
 "Акции Strategy обвалились до рекордных значений",
 "Lido открыла кредитный протокол с проверкой залога на краденые активы",
 "Metaplanet отказывается от цели накопить 100 000 биткоинов и может продать около 15% своих запасов",
-"Hyperliquid заявляет, что ее основной блокчейн «имеет все возможности для перехода к постквантовой эре»"
+"Hyperliquid заявляет, что ее основной блокчейн «имеет все возможности для перехода к постквантовой эре»",
+"DeepSeek и Moonshot занялись разработкой ИИ для роботов"
 ],
-"last_source": "CoinDesk",
+"last_source": "ForkLog",
 "posted": [
-{
-"title": "Binance выбрала для азиатского хаба Бутан вместо Сингапура и Гонконга",
-"summary": "Binance получила предварительное одобрение в Бутане от центрального банка, который работает всего 26 дней. Вот что разрешено и что запрещено.",
-"source": "BeInCrypto",
-"link": "https://ru.beincrypto.com/binance-asia-bhutan-gelephu-central-bank/",
-"ts": 1795966393
-},
 {
 "title": "ETF на биткоин побили месячный рекорд оттока средств, составивший в ноябре 5,5 млрд долларов США",
 "summary": "В ноябре спотовые биткоин-ETF в США потеряли около 5,5 млрд долларов, что превысило июньский рекорд в 4,51 млрд долларов, после восьмого дня подряд оттока средств в пятницу.",
@@ -1177,6 +1175,13 @@
 "source": "CoinDesk",
 "link": "https://www.coindesk.com/business/2026/12/04/hyperliquid-says-its-main-blockchain-is-well-positioned-to-move-to-post-quantum",
 "ts": 1796378229
+},
+{
+"title": "DeepSeek и Moonshot занялись разработкой ИИ для роботов",
+"summary": "Китайские ИИ-лаборатории DeepSeek и Moonshot AI начали набирать специалистов по «физическому ИИ» — моделям для управления роботами, пишет Financial Times. По оценке издания, компании вступили в гонку с Google DeepMind за создание «мозга» для человекоподобных машин.",
+"source": "ForkLog",
+"link": "https://forklog.com/news/ai/deepseek-i-moonshot-zanyalis-razrabotkoj-ii-dlya-robotov",
+"ts": 1796385131
 }
 ]
 }
