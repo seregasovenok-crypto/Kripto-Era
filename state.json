@@ -910,10 +910,13 @@
 "https://forklog.com/news/ai/deepseek-i-moonshot-zanyalis-razrabotkoj-ii-dlya-robotov",
 "https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks"
+"https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks",
+"https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning",
+"https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target",
+"https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ],
 "recent_titles": [
-"Отток средств из биткоин-ETF в ноябре превысил 5 млрд долларов, а Morgan Stanley пошел против тренда",
 "Galaxy пересмотрела прогноз по биткоину и назвала ключевым уровень $58 525",
 "Испания наделила подразделение по борьбе с отмыванием денег полномочиями замораживать криптосчета без решения суда",
 "Neuralink получила разрешение FDA на ключевые испытания мозгового импланта",
@@ -972,17 +975,11 @@
 "Hyperliquid заявляет, что ее основной блокчейн «имеет все возможности для перехода к постквантовой эре»",
 "DeepSeek и Moonshot занялись разработкой ИИ для роботов",
 "Техническое предложение Hyperliquid по постквантовой безопасности ожидается в первом квартале 2027 года",
-"Standard Chartered вдвое снижает долгосрочные прогнозы по биткоину из-за рисков, связанных с ИИ и квантовыми вычислениями"
+"Standard Chartered вдвое снижает долгосрочные прогнозы по биткоину из-за рисков, связанных с ИИ и квантовыми вычислениями",
+"В ноябре в экономике США было потеряно 6000 рабочих мест в преддверии решения ФРС по процентной ставке"
 ],
-"last_source": "Decrypt",
+"last_source": "Cointelegraph",
 "posted": [
-{
-"title": "Испания проверяет Telegram из-за рассылки о новых правилах для соцсетей",
-"summary": "Павел Дуров сообщил, что власти Испании начали проверку Telegram по нормам GDPR из-за февральского предупреждения — это уже третий конфликт компании с государством после Франции и России.",
-"source": "BeInCrypto",
-"link": "https://ru.beincrypto.com/pavel-durov-ispaniya-gdpr-rassledovanie-telegram/",
-"ts": 1796018377
-},
 {
 "title": "Ряд российских брокеров отложил запуск торгов USDT из-за НДС",
 "summary": "«Т-Инвестиции», ВТБ и «Риком-Траст» не откроют клиентам доступ к USDT на старте биржевых криптоторгов 1 декабря, выяснили «РБК Инвестиции». Сделки со стейблкоином облагаются НДС 22%. Освобождение от налога распространяется на цифровые валюты, такие как биткоин и Ethereum, а USDT относится к…",
@@ -1185,6 +1182,13 @@
 "source": "Decrypt",
 "link": "https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks",
 "ts": 1796399568
+},
+{
+"title": "В ноябре в экономике США было потеряно 6000 рабочих мест в преддверии решения ФРС по процентной ставке",
+"summary": "В ноябре в экономике США было потеряно 6000 рабочих мест, но трейдеры по-прежнему ожидают, что Федеральная резервная система повысит процентные ставки на следующей неделе, поскольку инфляция остается высокой.",
+"source": "Cointelegraph",
+"link": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"ts": 1796406638
 }
 ]
 }
