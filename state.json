@@ -909,10 +909,10 @@
 "https://decrypt.co/384540/your-coins-are-fine-openai-anthropic-havent-broken-encryption",
 "https://forklog.com/news/ai/deepseek-i-moonshot-zanyalis-razrabotkoj-ii-dlya-robotov",
 "https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+"https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks"
 ],
 "recent_titles": [
-"В пятницу истекает срок действия опционов на биткоин на сумму 7 миллиардов долларов, и самые крупные ставки сильно отличаются от октябрьских",
 "Отток средств из биткоин-ETF в ноябре превысил 5 млрд долларов, а Morgan Stanley пошел против тренда",
 "Galaxy пересмотрела прогноз по биткоину и назвала ключевым уровень $58 525",
 "Испания наделила подразделение по борьбе с отмыванием денег полномочиями замораживать криптосчета без решения суда",
@@ -971,17 +971,11 @@
 "Metaplanet отказывается от цели накопить 100 000 биткоинов и может продать около 15% своих запасов",
 "Hyperliquid заявляет, что ее основной блокчейн «имеет все возможности для перехода к постквантовой эре»",
 "DeepSeek и Moonshot занялись разработкой ИИ для роботов",
-"Техническое предложение Hyperliquid по постквантовой безопасности ожидается в первом квартале 2027 года"
+"Техническое предложение Hyperliquid по постквантовой безопасности ожидается в первом квартале 2027 года",
+"Standard Chartered вдвое снижает долгосрочные прогнозы по биткоину из-за рисков, связанных с ИИ и квантовыми вычислениями"
 ],
-"last_source": "Cointelegraph",
+"last_source": "Decrypt",
 "posted": [
-{
-"title": "Ведущие криптографы создают экспертную группу на фоне слухов о прорывах ИИ в области шифрования",
-"summary": "",
-"source": "CoinDesk",
-"link": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
-"ts": 1795981392
-},
 {
 "title": "Испания проверяет Telegram из-за рассылки о новых правилах для соцсетей",
 "summary": "Павел Дуров сообщил, что власти Испании начали проверку Telegram по нормам GDPR из-за февральского предупреждения — это уже третий конфликт компании с государством после Франции и России.",
@@ -1184,6 +1178,13 @@
 "source": "Cointelegraph",
 "link": "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "ts": 1796393058
+},
+{
+"title": "Standard Chartered вдвое снижает долгосрочные прогнозы по биткоину из-за рисков, связанных с ИИ и квантовыми вычислениями",
+"summary": "Теперь банк прогнозирует, что к концу 2026 года цена биткоина составит 60 000 долларов, поскольку держатели фиксируют прибыль в день, который Glassnode назвал «самым масштабным днем капитуляции за всю историю».",
+"source": "Decrypt",
+"link": "https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks",
+"ts": 1796399568
 }
 ]
 }
