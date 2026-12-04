@@ -907,10 +907,11 @@
 "https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://decrypt.co/384540/your-coins-are-fine-openai-anthropic-havent-broken-encryption",
-"https://forklog.com/news/ai/deepseek-i-moonshot-zanyalis-razrabotkoj-ii-dlya-robotov"
+"https://forklog.com/news/ai/deepseek-i-moonshot-zanyalis-razrabotkoj-ii-dlya-robotov",
+"https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ],
 "recent_titles": [
-"FCC разрешила SpaceX создать ИИ-дата-центры в космосе",
 "В пятницу истекает срок действия опционов на биткоин на сумму 7 миллиардов долларов, и самые крупные ставки сильно отличаются от октябрьских",
 "Отток средств из биткоин-ETF в ноябре превысил 5 млрд долларов, а Morgan Stanley пошел против тренда",
 "Galaxy пересмотрела прогноз по биткоину и назвала ключевым уровень $58 525",
@@ -969,17 +970,11 @@
 "Lido открыла кредитный протокол с проверкой залога на краденые активы",
 "Metaplanet отказывается от цели накопить 100 000 биткоинов и может продать около 15% своих запасов",
 "Hyperliquid заявляет, что ее основной блокчейн «имеет все возможности для перехода к постквантовой эре»",
-"DeepSeek и Moonshot занялись разработкой ИИ для роботов"
+"DeepSeek и Moonshot занялись разработкой ИИ для роботов",
+"Техническое предложение Hyperliquid по постквантовой безопасности ожидается в первом квартале 2027 года"
 ],
-"last_source": "ForkLog",
+"last_source": "Cointelegraph",
 "posted": [
-{
-"title": "ETF на биткоин побили месячный рекорд оттока средств, составивший в ноябре 5,5 млрд долларов США",
-"summary": "В ноябре спотовые биткоин-ETF в США потеряли около 5,5 млрд долларов, что превысило июньский рекорд в 4,51 млрд долларов, после восьмого дня подряд оттока средств в пятницу.",
-"source": "Decrypt",
-"link": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
-"ts": 1795973640
-},
 {
 "title": "Ведущие криптографы создают экспертную группу на фоне слухов о прорывах ИИ в области шифрования",
 "summary": "",
@@ -1182,6 +1177,13 @@
 "source": "ForkLog",
 "link": "https://forklog.com/news/ai/deepseek-i-moonshot-zanyalis-razrabotkoj-ii-dlya-robotov",
 "ts": 1796385131
+},
+{
+"title": "Техническое предложение Hyperliquid по постквантовой безопасности ожидается в первом квартале 2027 года",
+"summary": "Hyperliquid — это новейший криптопротокол, который ускоряет переход к постквантовой безопасности после предупреждений со стороны американских спецслужб о новой угрозе, которую ИИ представляет для систем шифрования.",
+"source": "Cointelegraph",
+"link": "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"ts": 1796393058
 }
 ]
 }
