@@ -914,10 +914,20 @@
 "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning",
 "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target",
 "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+"https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://forklog.com/news/ai/wsj-openai-otstala-ot-sobstvennogo-prognoza-po-vyruchke-na-20",
+"https://forklog.com/tramp-podpisal-zakon-ob-oplate-data-tsentrami-rashodov-na-energoseti",
+"https://forklog.com/news/mark-kyuban-bitkoin-i-bolshinstvo-kriptovalyut-sbilis-s-puti",
+"https://bits.media/spyashchie-bolshe-15-let-bitkoin-koshelki-za-sutki-pereveli-2900-monet/",
+"https://bits.media/kriptoproekty-massovo-obyavlyayut-o-perekhode-na-postkvantovuyu-kriptografiyu/",
+"https://bits.media/chanpen-chzhao-poprosil-ne-panikovat-iz-za-kvantovoy-ugrozy/",
+"https://bits.media/jpmorgan-zhdet-vosstanovleniya-bitkoina-i-obyasnyaet-pochemu/",
+"https://www.coindesk.com/markets/2026/12/04/quantum-scare-makes-bitcoin-nearly-3-times-more-risky-than-gold",
+"https://www.coindesk.com/tech/2026/12/04/could-someone-steal-your-bitcoin-without-your-keys-the-math-behind-the-nsa-warning",
+"https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://bits.media/bitkoinu-predskazali-poteryu-dominiruyushchego-polozheniya-sredi-kriptovalyut/"
 ],
 "recent_titles": [
-"Galaxy пересмотрела прогноз по биткоину и назвала ключевым уровень $58 525",
 "Испания наделила подразделение по борьбе с отмыванием денег полномочиями замораживать криптосчета без решения суда",
 "Neuralink получила разрешение FDA на ключевые испытания мозгового импланта",
 "Криптовалюты начеку: «ястребиная» позиция ФРС грозит «обвалом» в декабре",
@@ -976,17 +986,11 @@
 "DeepSeek и Moonshot занялись разработкой ИИ для роботов",
 "Техническое предложение Hyperliquid по постквантовой безопасности ожидается в первом квартале 2027 года",
 "Standard Chartered вдвое снижает долгосрочные прогнозы по биткоину из-за рисков, связанных с ИИ и квантовыми вычислениями",
-"В ноябре в экономике США было потеряно 6000 рабочих мест в преддверии решения ФРС по процентной ставке"
+"В ноябре в экономике США было потеряно 6000 рабочих мест в преддверии решения ФРС по процентной ставке",
+"Биткоину предсказали потерю доминирующего положения среди криптовалют"
 ],
-"last_source": "Cointelegraph",
+"last_source": "Bits.media",
 "posted": [
-{
-"title": "Ряд российских брокеров отложил запуск торгов USDT из-за НДС",
-"summary": "«Т-Инвестиции», ВТБ и «Риком-Траст» не откроют клиентам доступ к USDT на старте биржевых криптоторгов 1 декабря, выяснили «РБК Инвестиции». Сделки со стейблкоином облагаются НДС 22%. Освобождение от налога распространяется на цифровые валюты, такие как биткоин и Ethereum, а USDT относится к…",
-"source": "ForkLog",
-"link": "https://forklog.com/ryad-rossijskih-brokerov-otlozhil-zapusk-torgov-usdt-iz-za-nds",
-"ts": 1796027468
-},
 {
 "title": "Криптографы создали группу на случай взлома шифрования",
 "summary": "21 ведущий криптограф создали CIRG для реагирования на возможный взлом шифрования на фоне слухов об успехах ИИ. Как это скажется на биткоине.",
@@ -1189,6 +1193,13 @@
 "source": "Cointelegraph",
 "link": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "ts": 1796406638
+},
+{
+"title": "Биткоину предсказали потерю доминирующего положения среди криптовалют",
+"summary": "Британский банк Standard Chartered пересмотрел в сторону понижения свои прогнозы стоимости биткоина. Причиной являются достижения в области искусственного интеллекта и квантовых вычислений, поставившие под сомнение надежность шифрования и сделавшие биткоин более уязвимым по сравнению с другими…",
+"source": "Bits.media",
+"link": "https://bits.media/bitkoinu-predskazali-poteryu-dominiruyushchego-polozheniya-sredi-kriptovalyut/",
+"ts": 1796414335
 }
 ]
 }
