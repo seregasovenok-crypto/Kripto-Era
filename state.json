@@ -887,10 +887,19 @@
 "https://decrypt.co/384466/vitalik-buterin-criticizes-vagueposting-over-ai-threats-to-cryptography",
 "https://decrypt.co/384455/bitcoin-plunges-double-digits-as-big-tech-urges-switch-to-post-quantum-cryptography",
 "https://decrypt.co/384452/you-did-this-to-yourself-four-brits-charged-over-la-area-crypto-kidnapping",
-"https://forklog.com/lido-otkryla-kreditnyj-protokol-s-proverkoj-zaloga-na-kradenye-aktivy"
+"https://forklog.com/lido-otkryla-kreditnyj-protokol-s-proverkoj-zaloga-na-kradenye-aktivy",
+"https://bits.media/mayner-spryatal-ot-energetikov-fermu-v-serebryanom-lesu/",
+"https://ru.beincrypto.com/nikita-bier-starknet-strk-tsena-quantum/",
+"https://ru.beincrypto.com/analitik-nashel-vinovnogo-v-obvale-bitkoina/",
+"https://www.coindesk.com/policy/2026/12/03/cftc-proposes-new-protections-for-retail-investors-as-it-embraces-prediction-markets",
+"https://cointelegraph.com/news/nvidia-ceo-tells-senate-companys-chips-smuggled-china?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://decrypt.co/384526/elon-musk-bitcoin-safe-for-now-what-does-that-mean-exactly",
+"https://decrypt.co/384507/satoshi-era-bitcoin-stirs-oldest-ever-dormant-coins-move",
+"https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ],
 "recent_titles": [
-"Глава Helius уверен, что криптовалюта станет основой всей цивилизации",
 "«На этот раз всё действительно кажется иначе»: криптоветераны готовятся к новым трудностям на фоне падения биткоина",
 "Nvidia выплатит 290 миллионов долларов для урегулирования затянувшегося судебного разбирательства по поводу доходов от майнинга криптовалют",
 "FCC разрешила SpaceX создать ИИ-дата-центры в космосе",
@@ -949,17 +958,11 @@
 "IBM и AWS займутся внедрением ИИ в компаниях Азиатско-Тихоокеанского региона",
 "Что такое криптография на основе решеток? Внутри постквантовой безопасности",
 "Акции Strategy обвалились до рекордных значений",
-"Lido открыла кредитный протокол с проверкой залога на краденые активы"
+"Lido открыла кредитный протокол с проверкой залога на краденые активы",
+"Metaplanet отказывается от цели накопить 100 000 биткоинов и может продать около 15% своих запасов"
 ],
-"last_source": "ForkLog",
+"last_source": "Cointelegraph",
 "posted": [
-{
-"title": "Агенты с ИИ уже могут переводить деньги — кто несет ответственность, когда они ошибаются?",
-"summary": "Поскольку агенты с ИИ принимают все больше финансовых решений, компаниям необходимы меры предосторожности, чтобы люди по-прежнему несли ответственность за свои действия и создаваемые ими риски.",
-"source": "Cointelegraph",
-"link": "https://cointelegraph.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"ts": 1795952492
-},
 {
 "title": "В Японии участились кражи меди с синтоистских храмов на фоне ИИ-бума",
 "summary": "В Японии участились кражи медной кровли с синтоистских храмов. Металл подорожал из-за бума искусственного интеллекта и строительства дата-центров, поэтому часть святилищ отказалась от традиционной меди в пользу нержавеющей стали, пишет Financial Times (FT).",
@@ -1162,6 +1165,13 @@
 "source": "ForkLog",
 "link": "https://forklog.com/lido-otkryla-kreditnyj-protokol-s-proverkoj-zaloga-na-kradenye-aktivy",
 "ts": 1796363481
+},
+{
+"title": "Metaplanet отказывается от цели накопить 100 000 биткоинов и может продать около 15% своих запасов",
+"summary": "Metaplanet по-прежнему стремится владеть 210 000 биткоинов, но отказалась от установленного на 2027 год срока и может использовать выручку от продажи биткоинов для выкупа акций.",
+"source": "Cointelegraph",
+"link": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"ts": 1796372691
 }
 ]
 }
