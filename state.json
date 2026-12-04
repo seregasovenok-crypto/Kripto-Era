@@ -897,10 +897,14 @@
 "https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://decrypt.co/384526/elon-musk-bitcoin-safe-for-now-what-does-that-mean-exactly",
 "https://decrypt.co/384507/satoshi-era-bitcoin-stirs-oldest-ever-dormant-coins-move",
-"https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+"https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027",
+"https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum",
+"https://decrypt.co/384534/zcash-pumps-bitcoin-crashes-quantum-safe-upgrade",
+"https://www.coindesk.com/business/2026/12/04/hyperliquid-says-its-main-blockchain-is-well-positioned-to-move-to-post-quantum"
 ],
 "recent_titles": [
-"«На этот раз всё действительно кажется иначе»: криптоветераны готовятся к новым трудностям на фоне падения биткоина",
 "Nvidia выплатит 290 миллионов долларов для урегулирования затянувшегося судебного разбирательства по поводу доходов от майнинга криптовалют",
 "FCC разрешила SpaceX создать ИИ-дата-центры в космосе",
 "В пятницу истекает срок действия опционов на биткоин на сумму 7 миллиардов долларов, и самые крупные ставки сильно отличаются от октябрьских",
@@ -959,17 +963,11 @@
 "Что такое криптография на основе решеток? Внутри постквантовой безопасности",
 "Акции Strategy обвалились до рекордных значений",
 "Lido открыла кредитный протокол с проверкой залога на краденые активы",
-"Metaplanet отказывается от цели накопить 100 000 биткоинов и может продать около 15% своих запасов"
+"Metaplanet отказывается от цели накопить 100 000 биткоинов и может продать около 15% своих запасов",
+"Hyperliquid заявляет, что ее основной блокчейн «имеет все возможности для перехода к постквантовой эре»"
 ],
-"last_source": "Cointelegraph",
+"last_source": "CoinDesk",
 "posted": [
-{
-"title": "В Японии участились кражи меди с синтоистских храмов на фоне ИИ-бума",
-"summary": "В Японии участились кражи медной кровли с синтоистских храмов. Металл подорожал из-за бума искусственного интеллекта и строительства дата-центров, поэтому часть святилищ отказалась от традиционной меди в пользу нержавеющей стали, пишет Financial Times (FT).",
-"source": "ForkLog",
-"link": "https://forklog.com/news/ai/v-yaponii-uchastilis-krazhi-medi-s-sintoistskih-hramov-na-fone-ii-buma",
-"ts": 1795960599
-},
 {
 "title": "Binance выбрала для азиатского хаба Бутан вместо Сингапура и Гонконга",
 "summary": "Binance получила предварительное одобрение в Бутане от центрального банка, который работает всего 26 дней. Вот что разрешено и что запрещено.",
@@ -1172,6 +1170,13 @@
 "source": "Cointelegraph",
 "link": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "ts": 1796372691
+},
+{
+"title": "Hyperliquid заявляет, что ее основной блокчейн «имеет все возможности для перехода к постквантовой эре»",
+"summary": "",
+"source": "CoinDesk",
+"link": "https://www.coindesk.com/business/2026/12/04/hyperliquid-says-its-main-blockchain-is-well-positioned-to-move-to-post-quantum",
+"ts": 1796378229
 }
 ]
 }
