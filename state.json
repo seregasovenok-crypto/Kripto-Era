@@ -979,10 +979,15 @@
 "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf",
 "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low",
 "https://decrypt.co/384573/elon-muskbitcoin-faces-no-immediate-risk-ai-crypto-security-fears",
-"https://forklog.com/bitkoin-opuskalsya-nizhe-42-000-likvidatsii-na-kriptorynke-dostigli-3-93-mlrd"
+"https://forklog.com/bitkoin-opuskalsya-nizhe-42-000-likvidatsii-na-kriptorynke-dostigli-3-93-mlrd",
+"https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan",
+"https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://decrypt.co/384615/cftc-draws-line-sports-betting-contracts-prediction-market-rule",
+"https://ru.beincrypto.com/glavnaya-ugroza-bitkoinu-ne-ii-a-glava-strategy/"
 ],
 "recent_titles": [
-"Криптовалюты начеку: «ястребиная» позиция ФРС грозит «обвалом» в декабре",
 "Исследование: до распродажи акции компаний, связанных с ИИ, демонстрировали признаки пузыря, сравнимые с пузырем доткомов",
 "Китай, Япония, Южная Корея и АСЕАН создадут рабочую группу по трансграничным платежам в цифровых активах",
 "ESMA планирует пересмотреть реестр криптоактивов ЕС в рамках MiCA в 2027 году",
@@ -1041,17 +1046,11 @@
 "В ноябре в экономике США было потеряно 6000 рабочих мест в преддверии решения ФРС по процентной ставке",
 "Биткоину предсказали потерю доминирующего положения среди криптовалют",
 "На графике биткоина сформировался «крест смерти». Где может остановиться падение",
-"Биткоин опускался ниже $42 000, ликвидации на крипторынке достигли $3,93 млрд"
+"Биткоин опускался ниже $42 000, ликвидации на крипторынке достигли $3,93 млрд",
+"Биткоину угрожает не ИИ, а глава Strategy и его обязательства на $7,1 млрд"
 ],
-"last_source": "ForkLog",
+"last_source": "BeInCrypto",
 "posted": [
-{
-"title": "Bitmine докупила 7640 ETH",
-"summary": "За прошедшую неделю Bitmine Immersion Technologies приобрела 7640 ETH. По состоянию на 29 ноября на ее балансе находилось ~6,09 млн ETH — 4,98% предложения Ethereum. Объем заблокированных в стейкинге монет составил ~5,22 млн ETH. Совокупная стоимость криптоактивов, денежных средств и ценных бумаг…",
-"source": "ForkLog",
-"link": "https://forklog.com/bitmine-dokupila-7640-eth",
-"ts": 1796048410
-},
 {
 "title": "ЦБ пообещал убрать НДС на USDT, но замедлить переводы",
 "summary": "Банк России накануне запуска биржевых торгов криптовалютами уточнил, как будет работать новый рынок. Налог на USDT обещают убрать, переводы замедлят, а лимит для начинающих инвесторов оказался мягче, чем считалось. Об этом 30 ноября рассказал первый заместитель председателя Центрального банка…",
@@ -1254,6 +1253,13 @@
 "source": "ForkLog",
 "link": "https://forklog.com/bitkoin-opuskalsya-nizhe-42-000-likvidatsii-na-kriptorynke-dostigli-3-93-mlrd",
 "ts": 1796458233
+},
+{
+"title": "Биткоину угрожает не ИИ, а глава Strategy и его обязательства на $7,1 млрд",
+"summary": "Главная угроза для биткоина — не искусственный интеллект и не квантовые компьютеры, а глава компании Strategy. Так считает Ран Ньюнер, трейдер и ведущий программы Crypto Trader на CNBC. Свое мнение он высказал в соцсети X. Речь о Майкле Сейлоре, сооснователе и председателе совета директоров…",
+"source": "BeInCrypto",
+"link": "https://ru.beincrypto.com/glavnaya-ugroza-bitkoinu-ne-ii-a-glava-strategy/",
+"ts": 1796463776
 }
 ]
 }
