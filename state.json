@@ -998,10 +998,10 @@
 "https://ru.beincrypto.com/rynok-truda-ssha-provalilsya-no-bitkoin-zhdet-rost-stavki/",
 "https://ru.beincrypto.com/obval-bitkoina-likvidatsii-3-77-mlrd/",
 "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
-"https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns"
+"https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
+"https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp"
 ],
 "recent_titles": [
-"Биткоин превысил отметку в 61 000 $, поскольку фьючерсы на индекс Nasdaq продолжили рост, начавшийся в среду",
 "Бразильская фондовая биржа B3 выпустит стейблкоин совместно с банками",
 "Что входит в дорожную карту Ethereum: Glamsterdam, Hegotá и многое другое",
 "Сложность майнинга биткоина выросла на 7,61%",
@@ -1060,17 +1060,11 @@
 "Биткоину угрожает не ИИ, а глава Strategy и его обязательства на $7,1 млрд",
 "IBM сократила требования к ресурсам для квантовой факторизации чисел более чем вдвое",
 "Провал рынка труда США не спас биткоин: трейдеры ставят на рост ставки",
-"FinCEN откладывает запрет на переводы в США для криптобиржи MEXC из-за опасений, связанных с отмыванием денег"
+"FinCEN откладывает запрет на переводы в США для криптобиржи MEXC из-за опасений, связанных с отмыванием денег",
+"Генеральный директор Ripple заявил, что 2028 год «уже не так скоро», чтобы обеспечить квантовую устойчивость XRP"
 ],
-"last_source": "CoinDesk",
+"last_source": "Decrypt",
 "posted": [
-{
-"title": "Эксперты призвали расширить набор постквантовых алгоритмов",
-"summary": "Группа по анализу криптографических инцидентов (CIRG) призвала ускорить стандартизацию альтернативных постквантовых криптосистем. Поводом послужило исследование Anthropic.",
-"source": "ForkLog",
-"link": "https://forklog.com/news/ai/eksperty-prizvali-rasshirit-nabor-postkvantovyh-algoritmov",
-"ts": 1796108651
-},
 {
 "title": "ETH потерял 42% с начала года: ноябрь — второй худший в истории",
 "summary": "Криптовалюта Ethereum (ETH) завершила ноябрь 2026 года падением на 26,18%. Для держателей монеты это худший месяц года, а для новых покупателей это возможность войти в рынок на четверть дешевле, чем в начале ноября. С начала года курс ETH упал на 42,52%, поэтому инвесторы, купившие монету в январе…",
@@ -1273,6 +1267,13 @@
 "source": "CoinDesk",
 "link": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
 "ts": 1796484967
+},
+{
+"title": "Генеральный директор Ripple заявил, что 2028 год «уже не так скоро», чтобы обеспечить квантовую устойчивость XRP",
+"summary": "Ripple ускоряет реализацию своего плана по защите реестра XRP от будущих квантовых компьютеров, сделав его одним из главных приоритетов на 2027 год.",
+"source": "Decrypt",
+"link": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
+"ts": 1796492282
 }
 ]
 }
