@@ -971,10 +971,17 @@
 "https://decrypt.co/384548/morning-minute-bitcoin-core-developers-promise-quantum-proposals-by-end-of-january",
 "https://decrypt.co/384545/metaplanet-could-sell-15-of-its-bitcoin-ditches-100000-btc-target",
 "https://decrypt.co/384542/what-was-the-first-clue-sherlock-senators-grill-jensen-huang-over-china-chips",
-"https://ru.beincrypto.com/bitkoin-mozhet-upast-nizhe-40-000-chto-govoryat-dannye/"
+"https://ru.beincrypto.com/bitkoin-mozhet-upast-nizhe-40-000-chto-govoryat-dannye/",
+"https://ru.beincrypto.com/hyperliquid-postkvantovaya-kriptografiya/",
+"https://ru.beincrypto.com/bitcoin-padaet-nizhe-50000-v-2024/",
+"https://ru.beincrypto.com/tether-dogonyaet-czentrobanki-na-rynke-vekselej-ssha/",
+"https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf",
+"https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low",
+"https://decrypt.co/384573/elon-muskbitcoin-faces-no-immediate-risk-ai-crypto-security-fears",
+"https://forklog.com/bitkoin-opuskalsya-nizhe-42-000-likvidatsii-na-kriptorynke-dostigli-3-93-mlrd"
 ],
 "recent_titles": [
-"Neuralink получила разрешение FDA на ключевые испытания мозгового импланта",
 "Криптовалюты начеку: «ястребиная» позиция ФРС грозит «обвалом» в декабре",
 "Исследование: до распродажи акции компаний, связанных с ИИ, демонстрировали признаки пузыря, сравнимые с пузырем доткомов",
 "Китай, Япония, Южная Корея и АСЕАН создадут рабочую группу по трансграничным платежам в цифровых активах",
@@ -1033,17 +1040,11 @@
 "Standard Chartered вдвое снижает долгосрочные прогнозы по биткоину из-за рисков, связанных с ИИ и квантовыми вычислениями",
 "В ноябре в экономике США было потеряно 6000 рабочих мест в преддверии решения ФРС по процентной ставке",
 "Биткоину предсказали потерю доминирующего положения среди криптовалют",
-"На графике биткоина сформировался «крест смерти». Где может остановиться падение"
+"На графике биткоина сформировался «крест смерти». Где может остановиться падение",
+"Биткоин опускался ниже $42 000, ликвидации на крипторынке достигли $3,93 млрд"
 ],
-"last_source": "BeInCrypto",
+"last_source": "ForkLog",
 "posted": [
-{
-"title": "Отстающие правительства рискуют стать «частью угрозы» в сфере криптопреступности: RUSI",
-"summary": "В докладе RUSI содержится предупреждение о том, что наркоторговцы, лица, уклоняющиеся от санкций, и шпионы всё чаще используют одну и ту же криптоинфраструктуру для перемещения денежных средств.",
-"source": "Decrypt",
-"link": "https://decrypt.co/384239/lagging-governments-risk-becoming-part-of-the-threat-on-crypto-crime-rusi",
-"ts": 1796039483
-},
 {
 "title": "Bitmine докупила 7640 ETH",
 "summary": "За прошедшую неделю Bitmine Immersion Technologies приобрела 7640 ETH. По состоянию на 29 ноября на ее балансе находилось ~6,09 млн ETH — 4,98% предложения Ethereum. Объем заблокированных в стейкинге монет составил ~5,22 млн ETH. Совокупная стоимость криптоактивов, денежных средств и ценных бумаг…",
@@ -1246,6 +1247,13 @@
 "source": "BeInCrypto",
 "link": "https://ru.beincrypto.com/bitkoin-mozhet-upast-nizhe-40-000-chto-govoryat-dannye/",
 "ts": 1796449827
+},
+{
+"title": "Биткоин опускался ниже $42 000, ликвидации на крипторынке достигли $3,93 млрд",
+"summary": "Цена биткоина в ходе распродажи 5 декабря упала примерно до $41 800, но затем восстановилась. На момент написания первая криптовалюта торгуется в районе $44 880. За последние 24 часа объем ликвидаций на крипторынке достиг $3,93 млрд. Резкое снижение усилило давление на трейдеров, торговавших с…",
+"source": "ForkLog",
+"link": "https://forklog.com/bitkoin-opuskalsya-nizhe-42-000-likvidatsii-na-kriptorynke-dostigli-3-93-mlrd",
+"ts": 1796458233
 }
 ]
 }
