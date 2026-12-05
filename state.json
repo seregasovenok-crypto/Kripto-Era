@@ -995,10 +995,12 @@
 "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
 "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings",
 "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
-"https://ru.beincrypto.com/rynok-truda-ssha-provalilsya-no-bitkoin-zhdet-rost-stavki/"
+"https://ru.beincrypto.com/rynok-truda-ssha-provalilsya-no-bitkoin-zhdet-rost-stavki/",
+"https://ru.beincrypto.com/obval-bitkoina-likvidatsii-3-77-mlrd/",
+"https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
+"https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns"
 ],
 "recent_titles": [
-"ESMA планирует пересмотреть реестр криптоактивов ЕС в рамках MiCA в 2027 году",
 "Биткоин превысил отметку в 61 000 $, поскольку фьючерсы на индекс Nasdaq продолжили рост, начавшийся в среду",
 "Бразильская фондовая биржа B3 выпустит стейблкоин совместно с банками",
 "Что входит в дорожную карту Ethereum: Glamsterdam, Hegotá и многое другое",
@@ -1057,17 +1059,11 @@
 "Биткоин опускался ниже $42 000, ликвидации на крипторынке достигли $3,93 млрд",
 "Биткоину угрожает не ИИ, а глава Strategy и его обязательства на $7,1 млрд",
 "IBM сократила требования к ресурсам для квантовой факторизации чисел более чем вдвое",
-"Провал рынка труда США не спас биткоин: трейдеры ставят на рост ставки"
+"Провал рынка труда США не спас биткоин: трейдеры ставят на рост ставки",
+"FinCEN откладывает запрет на переводы в США для криптобиржи MEXC из-за опасений, связанных с отмыванием денег"
 ],
-"last_source": "BeInCrypto",
+"last_source": "CoinDesk",
 "posted": [
-{
-"title": "В России иностранцам из десятков стран запретили покупку криптовалют",
-"summary": "Банк России запретил покупку криптовалюты и передачу цифровых прав за рубеж для иностранцев из так называемых недружественных стран. Запрет формально действует до июня, то есть почти до вступления в силу уголовного наказания за нелегальный оборот криптоактивов.",
-"source": "Bits.media",
-"link": "https://bits.media/v-rossii-nekotorym-inostrantsam-zapretili-pokupku-kriptovalyuty/",
-"ts": 1796068665
-},
 {
 "title": "Эксперты призвали расширить набор постквантовых алгоритмов",
 "summary": "Группа по анализу криптографических инцидентов (CIRG) призвала ускорить стандартизацию альтернативных постквантовых криптосистем. Поводом послужило исследование Anthropic.",
@@ -1270,6 +1266,13 @@
 "source": "BeInCrypto",
 "link": "https://ru.beincrypto.com/rynok-truda-ssha-provalilsya-no-bitkoin-zhdet-rost-stavki/",
 "ts": 1796479076
+},
+{
+"title": "FinCEN откладывает запрет на переводы в США для криптобиржи MEXC из-за опасений, связанных с отмыванием денег",
+"summary": "",
+"source": "CoinDesk",
+"link": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
+"ts": 1796484967
 }
 ]
 }
