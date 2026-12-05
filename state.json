@@ -999,10 +999,12 @@
 "https://ru.beincrypto.com/obval-bitkoina-likvidatsii-3-77-mlrd/",
 "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
 "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
-"https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp"
+"https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
+"https://forklog.com/news/kvanty-i-ii-izmenyat-kriptoindustriyu",
+"https://ru.beincrypto.com/kitaj-v-rekordnyh-dolgah-signal-dlya-bitkoin-investorov/",
+"https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat"
 ],
 "recent_titles": [
-"Бразильская фондовая биржа B3 выпустит стейблкоин совместно с банками",
 "Что входит в дорожную карту Ethereum: Glamsterdam, Hegotá и многое другое",
 "Сложность майнинга биткоина выросла на 7,61%",
 "Хакеры взломали облачную систему ВВС США, в которой хранятся данные о противовоздушной обороне и боеприпасах",
@@ -1061,17 +1063,11 @@
 "IBM сократила требования к ресурсам для квантовой факторизации чисел более чем вдвое",
 "Провал рынка труда США не спас биткоин: трейдеры ставят на рост ставки",
 "FinCEN откладывает запрет на переводы в США для криптобиржи MEXC из-за опасений, связанных с отмыванием денег",
-"Генеральный директор Ripple заявил, что 2028 год «уже не так скоро», чтобы обеспечить квантовую устойчивость XRP"
+"Генеральный директор Ripple заявил, что 2028 год «уже не так скоро», чтобы обеспечить квантовую устойчивость XRP",
+"Биткоин восстанавливается до $44 600 на фоне того, как OpenAI и Anthropic преуменьшают угрозу шифрования"
 ],
-"last_source": "Decrypt",
+"last_source": "CoinDesk",
 "posted": [
-{
-"title": "ETH потерял 42% с начала года: ноябрь — второй худший в истории",
-"summary": "Криптовалюта Ethereum (ETH) завершила ноябрь 2026 года падением на 26,18%. Для держателей монеты это худший месяц года, а для новых покупателей это возможность войти в рынок на четверть дешевле, чем в начале ноября. С начала года курс ETH упал на 42,52%, поэтому инвесторы, купившие монету в январе…",
-"source": "BeInCrypto",
-"link": "https://ru.beincrypto.com/kurs-eth-upal-noyabr-2026/",
-"ts": 1796123467
-},
 {
 "title": "Мошенник из Лас-Вегаса получил 12 лет тюрьмы за схему майнинга криптовалюты с использованием поддельного ИИ на сумму 24 млн долларов",
 "summary": "",
@@ -1274,6 +1270,13 @@
 "source": "Decrypt",
 "link": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
 "ts": 1796492282
+},
+{
+"title": "Биткоин восстанавливается до $44 600 на фоне того, как OpenAI и Anthropic преуменьшают угрозу шифрования",
+"summary": "",
+"source": "CoinDesk",
+"link": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+"ts": 1796499921
 }
 ]
 }
