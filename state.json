@@ -985,10 +985,14 @@
 "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://decrypt.co/384615/cftc-draws-line-sports-betting-contracts-prediction-market-rule",
-"https://ru.beincrypto.com/glavnaya-ugroza-bitkoinu-ne-ii-a-glava-strategy/"
+"https://ru.beincrypto.com/glavnaya-ugroza-bitkoinu-ne-ii-a-glava-strategy/",
+"https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank",
+"https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
+"https://forklog.com/ibm-sokratila-trebovaniya-k-resursam-dlya-kvantovoj-faktorizatsii-chisel-bolee-chem-vdvoe"
 ],
 "recent_titles": [
-"Исследование: до распродажи акции компаний, связанных с ИИ, демонстрировали признаки пузыря, сравнимые с пузырем доткомов",
 "Китай, Япония, Южная Корея и АСЕАН создадут рабочую группу по трансграничным платежам в цифровых активах",
 "ESMA планирует пересмотреть реестр криптоактивов ЕС в рамках MiCA в 2027 году",
 "Биткоин превысил отметку в 61 000 $, поскольку фьючерсы на индекс Nasdaq продолжили рост, начавшийся в среду",
@@ -1047,17 +1051,11 @@
 "Биткоину предсказали потерю доминирующего положения среди криптовалют",
 "На графике биткоина сформировался «крест смерти». Где может остановиться падение",
 "Биткоин опускался ниже $42 000, ликвидации на крипторынке достигли $3,93 млрд",
-"Биткоину угрожает не ИИ, а глава Strategy и его обязательства на $7,1 млрд"
+"Биткоину угрожает не ИИ, а глава Strategy и его обязательства на $7,1 млрд",
+"IBM сократила требования к ресурсам для квантовой факторизации чисел более чем вдвое"
 ],
-"last_source": "BeInCrypto",
+"last_source": "ForkLog",
 "posted": [
-{
-"title": "ЦБ пообещал убрать НДС на USDT, но замедлить переводы",
-"summary": "Банк России накануне запуска биржевых торгов криптовалютами уточнил, как будет работать новый рынок. Налог на USDT обещают убрать, переводы замедлят, а лимит для начинающих инвесторов оказался мягче, чем считалось. Об этом 30 ноября рассказал первый заместитель председателя Центрального банка…",
-"source": "BeInCrypto",
-"link": "https://ru.beincrypto.com/nds-na-usdt-otmenyat-a-perevody-za-rubezh-pritormozyat/",
-"ts": 1796053918
-},
 {
 "title": "Компания Bitmine Тома Ли добавляет 12,5 млн $ в Ethereum, ссылаясь на опасения, что шифрование может быть взломано",
 "summary": "Председатель Том Ли указал на опасения, что ИИ может взломать такие системы шифрования, как 2048-битный RSA, чтобы доказать, что учреждения массово перейдут на расчеты с использованием блокчейна. Однако криптографы утверждают, что полученный результат не представляет угрозы для биткоина или эфириума.",
@@ -1260,6 +1258,13 @@
 "source": "BeInCrypto",
 "link": "https://ru.beincrypto.com/glavnaya-ugroza-bitkoinu-ne-ii-a-glava-strategy/",
 "ts": 1796463776
+},
+{
+"title": "IBM сократила требования к ресурсам для квантовой факторизации чисел более чем вдвое",
+"summary": "Исследователи IBM Research представили оптимизированный квантовый алгоритм факторизации целых чисел. В отдельных сценариях он позволяет сократить необходимое количество логических кубитов более чем на 50%, а число операций Тоффоли — примерно на 40%. Результаты могут иметь значение для оценки угрозы…",
+"source": "ForkLog",
+"link": "https://forklog.com/ibm-sokratila-trebovaniya-k-resursam-dlya-kvantovoj-faktorizatsii-chisel-bolee-chem-vdvoe",
+"ts": 1796470968
 }
 ]
 }
