@@ -990,10 +990,14 @@
 "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
-"https://forklog.com/ibm-sokratila-trebovaniya-k-resursam-dlya-kvantovoj-faktorizatsii-chisel-bolee-chem-vdvoe"
+"https://forklog.com/ibm-sokratila-trebovaniya-k-resursam-dlya-kvantovoj-faktorizatsii-chisel-bolee-chem-vdvoe",
+"https://bits.media/bitkoin-po-35-000-vse-prognozy-dlya-glavnoy-kriptovalyuty/",
+"https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
+"https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings",
+"https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
+"https://ru.beincrypto.com/rynok-truda-ssha-provalilsya-no-bitkoin-zhdet-rost-stavki/"
 ],
 "recent_titles": [
-"Китай, Япония, Южная Корея и АСЕАН создадут рабочую группу по трансграничным платежам в цифровых активах",
 "ESMA планирует пересмотреть реестр криптоактивов ЕС в рамках MiCA в 2027 году",
 "Биткоин превысил отметку в 61 000 $, поскольку фьючерсы на индекс Nasdaq продолжили рост, начавшийся в среду",
 "Бразильская фондовая биржа B3 выпустит стейблкоин совместно с банками",
@@ -1052,17 +1056,11 @@
 "На графике биткоина сформировался «крест смерти». Где может остановиться падение",
 "Биткоин опускался ниже $42 000, ликвидации на крипторынке достигли $3,93 млрд",
 "Биткоину угрожает не ИИ, а глава Strategy и его обязательства на $7,1 млрд",
-"IBM сократила требования к ресурсам для квантовой факторизации чисел более чем вдвое"
+"IBM сократила требования к ресурсам для квантовой факторизации чисел более чем вдвое",
+"Провал рынка труда США не спас биткоин: трейдеры ставят на рост ставки"
 ],
-"last_source": "ForkLog",
+"last_source": "BeInCrypto",
 "posted": [
-{
-"title": "Компания Bitmine Тома Ли добавляет 12,5 млн $ в Ethereum, ссылаясь на опасения, что шифрование может быть взломано",
-"summary": "Председатель Том Ли указал на опасения, что ИИ может взломать такие системы шифрования, как 2048-битный RSA, чтобы доказать, что учреждения массово перейдут на расчеты с использованием блокчейна. Однако криптографы утверждают, что полученный результат не представляет угрозы для биткоина или эфириума.",
-"source": "Decrypt",
-"link": "https://decrypt.co/384260/tom-lee-bitmine-ethereum-fears-encryption-may-be-cracked",
-"ts": 1796061265
-},
 {
 "title": "В России иностранцам из десятков стран запретили покупку криптовалют",
 "summary": "Банк России запретил покупку криптовалюты и передачу цифровых прав за рубеж для иностранцев из так называемых недружественных стран. Запрет формально действует до июня, то есть почти до вступления в силу уголовного наказания за нелегальный оборот криптоактивов.",
@@ -1265,6 +1263,13 @@
 "source": "ForkLog",
 "link": "https://forklog.com/ibm-sokratila-trebovaniya-k-resursam-dlya-kvantovoj-faktorizatsii-chisel-bolee-chem-vdvoe",
 "ts": 1796470968
+},
+{
+"title": "Провал рынка труда США не спас биткоин: трейдеры ставят на рост ставки",
+"summary": "США в ноябре потеряли 6 000 рабочих мест, но рынок по-прежнему почти уверен в повышении ставки. На платформе прогнозов Kalshi шансы на повышение на 0,25 процентного пункта на заседании Федеральной резервной системы (ФРС) США 9 декабря держатся на уровне 95%. Данные о занятости вышли 4 декабря…",
+"source": "BeInCrypto",
+"link": "https://ru.beincrypto.com/rynok-truda-ssha-provalilsya-no-bitkoin-zhdet-rost-stavki/",
+"ts": 1796479076
 }
 ]
 }
