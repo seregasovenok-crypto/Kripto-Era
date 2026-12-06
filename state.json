@@ -1025,10 +1025,10 @@
 "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
 "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
-"https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+"https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://forklog.com/fincen-na-30-dnej-otlozhil-zapret-na-perevody-s-uchastiem-mexc"
 ],
 "recent_titles": [
-"Сложность майнинга биткоина выросла на 7,61%",
 "Хакеры взломали облачную систему ВВС США, в которой хранятся данные о противовоздушной обороне и боеприпасах",
 "Криптокиты накапливают BTC, несмотря на сокращение подушки прибыли",
 "Квинтиллионы токенов ACE через мост Fusionist, утечка менеджера паролей 1Password и другие события кибербезопасности",
@@ -1087,17 +1087,11 @@
 "FinCEN откладывает запрет на переводы в США для криптобиржи MEXC из-за опасений, связанных с отмыванием денег",
 "Генеральный директор Ripple заявил, что 2028 год «уже не так скоро», чтобы обеспечить квантовую устойчивость XRP",
 "Биткоин восстанавливается до $44 600 на фоне того, как OpenAI и Anthropic преуменьшают угрозу шифрования",
-"OpenAI и Anthropic заявляют, что криптография имеет слабые места, но не сталкивается с непосредственной угрозой"
+"OpenAI и Anthropic заявляют, что криптография имеет слабые места, но не сталкивается с непосредственной угрозой",
+"FinCEN на 30 дней отложил запрет на переводы с участием MEXC"
 ],
-"last_source": "Cointelegraph",
+"last_source": "ForkLog",
 "posted": [
-{
-"title": "Криптобанки вместо платежных агентов: что ждет белорусский бизнес",
-"summary": "В Беларуси формируется новый сегмент — криптобанки. Один из претендентов на этот статус — ЗАО «Уайт Бэнк». В организации рассказали, что готовы предложить экспортерам. Компания заявляет о 10 продуктах для бизнеса — от расчетов по внешнеторговым сделкам до криптогарантий, которые могут стать…",
-"source": "BeInCrypto",
-"link": "https://ru.beincrypto.com/kriptobank-belarus-uait-bank-produkty-dlya-biznesa/",
-"ts": 1796143558
-},
 {
 "title": "Первый день криптоторгов на российских фондовых биржах завершился без сделок с USDT",
 "summary": "Ни одной сделки со стейблкоином USDT не заключили российские инвесторы в день начала госрегулируемых торгов криптовалютами, показывают данные Московской биржи и Санкт-Петербургской биржи.",
@@ -1300,6 +1294,13 @@
 "source": "Cointelegraph",
 "link": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "ts": 1796544480
+},
+{
+"title": "FinCEN на 30 дней отложил запрет на переводы с участием MEXC",
+"summary": "Сеть по борьбе с финансовыми преступлениями Минфина США перенесла на 30 дней вступление в силу запрета на переводы с участием биржи MEXC Global. Американским финансовым организациям придется прекратить такие операции с 9 января 2027 года, а не с 10 декабря. Остальные условия приказа не изменились…",
+"source": "ForkLog",
+"link": "https://forklog.com/fincen-na-30-dnej-otlozhil-zapret-na-perevody-s-uchastiem-mexc",
+"ts": 1796550201
 }
 ]
 }
