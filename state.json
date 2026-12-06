@@ -1027,10 +1027,10 @@
 "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
 "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://forklog.com/fincen-na-30-dnej-otlozhil-zapret-na-perevody-s-uchastiem-mexc",
-"https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai"
+"https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
+"https://forklog.com/news/cftc-utverdila-kriterii-proverki-sportivnyh-kontraktov-na-rynkah-predskazanij"
 ],
 "recent_titles": [
-"Криптокиты накапливают BTC, несмотря на сокращение подушки прибыли",
 "Квинтиллионы токенов ACE через мост Fusionist, утечка менеджера паролей 1Password и другие события кибербезопасности",
 "Binance получает предварительное одобрение и планирует открыть азиатский хаб в Бутане",
 "Связанный с Трампом криптотокен WLFI упал на 50% до рекордно низкого уровня",
@@ -1089,17 +1089,11 @@
 "Биткоин восстанавливается до $44 600 на фоне того, как OpenAI и Anthropic преуменьшают угрозу шифрования",
 "OpenAI и Anthropic заявляют, что криптография имеет слабые места, но не сталкивается с непосредственной угрозой",
 "FinCEN на 30 дней отложил запрет на переводы с участием MEXC",
-"По словам Anthropic и OpenAI, обнаруженные ИИ уязвимости в криптографии не представляют собой «непосредственную угрозу»."
+"По словам Anthropic и OpenAI, обнаруженные ИИ уязвимости в криптографии не представляют собой «непосредственную угрозу».",
+"CFTC утвердила критерии проверки спортивных контрактов на рынках предсказаний"
 ],
-"last_source": "Decrypt",
+"last_source": "ForkLog",
 "posted": [
-{
-"title": "Binance более года держала на должности руководителя сотрудника, который переводил деньги, связанные с наркоторговцами: NYT",
-"summary": "По данным The New York Times, Хосе Давид Роа Сантана совершал сделки на сотни тысяч долларов с пользователями, отправлявшими средства банде «Трен-де-Арагуа», однако Binance продолжала сотрудничать с ним более года после того, как власти США отметили его счет.",
-"source": "Decrypt",
-"link": "https://decrypt.co/384377/binance-executive-moved-money-drug-traffickers-nyt",
-"ts": 1796158566
-},
 {
 "title": "Четыре из девяти индикаторов дна биткоина сработали — цена упала на 50% от максимума",
 "summary": "Glassnode выявила, что четыре из девяти индикаторов дна биткоина находятся на исторически низких уровнях, однако падение пока неглубокое. Это капитуляция?",
@@ -1302,6 +1296,13 @@
 "source": "Decrypt",
 "link": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
 "ts": 1796557264
+},
+{
+"title": "CFTC утвердила критерии проверки спортивных контрактов на рынках предсказаний",
+"summary": "Комиссия по срочной биржевой торговле США (CFTC) утвердила окончательное правило, по которому будет решать, какие событийные контракты допустимы на рынках предсказаний. По оценке регулятора, торги на итоговые результаты матчей вряд ли противоречат общественным интересам, а на травмы игроков и…",
+"source": "ForkLog",
+"link": "https://forklog.com/news/cftc-utverdila-kriterii-proverki-sportivnyh-kontraktov-na-rynkah-predskazanij",
+"ts": 1796565308
 }
 ]
 }
