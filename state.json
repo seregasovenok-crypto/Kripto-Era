@@ -1029,10 +1029,10 @@
 "https://forklog.com/fincen-na-30-dnej-otlozhil-zapret-na-perevody-s-uchastiem-mexc",
 "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
 "https://forklog.com/news/cftc-utverdila-kriterii-proverki-sportivnyh-kontraktov-na-rynkah-predskazanij",
-"https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw"
+"https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+"https://ru.beincrypto.com/brazhnikov-skandal-nvidia-zaprety-na-chipy/"
 ],
 "recent_titles": [
-"Binance получает предварительное одобрение и планирует открыть азиатский хаб в Бутане",
 "Связанный с Трампом криптотокен WLFI упал на 50% до рекордно низкого уровня",
 "Связанный с Трампом токен WLFI обвалился более чем на 50%",
 "Джастин Сан призывает исключить из листинга токен WLFI, связанный с семьей Трампа",
@@ -1091,17 +1091,11 @@
 "FinCEN на 30 дней отложил запрет на переводы с участием MEXC",
 "По словам Anthropic и OpenAI, обнаруженные ИИ уязвимости в криптографии не представляют собой «непосредственную угрозу».",
 "CFTC утвердила критерии проверки спортивных контрактов на рынках предсказаний",
-"Пользователям Tornado Cash рекомендовано «спокойно» вывести средства, поскольку Ethereum Foundation выявил уязвимость BN254"
+"Пользователям Tornado Cash рекомендовано «спокойно» вывести средства, поскольку Ethereum Foundation выявил уязвимость BN254",
+"Запреты не гарантируют США лидерства — Бражников о деле Хуанга"
 ],
-"last_source": "Decrypt",
+"last_source": "BeInCrypto",
 "posted": [
-{
-"title": "По словам контролера, OCC «проведет проверку» в связи с депегом стейблкоина World Liberty от 1 доллара США.",
-"summary": "Джонатан Гулд заявил, что регулятор изучит падение курса стейблкоина, связанного с Трампом, до 0,94 доллара, поскольку законодатели также поставили под сомнение его банковскую лицензию.",
-"source": "Decrypt",
-"link": "https://decrypt.co/384406/occ-to-look-into-world-libertys-usd1-depeg-comptroller-tells-congress",
-"ts": 1796209559
-},
 {
 "title": "ЭКСКЛЮЗИВ: Как THORChain возобновил торговлю эфиром после взлома Bybit на 1,5 млрд $",
 "summary": "Ноды, зарегистрированные в двух кошельках, отдали 11 из 19 голосов за возобновление свопов эфира, поскольку хакеры переводили украденные средства после взлома Bybit на сумму 1,5 миллиарда долларов. Один из двух кошельков был связан с соучредителем Чадом Баррафордом.",
@@ -1304,6 +1298,13 @@
 "source": "Decrypt",
 "link": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
 "ts": 1796571341
+},
+{
+"title": "Запреты не гарантируют США лидерства — Бражников о деле Хуанга",
+"summary": "Исполнительный директор РАКИБ Александр Бражников, в эксклюзивном комментарии BeInCrypto полагает, что нужно отделять обвинения против главы Nvidia Дженсена Хуанга от более глубокого конфликта между бизнесом и государственной политикой. По его словам, запреты могут затруднить технологическое…",
+"source": "BeInCrypto",
+"link": "https://ru.beincrypto.com/brazhnikov-skandal-nvidia-zaprety-na-chipy/",
+"ts": 1796578510
 }
 ]
 }
