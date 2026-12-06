@@ -1024,10 +1024,10 @@
 "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
-"https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe"
+"https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
+"https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ],
 "recent_titles": [
-"Что входит в дорожную карту Ethereum: Glamsterdam, Hegotá и многое другое",
 "Сложность майнинга биткоина выросла на 7,61%",
 "Хакеры взломали облачную систему ВВС США, в которой хранятся данные о противовоздушной обороне и боеприпасах",
 "Криптокиты накапливают BTC, несмотря на сокращение подушки прибыли",
@@ -1086,17 +1086,11 @@
 "Провал рынка труда США не спас биткоин: трейдеры ставят на рост ставки",
 "FinCEN откладывает запрет на переводы в США для криптобиржи MEXC из-за опасений, связанных с отмыванием денег",
 "Генеральный директор Ripple заявил, что 2028 год «уже не так скоро», чтобы обеспечить квантовую устойчивость XRP",
-"Биткоин восстанавливается до $44 600 на фоне того, как OpenAI и Anthropic преуменьшают угрозу шифрования"
+"Биткоин восстанавливается до $44 600 на фоне того, как OpenAI и Anthropic преуменьшают угрозу шифрования",
+"OpenAI и Anthropic заявляют, что криптография имеет слабые места, но не сталкивается с непосредственной угрозой"
 ],
-"last_source": "CoinDesk",
+"last_source": "Cointelegraph",
 "posted": [
-{
-"title": "Мошенник из Лас-Вегаса получил 12 лет тюрьмы за схему майнинга криптовалюты с использованием поддельного ИИ на сумму 24 млн долларов",
-"summary": "",
-"source": "CoinDesk",
-"link": "https://www.coindesk.com/policy/2026/12/01/las-vegas-fraudster-gets-12-years-in-prison-for-usd24-million-fake-ai-crypto-mining-scheme",
-"ts": 1796136992
-},
 {
 "title": "Криптобанки вместо платежных агентов: что ждет белорусский бизнес",
 "summary": "В Беларуси формируется новый сегмент — криптобанки. Один из претендентов на этот статус — ЗАО «Уайт Бэнк». В организации рассказали, что готовы предложить экспортерам. Компания заявляет о 10 продуктах для бизнеса — от расчетов по внешнеторговым сделкам до криптогарантий, которые могут стать…",
@@ -1299,6 +1293,13 @@
 "source": "CoinDesk",
 "link": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
 "ts": 1796499921
+},
+{
+"title": "OpenAI и Anthropic заявляют, что криптография имеет слабые места, но не сталкивается с непосредственной угрозой",
+"summary": "Компании, работающие в сфере ИИ, заявили, что математические уязвимости существовали всегда, и высказались за более быстрый переход к постквантовой криптографии.",
+"source": "Cointelegraph",
+"link": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"ts": 1796544480
 }
 ]
 }
