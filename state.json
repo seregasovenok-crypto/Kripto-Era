@@ -1028,10 +1028,10 @@
 "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://forklog.com/fincen-na-30-dnej-otlozhil-zapret-na-perevody-s-uchastiem-mexc",
 "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
-"https://forklog.com/news/cftc-utverdila-kriterii-proverki-sportivnyh-kontraktov-na-rynkah-predskazanij"
+"https://forklog.com/news/cftc-utverdila-kriterii-proverki-sportivnyh-kontraktov-na-rynkah-predskazanij",
+"https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw"
 ],
 "recent_titles": [
-"Квинтиллионы токенов ACE через мост Fusionist, утечка менеджера паролей 1Password и другие события кибербезопасности",
 "Binance получает предварительное одобрение и планирует открыть азиатский хаб в Бутане",
 "Связанный с Трампом криптотокен WLFI упал на 50% до рекордно низкого уровня",
 "Связанный с Трампом токен WLFI обвалился более чем на 50%",
@@ -1090,17 +1090,11 @@
 "OpenAI и Anthropic заявляют, что криптография имеет слабые места, но не сталкивается с непосредственной угрозой",
 "FinCEN на 30 дней отложил запрет на переводы с участием MEXC",
 "По словам Anthropic и OpenAI, обнаруженные ИИ уязвимости в криптографии не представляют собой «непосредственную угрозу».",
-"CFTC утвердила критерии проверки спортивных контрактов на рынках предсказаний"
+"CFTC утвердила критерии проверки спортивных контрактов на рынках предсказаний",
+"Пользователям Tornado Cash рекомендовано «спокойно» вывести средства, поскольку Ethereum Foundation выявил уязвимость BN254"
 ],
-"last_source": "ForkLog",
+"last_source": "Decrypt",
 "posted": [
-{
-"title": "Четыре из девяти индикаторов дна биткоина сработали — цена упала на 50% от максимума",
-"summary": "Glassnode выявила, что четыре из девяти индикаторов дна биткоина находятся на исторически низких уровнях, однако падение пока неглубокое. Это капитуляция?",
-"source": "BeInCrypto",
-"link": "https://ru.beincrypto.com/bitcoin-dno-indikatory-slabyj-spadok-kapitulyaciya/",
-"ts": 1796194983
-},
 {
 "title": "По словам контролера, OCC «проведет проверку» в связи с депегом стейблкоина World Liberty от 1 доллара США.",
 "summary": "Джонатан Гулд заявил, что регулятор изучит падение курса стейблкоина, связанного с Трампом, до 0,94 доллара, поскольку законодатели также поставили под сомнение его банковскую лицензию.",
@@ -1303,6 +1297,13 @@
 "source": "ForkLog",
 "link": "https://forklog.com/news/cftc-utverdila-kriterii-proverki-sportivnyh-kontraktov-na-rynkah-predskazanij",
 "ts": 1796565308
+},
+{
+"title": "Пользователям Tornado Cash рекомендовано «спокойно» вывести средства, поскольку Ethereum Foundation выявил уязвимость BN254",
+"summary": "Ethereum Foundation заявляет, что кривая, используемая Tornado Cash и другими инструментами обеспечения конфиденциальности, небезопасна даже в отношении неквантовых атак.",
+"source": "Decrypt",
+"link": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+"ts": 1796571341
 }
 ]
 }
