@@ -1026,10 +1026,10 @@
 "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
 "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
 "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://forklog.com/fincen-na-30-dnej-otlozhil-zapret-na-perevody-s-uchastiem-mexc"
+"https://forklog.com/fincen-na-30-dnej-otlozhil-zapret-na-perevody-s-uchastiem-mexc",
+"https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai"
 ],
 "recent_titles": [
-"Хакеры взломали облачную систему ВВС США, в которой хранятся данные о противовоздушной обороне и боеприпасах",
 "Криптокиты накапливают BTC, несмотря на сокращение подушки прибыли",
 "Квинтиллионы токенов ACE через мост Fusionist, утечка менеджера паролей 1Password и другие события кибербезопасности",
 "Binance получает предварительное одобрение и планирует открыть азиатский хаб в Бутане",
@@ -1088,17 +1088,11 @@
 "Генеральный директор Ripple заявил, что 2028 год «уже не так скоро», чтобы обеспечить квантовую устойчивость XRP",
 "Биткоин восстанавливается до $44 600 на фоне того, как OpenAI и Anthropic преуменьшают угрозу шифрования",
 "OpenAI и Anthropic заявляют, что криптография имеет слабые места, но не сталкивается с непосредственной угрозой",
-"FinCEN на 30 дней отложил запрет на переводы с участием MEXC"
+"FinCEN на 30 дней отложил запрет на переводы с участием MEXC",
+"По словам Anthropic и OpenAI, обнаруженные ИИ уязвимости в криптографии не представляют собой «непосредственную угрозу»."
 ],
-"last_source": "ForkLog",
+"last_source": "Decrypt",
 "posted": [
-{
-"title": "Первый день криптоторгов на российских фондовых биржах завершился без сделок с USDT",
-"summary": "Ни одной сделки со стейблкоином USDT не заключили российские инвесторы в день начала госрегулируемых торгов криптовалютами, показывают данные Московской биржи и Санкт-Петербургской биржи.",
-"source": "Bits.media",
-"link": "https://bits.media/pervyy-den-kriptotorgov-na-rossiyskikh-fondovykh-birzhakh-zavershilsya-bez-sdelok-s-usdt/",
-"ts": 1796150773
-},
 {
 "title": "Binance более года держала на должности руководителя сотрудника, который переводил деньги, связанные с наркоторговцами: NYT",
 "summary": "По данным The New York Times, Хосе Давид Роа Сантана совершал сделки на сотни тысяч долларов с пользователями, отправлявшими средства банде «Трен-де-Арагуа», однако Binance продолжала сотрудничать с ним более года после того, как власти США отметили его счет.",
@@ -1301,6 +1295,13 @@
 "source": "ForkLog",
 "link": "https://forklog.com/fincen-na-30-dnej-otlozhil-zapret-na-perevody-s-uchastiem-mexc",
 "ts": 1796550201
+},
+{
+"title": "По словам Anthropic и OpenAI, обнаруженные ИИ уязвимости в криптографии не представляют собой «непосредственную угрозу».",
+"summary": "Компании, занимающиеся разработкой ИИ, заявляют, что их открытия не влияют на постквантовые стандарты, в то время как держатели биткоина за два дня понесли рекордные убытки в размере 9 миллиардов долларов.",
+"source": "Decrypt",
+"link": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
+"ts": 1796557264
 }
 ]
 }
