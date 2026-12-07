@@ -1055,10 +1055,15 @@
 "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://forklog.com/news/kiberataki-zatronuli-postavshhikov-tesla-i-apple",
 "https://ru.beincrypto.com/otskok-bitkoina-luchshij-den-bez-likvidnosti/",
-"https://decrypt.co/384739/blackrock-coinbase-galaxy-bitcoin-quantum-defense-plan"
+"https://decrypt.co/384739/blackrock-coinbase-galaxy-bitcoin-quantum-defense-plan",
+"https://bits.media/prostye-sposoby-zashchitit-svoyu-kriptovalyutu-ot-atak-s-ispolzovaniem-ii/",
+"https://bits.media/vlasti-ssha-mogut-zhestko-ogranichit-ii-issledovaniya-kriptografii/",
+"https://bits.media/neizvestnye-vyveli-iz-dory-v-seti-arbitrum-aktivy-na-2-31-mln/",
+"https://bits.media/bitkoin-massovo-skupayut-na-prosadke-tseny/",
+"https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ],
 "recent_titles": [
-"В CryptoQuant назвали рост предложения USDT условием устойчивого восстановления биткоина",
 "Агенты с ИИ уже могут переводить деньги — кто несет ответственность, когда они ошибаются?",
 "В Японии участились кражи меди с синтоистских храмов на фоне ИИ-бума",
 "Binance выбрала для азиатского хаба Бутан вместо Сингапура и Гонконга",
@@ -1117,17 +1122,11 @@
 "Регуляторы Великобритании планируют ввести постоянный режим для токенизированных ценных бумаг к 2028 году",
 "Кибератаки затронули поставщиков Tesla и Apple",
 "Лучший день биткоина за 10 месяцев: отскоку не хватает ликвидности",
-"BlackRock, Coinbase и Galaxy поддерживают план квантовой защиты Биткоина"
+"BlackRock, Coinbase и Galaxy поддерживают план квантовой защиты Биткоина",
+"BlackRock и Fidelity поддерживают план по защите Биткоина от квантовых атак"
 ],
-"last_source": "Decrypt",
+"last_source": "Cointelegraph",
 "posted": [
-{
-"title": "Lido открыла кредитный протокол с проверкой залога на краденые активы",
-"summary": "Команда Lido запустила кредитную платформу Lido Lend на базе форка Morpho Blue. Новый залог в ней становится доступен для займов не сразу: сначала его проверяют независимые операторы из Guardian Security Council. На рынке ETH/wstETH ожидание обычно длится 2-8 часов, максимум 48. Так Lido хочет…",
-"source": "ForkLog",
-"link": "https://forklog.com/lido-otkryla-kreditnyj-protokol-s-proverkoj-zaloga-na-kradenye-aktivy",
-"ts": 1796363481
-},
 {
 "title": "Metaplanet отказывается от цели накопить 100 000 биткоинов и может продать около 15% своих запасов",
 "summary": "Metaplanet по-прежнему стремится владеть 210 000 биткоинов, но отказалась от установленного на 2027 год срока и может использовать выручку от продажи биткоинов для выкупа акций.",
@@ -1330,6 +1329,13 @@
 "source": "Decrypt",
 "link": "https://decrypt.co/384739/blackrock-coinbase-galaxy-bitcoin-quantum-defense-plan",
 "ts": 1796666053
+},
+{
+"title": "BlackRock и Fidelity поддерживают план по защите Биткоина от квантовых атак",
+"summary": "Девять членов Консорциума по безопасности Биткоина обязались выделить ресурсы для внедрения постквантовых подписей в сети Биткоина.",
+"source": "Cointelegraph",
+"link": "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"ts": 1796675174
 }
 ]
 }
