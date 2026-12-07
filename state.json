@@ -1050,10 +1050,12 @@
 "https://ru.beincrypto.com/bank-of-america-patent-xrp-ledger/",
 "https://forklog.com/news/kvantovyj-nalog-rynok-otsenil-bitkoin-po-gotovnosti-k-budushhemu",
 "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://decrypt.co/384672/uk-regulators-target-2028-for-permanent-tokenized-securities-regime"
+"https://decrypt.co/384672/uk-regulators-target-2028-for-permanent-tokenized-securities-regime",
+"https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://forklog.com/news/kiberataki-zatronuli-postavshhikov-tesla-i-apple"
 ],
 "recent_titles": [
-"Центральный банк Латвии отказывается от планов по созданию резервов в биткоинах и занимает осторожную позицию в отношении токенизации",
 "Использование ИИ стремительно растет, но расходы застопорились. Вот что это значит",
 "Маск заявляет, что Google заинтересована в аренде дополнительных вычислительных мощностей у SpaceX",
 "В CryptoQuant назвали рост предложения USDT условием устойчивого восстановления биткоина",
@@ -1112,17 +1114,11 @@
 "TON начнет подготовку кошельков к квантовой угрозе с резервных ключей",
 "Bank of America получил патент на систему идентификации с XRP Ledger",
 "Квантовый налог: рынок оценил биткоин по готовности к будущему",
-"Регуляторы Великобритании планируют ввести постоянный режим для токенизированных ценных бумаг к 2028 году"
+"Регуляторы Великобритании планируют ввести постоянный режим для токенизированных ценных бумаг к 2028 году",
+"Кибератаки затронули поставщиков Tesla и Apple"
 ],
-"last_source": "Decrypt",
+"last_source": "ForkLog",
 "posted": [
-{
-"title": "IBM и AWS займутся внедрением ИИ в компаниях Азиатско-Тихоокеанского региона",
-"summary": "IBM и AWS открыли Азиатско-Тихоокеанский центр компетенций в рамках пятилетнего стратегического сотрудничества. Стуктура поможет организациям региона модернизировать технологическую инфраструктуру и внедрить ИИ в рабочие процессы. Клиенты получат доступ к библиотеке IBM Consulting Advantage, в…",
-"source": "ForkLog",
-"link": "https://forklog.com/ibm-i-aws-zajmutsya-vnedreniem-ii-v-kompaniyah-aziatsko-tihookeanskogo-regiona",
-"ts": 1796310828
-},
 {
 "title": "Что такое криптография на основе решеток? Внутри постквантовой безопасности",
 "summary": "Криптография на основе решеток лежит в основе новых стандартов, созданных для противостояния квантовым компьютерам. Рассказываем, как она работает и почему ИИ привлек к ней внимание.",
@@ -1325,6 +1321,13 @@
 "source": "Decrypt",
 "link": "https://decrypt.co/384672/uk-regulators-target-2028-for-permanent-tokenized-securities-regime",
 "ts": 1796644033
+},
+{
+"title": "Кибератаки затронули поставщиков Tesla и Apple",
+"summary": "Производитель аккумуляторов LG Energy Solution остановил работу всех 15 заводов после кибератаки. За несколько дней до этого о взломе сообщила Foxconn, которая собирает технику Apple.",
+"source": "ForkLog",
+"link": "https://forklog.com/news/kiberataki-zatronuli-postavshhikov-tesla-i-apple",
+"ts": 1796653203
 }
 ]
 }
