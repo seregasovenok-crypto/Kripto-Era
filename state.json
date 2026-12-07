@@ -1054,10 +1054,10 @@
 "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://forklog.com/news/kiberataki-zatronuli-postavshhikov-tesla-i-apple",
-"https://ru.beincrypto.com/otskok-bitkoina-luchshij-den-bez-likvidnosti/"
+"https://ru.beincrypto.com/otskok-bitkoina-luchshij-den-bez-likvidnosti/",
+"https://decrypt.co/384739/blackrock-coinbase-galaxy-bitcoin-quantum-defense-plan"
 ],
 "recent_titles": [
-"Маск заявляет, что Google заинтересована в аренде дополнительных вычислительных мощностей у SpaceX",
 "В CryptoQuant назвали рост предложения USDT условием устойчивого восстановления биткоина",
 "Агенты с ИИ уже могут переводить деньги — кто несет ответственность, когда они ошибаются?",
 "В Японии участились кражи меди с синтоистских храмов на фоне ИИ-бума",
@@ -1116,17 +1116,11 @@
 "Квантовый налог: рынок оценил биткоин по готовности к будущему",
 "Регуляторы Великобритании планируют ввести постоянный режим для токенизированных ценных бумаг к 2028 году",
 "Кибератаки затронули поставщиков Tesla и Apple",
-"Лучший день биткоина за 10 месяцев: отскоку не хватает ликвидности"
+"Лучший день биткоина за 10 месяцев: отскоку не хватает ликвидности",
+"BlackRock, Coinbase и Galaxy поддерживают план квантовой защиты Биткоина"
 ],
-"last_source": "BeInCrypto",
+"last_source": "Decrypt",
 "posted": [
-{
-"title": "Акции Strategy обвалились до рекордных значений",
-"summary": "Компания Strategy, возглавляемая Майклом Сэйлором (Michael Saylor) не выдержала давления обвала биткоина. На открытии торгов в США в четверг, 3 декабря, ее акции упали на 17%. С начала года бумаги Strategy подешевели на 50% и сейчас торгуются около $72 за штуку.",
-"source": "Bits.media",
-"link": "https://bits.media/aktsii-strategy-obvalilis-do-rekordnykh-znacheniy/",
-"ts": 1796331342
-},
 {
 "title": "Lido открыла кредитный протокол с проверкой залога на краденые активы",
 "summary": "Команда Lido запустила кредитную платформу Lido Lend на базе форка Morpho Blue. Новый залог в ней становится доступен для займов не сразу: сначала его проверяют независимые операторы из Guardian Security Council. На рынке ETH/wstETH ожидание обычно длится 2-8 часов, максимум 48. Так Lido хочет…",
@@ -1329,6 +1323,13 @@
 "source": "BeInCrypto",
 "link": "https://ru.beincrypto.com/otskok-bitkoina-luchshij-den-bez-likvidnosti/",
 "ts": 1796658903
+},
+{
+"title": "BlackRock, Coinbase и Galaxy поддерживают план квантовой защиты Биткоина",
+"summary": "Консорциум Bitcoin Security Consortium обязался финансировать, анализировать и тестировать план разработчиков по добавлению постквантовых подписей, соблюдая при этом открытый процесс разработки Биткоина.",
+"source": "Decrypt",
+"link": "https://decrypt.co/384739/blackrock-coinbase-galaxy-bitcoin-quantum-defense-plan",
+"ts": 1796666053
 }
 ]
 }
