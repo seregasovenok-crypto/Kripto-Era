@@ -1053,10 +1053,10 @@
 "https://decrypt.co/384672/uk-regulators-target-2028-for-permanent-tokenized-securities-regime",
 "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://forklog.com/news/kiberataki-zatronuli-postavshhikov-tesla-i-apple"
+"https://forklog.com/news/kiberataki-zatronuli-postavshhikov-tesla-i-apple",
+"https://ru.beincrypto.com/otskok-bitkoina-luchshij-den-bez-likvidnosti/"
 ],
 "recent_titles": [
-"Использование ИИ стремительно растет, но расходы застопорились. Вот что это значит",
 "Маск заявляет, что Google заинтересована в аренде дополнительных вычислительных мощностей у SpaceX",
 "В CryptoQuant назвали рост предложения USDT условием устойчивого восстановления биткоина",
 "Агенты с ИИ уже могут переводить деньги — кто несет ответственность, когда они ошибаются?",
@@ -1115,17 +1115,11 @@
 "Bank of America получил патент на систему идентификации с XRP Ledger",
 "Квантовый налог: рынок оценил биткоин по готовности к будущему",
 "Регуляторы Великобритании планируют ввести постоянный режим для токенизированных ценных бумаг к 2028 году",
-"Кибератаки затронули поставщиков Tesla и Apple"
+"Кибератаки затронули поставщиков Tesla и Apple",
+"Лучший день биткоина за 10 месяцев: отскоку не хватает ликвидности"
 ],
-"last_source": "ForkLog",
+"last_source": "BeInCrypto",
 "posted": [
-{
-"title": "Что такое криптография на основе решеток? Внутри постквантовой безопасности",
-"summary": "Криптография на основе решеток лежит в основе новых стандартов, созданных для противостояния квантовым компьютерам. Рассказываем, как она работает и почему ИИ привлек к ней внимание.",
-"source": "Decrypt",
-"link": "https://decrypt.co/resources/what-is-lattice-based-cryptography-inside-post-quantum-security",
-"ts": 1796323656
-},
 {
 "title": "Акции Strategy обвалились до рекордных значений",
 "summary": "Компания Strategy, возглавляемая Майклом Сэйлором (Michael Saylor) не выдержала давления обвала биткоина. На открытии торгов в США в четверг, 3 декабря, ее акции упали на 17%. С начала года бумаги Strategy подешевели на 50% и сейчас торгуются около $72 за штуку.",
@@ -1328,6 +1322,13 @@
 "source": "ForkLog",
 "link": "https://forklog.com/news/kiberataki-zatronuli-postavshhikov-tesla-i-apple",
 "ts": 1796653203
+},
+{
+"title": "Лучший день биткоина за 10 месяцев: отскоку не хватает ликвидности",
+"summary": "Курс биткоина (BTC) подорожал почти на 8% за сутки и показал лучший дневной результат с февраля. Для инвесторов это шанс частично отыграть потери: от минимумов прошлой недели цена поднялась примерно на 17%. Однако аналитик CryptoQuant предупреждает, что отскок идет без притока свежего капитала…",
+"source": "BeInCrypto",
+"link": "https://ru.beincrypto.com/otskok-bitkoina-luchshij-den-bez-likvidnosti/",
+"ts": 1796658903
 }
 ]
 }
