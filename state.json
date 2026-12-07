@@ -1048,10 +1048,11 @@
 "https://decrypt.co/resources/what-is-amazon-ergo-the-open-weights-ai-model-built-for-coding",
 "https://forklog.com/ton-nachnet-podgotovku-koshelkov-k-kvantovoj-ugroze-s-rezervnyh-klyuchej",
 "https://ru.beincrypto.com/bank-of-america-patent-xrp-ledger/",
-"https://forklog.com/news/kvantovyj-nalog-rynok-otsenil-bitkoin-po-gotovnosti-k-budushhemu"
+"https://forklog.com/news/kvantovyj-nalog-rynok-otsenil-bitkoin-po-gotovnosti-k-budushhemu",
+"https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://decrypt.co/384672/uk-regulators-target-2028-for-permanent-tokenized-securities-regime"
 ],
 "recent_titles": [
-"Банк Японии изучает возможность внедрения стейблкоинов и токенизированных финансовых инструментов в традиционную банковскую систему",
 "Центральный банк Латвии отказывается от планов по созданию резервов в биткоинах и занимает осторожную позицию в отношении токенизации",
 "Использование ИИ стремительно растет, но расходы застопорились. Вот что это значит",
 "Маск заявляет, что Google заинтересована в аренде дополнительных вычислительных мощностей у SpaceX",
@@ -1110,17 +1111,11 @@
 "Как были раскрыты угрозы криптографии со стороны ИИ: обзор криптоиндустрии",
 "TON начнет подготовку кошельков к квантовой угрозе с резервных ключей",
 "Bank of America получил патент на систему идентификации с XRP Ledger",
-"Квантовый налог: рынок оценил биткоин по готовности к будущему"
+"Квантовый налог: рынок оценил биткоин по готовности к будущему",
+"Регуляторы Великобритании планируют ввести постоянный режим для токенизированных ценных бумаг к 2028 году"
 ],
-"last_source": "ForkLog",
+"last_source": "Decrypt",
 "posted": [
-{
-"title": "Algorand демонстрирует двузначный рост на фоне опасений по поводу угрозы, которую ИИ представляет для криптографии, что вызывает беспокойство в криптосообществе",
-"summary": "ALGO продемонстрировал рост на фоне падающего рынка после того, как американские ведомства и технологические гиганты призвали к более быстрому переходу на квантово-устойчивую криптографию.",
-"source": "Decrypt",
-"link": "https://decrypt.co/384463/algorand-rallies-double-digits-as-fears-of-ai-threat-to-encryption-rattle-crypto",
-"ts": 1796296474
-},
 {
 "title": "IBM и AWS займутся внедрением ИИ в компаниях Азиатско-Тихоокеанского региона",
 "summary": "IBM и AWS открыли Азиатско-Тихоокеанский центр компетенций в рамках пятилетнего стратегического сотрудничества. Стуктура поможет организациям региона модернизировать технологическую инфраструктуру и внедрить ИИ в рабочие процессы. Клиенты получат доступ к библиотеке IBM Consulting Advantage, в…",
@@ -1323,6 +1318,13 @@
 "source": "ForkLog",
 "link": "https://forklog.com/news/kvantovyj-nalog-rynok-otsenil-bitkoin-po-gotovnosti-k-budushhemu",
 "ts": 1796637823
+},
+{
+"title": "Регуляторы Великобритании планируют ввести постоянный режим для токенизированных ценных бумаг к 2028 году",
+"summary": "FCA и Банк Англии опубликовали 18 обязательств, призванных помочь компаниям выпускать токенизированные активы, торговать ими и осуществлять расчеты по ним на оптовых рынках Великобритании.",
+"source": "Decrypt",
+"link": "https://decrypt.co/384672/uk-regulators-target-2028-for-permanent-tokenized-securities-regime",
+"ts": 1796644033
 }
 ]
 }
