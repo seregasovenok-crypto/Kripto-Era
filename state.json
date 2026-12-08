@@ -1118,10 +1118,11 @@
 "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
-"https://forklog.com/dbs-vypustil-tokenizirovannoe-zoloto-dlya-roznichnyh-klientov"
+"https://forklog.com/dbs-vypustil-tokenizirovannoe-zoloto-dlya-roznichnyh-klientov",
+"https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://decrypt.co/384792/metamask-paycheck-stablecoins-brazil-us"
 ],
 "recent_titles": [
-"Ведущие криптографы создают экспертную группу на фоне слухов о прорывах ИИ в области шифрования",
 "Испания проверяет Telegram из-за рассылки о новых правилах для соцсетей",
 "Ряд российских брокеров отложил запуск торгов USDT из-за НДС",
 "Криптографы создали группу на случай взлома шифрования",
@@ -1180,17 +1181,11 @@
 "BlackRock, Strategy и Coinbase профинансируют постквантовый переход биткоина",
 "Регулятор Абу-Даби проверяет управление и кошельки Binance после кражи $6,3 млрд",
 "Крупнейшие держатели биткоина продолжают избавляться от актива",
-"DBS выпустил токенизированное золото для розничных клиентов"
+"DBS выпустил токенизированное золото для розничных клиентов",
+"MetaMask хочет стать местом, куда поступает ваша зарплата, начиная с Бразилии и США"
 ],
-"last_source": "ForkLog",
+"last_source": "Decrypt",
 "posted": [
-{
-"title": "Standard Chartered вдвое снижает долгосрочные прогнозы по биткоину из-за рисков, связанных с ИИ и квантовыми вычислениями",
-"summary": "Теперь банк прогнозирует, что к концу 2026 года цена биткоина составит 60 000 долларов, поскольку держатели фиксируют прибыль в день, который Glassnode назвал «самым масштабным днем капитуляции за всю историю».",
-"source": "Decrypt",
-"link": "https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks",
-"ts": 1796399568
-},
 {
 "title": "В ноябре в экономике США было потеряно 6000 рабочих мест в преддверии решения ФРС по процентной ставке",
 "summary": "В ноябре в экономике США было потеряно 6000 рабочих мест, но трейдеры по-прежнему ожидают, что Федеральная резервная система повысит процентные ставки на следующей неделе, поскольку инфляция остается высокой.",
@@ -1393,6 +1388,13 @@
 "source": "ForkLog",
 "link": "https://forklog.com/dbs-vypustil-tokenizirovannoe-zoloto-dlya-roznichnyh-klientov",
 "ts": 1796730669
+},
+{
+"title": "MetaMask хочет стать местом, куда поступает ваша зарплата, начиная с Бразилии и США",
+"summary": "Самостоятельный кастодиальный кошелек использует платформу MoonPay, чтобы люди в Бразилии и США могли получать зарплату и платежи от клиентов напрямую на баланс стейблкоинов, приносящий доход.",
+"source": "Decrypt",
+"link": "https://decrypt.co/384792/metamask-paycheck-stablecoins-brazil-us",
+"ts": 1796738855
 }
 ]
 }
