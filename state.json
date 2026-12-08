@@ -1120,10 +1120,10 @@
 "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
 "https://forklog.com/dbs-vypustil-tokenizirovannoe-zoloto-dlya-roznichnyh-klientov",
 "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://decrypt.co/384792/metamask-paycheck-stablecoins-brazil-us"
+"https://decrypt.co/384792/metamask-paycheck-stablecoins-brazil-us",
+"https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ],
 "recent_titles": [
-"Испания проверяет Telegram из-за рассылки о новых правилах для соцсетей",
 "Ряд российских брокеров отложил запуск торгов USDT из-за НДС",
 "Криптографы создали группу на случай взлома шифрования",
 "Отстающие правительства рискуют стать «частью угрозы» в сфере криптопреступности: RUSI",
@@ -1182,17 +1182,11 @@
 "Регулятор Абу-Даби проверяет управление и кошельки Binance после кражи $6,3 млрд",
 "Крупнейшие держатели биткоина продолжают избавляться от актива",
 "DBS выпустил токенизированное золото для розничных клиентов",
-"MetaMask хочет стать местом, куда поступает ваша зарплата, начиная с Бразилии и США"
+"MetaMask хочет стать местом, куда поступает ваша зарплата, начиная с Бразилии и США",
+"Должен ли Биткоин признавать старые ключи, если квантовые компьютеры могут подделывать подписи?"
 ],
-"last_source": "Decrypt",
+"last_source": "Cointelegraph",
 "posted": [
-{
-"title": "В ноябре в экономике США было потеряно 6000 рабочих мест в преддверии решения ФРС по процентной ставке",
-"summary": "В ноябре в экономике США было потеряно 6000 рабочих мест, но трейдеры по-прежнему ожидают, что Федеральная резервная система повысит процентные ставки на следующей неделе, поскольку инфляция остается высокой.",
-"source": "Cointelegraph",
-"link": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"ts": 1796406638
-},
 {
 "title": "Биткоину предсказали потерю доминирующего положения среди криптовалют",
 "summary": "Британский банк Standard Chartered пересмотрел в сторону понижения свои прогнозы стоимости биткоина. Причиной являются достижения в области искусственного интеллекта и квантовых вычислений, поставившие под сомнение надежность шифрования и сделавшие биткоин более уязвимым по сравнению с другими…",
@@ -1395,6 +1389,13 @@
 "source": "Decrypt",
 "link": "https://decrypt.co/384792/metamask-paycheck-stablecoins-brazil-us",
 "ts": 1796738855
+},
+{
+"title": "Должен ли Биткоин признавать старые ключи, если квантовые компьютеры могут подделывать подписи?",
+"summary": "BlackRock, Fidelity Digital Assets и Coinbase поддерживают квантовоустойчивый способ расходования биткоинов. Кто сможет тратить монеты, которые никогда не будут переведены на него?",
+"source": "Cointelegraph",
+"link": "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"ts": 1796745120
 }
 ]
 }
