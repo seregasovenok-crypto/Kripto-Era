@@ -1110,10 +1110,13 @@
 "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero",
 "https://decrypt.co/384753/nvidia-shares-plunge-secret-china-deal-board-sued-jensen-huang",
 "https://decrypt.co/384723/tesla-stock-crashes-spacex-merger-talks-end-what-happens-bitcoin",
-"https://ru.beincrypto.com/vlasti-abu-dabi-vzyalis-za-binance-posle-vzloma/"
+"https://ru.beincrypto.com/vlasti-abu-dabi-vzyalis-za-binance-posle-vzloma/",
+"https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://decrypt.co/384772/your-hisense-tv-spying-privacy-setting",
+"https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears",
+"https://bits.media/krupneyshie-derzhateli-bitkoina-prodolzhayut-izbavlyatsya-ot-aktiva/"
 ],
 "recent_titles": [
-"Binance выбрала для азиатского хаба Бутан вместо Сингапура и Гонконга",
 "ETF на биткоин побили месячный рекорд оттока средств, составивший в ноябре 5,5 млрд долларов США",
 "Ведущие криптографы создают экспертную группу на фоне слухов о прорывах ИИ в области шифрования",
 "Испания проверяет Telegram из-за рассылки о новых правилах для соцсетей",
@@ -1172,17 +1175,11 @@
 "BlackRock, Coinbase и Galaxy поддерживают план квантовой защиты Биткоина",
 "BlackRock и Fidelity поддерживают план по защите Биткоина от квантовых атак",
 "BlackRock, Strategy и Coinbase профинансируют постквантовый переход биткоина",
-"Регулятор Абу-Даби проверяет управление и кошельки Binance после кражи $6,3 млрд"
+"Регулятор Абу-Даби проверяет управление и кошельки Binance после кражи $6,3 млрд",
+"Крупнейшие держатели биткоина продолжают избавляться от актива"
 ],
-"last_source": "BeInCrypto",
+"last_source": "Bits.media",
 "posted": [
-{
-"title": "DeepSeek и Moonshot занялись разработкой ИИ для роботов",
-"summary": "Китайские ИИ-лаборатории DeepSeek и Moonshot AI начали набирать специалистов по «физическому ИИ» — моделям для управления роботами, пишет Financial Times. По оценке издания, компании вступили в гонку с Google DeepMind за создание «мозга» для человекоподобных машин.",
-"source": "ForkLog",
-"link": "https://forklog.com/news/ai/deepseek-i-moonshot-zanyalis-razrabotkoj-ii-dlya-robotov",
-"ts": 1796385131
-},
 {
 "title": "Техническое предложение Hyperliquid по постквантовой безопасности ожидается в первом квартале 2027 года",
 "summary": "Hyperliquid — это новейший криптопротокол, который ускоряет переход к постквантовой безопасности после предупреждений со стороны американских спецслужб о новой угрозе, которую ИИ представляет для систем шифрования.",
@@ -1385,6 +1382,13 @@
 "source": "BeInCrypto",
 "link": "https://ru.beincrypto.com/vlasti-abu-dabi-vzyalis-za-binance-posle-vzloma/",
 "ts": 1796718118
+},
+{
+"title": "Крупнейшие держатели биткоина продолжают избавляться от актива",
+"summary": "Владельцы самых крупных запасов биткоина, с кошельками на 10–10 000 BTC, продолжают продавать свои монеты при цене актива ниже $50 000, обратили внимание аналитики Santiment Intelligence.",
+"source": "Bits.media",
+"link": "https://bits.media/krupneyshie-derzhateli-bitkoina-prodolzhayut-izbavlyatsya-ot-aktiva/",
+"ts": 1796723854
 }
 ]
 }
