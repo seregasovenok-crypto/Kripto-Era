@@ -1114,10 +1114,13 @@
 "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://decrypt.co/384772/your-hisense-tv-spying-privacy-setting",
 "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears",
-"https://bits.media/krupneyshie-derzhateli-bitkoina-prodolzhayut-izbavlyatsya-ot-aktiva/"
+"https://bits.media/krupneyshie-derzhateli-bitkoina-prodolzhayut-izbavlyatsya-ot-aktiva/",
+"https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
+"https://forklog.com/dbs-vypustil-tokenizirovannoe-zoloto-dlya-roznichnyh-klientov"
 ],
 "recent_titles": [
-"ETF на биткоин побили месячный рекорд оттока средств, составивший в ноябре 5,5 млрд долларов США",
 "Ведущие криптографы создают экспертную группу на фоне слухов о прорывах ИИ в области шифрования",
 "Испания проверяет Telegram из-за рассылки о новых правилах для соцсетей",
 "Ряд российских брокеров отложил запуск торгов USDT из-за НДС",
@@ -1176,17 +1179,11 @@
 "BlackRock и Fidelity поддерживают план по защите Биткоина от квантовых атак",
 "BlackRock, Strategy и Coinbase профинансируют постквантовый переход биткоина",
 "Регулятор Абу-Даби проверяет управление и кошельки Binance после кражи $6,3 млрд",
-"Крупнейшие держатели биткоина продолжают избавляться от актива"
+"Крупнейшие держатели биткоина продолжают избавляться от актива",
+"DBS выпустил токенизированное золото для розничных клиентов"
 ],
-"last_source": "Bits.media",
+"last_source": "ForkLog",
 "posted": [
-{
-"title": "Техническое предложение Hyperliquid по постквантовой безопасности ожидается в первом квартале 2027 года",
-"summary": "Hyperliquid — это новейший криптопротокол, который ускоряет переход к постквантовой безопасности после предупреждений со стороны американских спецслужб о новой угрозе, которую ИИ представляет для систем шифрования.",
-"source": "Cointelegraph",
-"link": "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"ts": 1796393058
-},
 {
 "title": "Standard Chartered вдвое снижает долгосрочные прогнозы по биткоину из-за рисков, связанных с ИИ и квантовыми вычислениями",
 "summary": "Теперь банк прогнозирует, что к концу 2026 года цена биткоина составит 60 000 долларов, поскольку держатели фиксируют прибыль в день, который Glassnode назвал «самым масштабным днем капитуляции за всю историю».",
@@ -1389,6 +1386,13 @@
 "source": "Bits.media",
 "link": "https://bits.media/krupneyshie-derzhateli-bitkoina-prodolzhayut-izbavlyatsya-ot-aktiva/",
 "ts": 1796723854
+},
+{
+"title": "DBS выпустил токенизированное золото для розничных клиентов",
+"summary": "DBS первым в Сингапуре начал продавать токены, обеспеченные физическим золотом. Купить и реализовать DBS Physical Gold Token (PGT) можно в приложении digibank, минимальный объем — 1 грамм. Каждый PGT обеспечен металлом в собственном хранилище банка. Позже DBS планирует вывести активы на свою биржу…",
+"source": "ForkLog",
+"link": "https://forklog.com/dbs-vypustil-tokenizirovannoe-zoloto-dlya-roznichnyh-klientov",
+"ts": 1796730669
 }
 ]
 }
