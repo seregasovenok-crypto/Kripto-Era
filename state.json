@@ -1121,10 +1121,10 @@
 "https://forklog.com/dbs-vypustil-tokenizirovannoe-zoloto-dlya-roznichnyh-klientov",
 "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://decrypt.co/384792/metamask-paycheck-stablecoins-brazil-us",
-"https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+"https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://forklog.com/defillama-zapustila-treker-kvantovoj-gotovnosti-blokchejnov"
 ],
 "recent_titles": [
-"Ряд российских брокеров отложил запуск торгов USDT из-за НДС",
 "Криптографы создали группу на случай взлома шифрования",
 "Отстающие правительства рискуют стать «частью угрозы» в сфере криптопреступности: RUSI",
 "Bitmine докупила 7640 ETH",
@@ -1183,17 +1183,11 @@
 "Крупнейшие держатели биткоина продолжают избавляться от актива",
 "DBS выпустил токенизированное золото для розничных клиентов",
 "MetaMask хочет стать местом, куда поступает ваша зарплата, начиная с Бразилии и США",
-"Должен ли Биткоин признавать старые ключи, если квантовые компьютеры могут подделывать подписи?"
+"Должен ли Биткоин признавать старые ключи, если квантовые компьютеры могут подделывать подписи?",
+"DefiLlama запустила трекер квантовой готовности блокчейнов"
 ],
-"last_source": "Cointelegraph",
+"last_source": "ForkLog",
 "posted": [
-{
-"title": "Биткоину предсказали потерю доминирующего положения среди криптовалют",
-"summary": "Британский банк Standard Chartered пересмотрел в сторону понижения свои прогнозы стоимости биткоина. Причиной являются достижения в области искусственного интеллекта и квантовых вычислений, поставившие под сомнение надежность шифрования и сделавшие биткоин более уязвимым по сравнению с другими…",
-"source": "Bits.media",
-"link": "https://bits.media/bitkoinu-predskazali-poteryu-dominiruyushchego-polozheniya-sredi-kriptovalyut/",
-"ts": 1796414335
-},
 {
 "title": "На графике биткоина сформировался «крест смерти». Где может остановиться падение",
 "summary": "Биткоин переживает самую жесткую распродажу за последние годы. За неделю он подешевел более чем на 25%, а ночью 5 декабря опускался до $42 000. Это минимум почти за три года. Мы разобрали данные по ликвидациям, деривативам, ончейн-метрикам и биржевым фондам. По ним можно понять, где падение может…",
@@ -1396,6 +1390,13 @@
 "source": "Cointelegraph",
 "link": "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "ts": 1796745120
+},
+{
+"title": "DefiLlama запустила трекер квантовой готовности блокчейнов",
+"summary": "Аналитическая платформа DefiLlama представила инструмент для оценки готовности блокчейнов к переходу на постквантовую криптографию. Сервис отслеживает текущую уязвимость сетей перед квантовыми угрозами, статус предложений по внедрению квантово-устойчивых решений, условия раскрытия публичных ключей…",
+"source": "ForkLog",
+"link": "https://forklog.com/defillama-zapustila-treker-kvantovoj-gotovnosti-blokchejnov",
+"ts": 1796752079
 }
 ]
 }
