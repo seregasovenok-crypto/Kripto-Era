@@ -1122,10 +1122,12 @@
 "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://decrypt.co/384792/metamask-paycheck-stablecoins-brazil-us",
 "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://forklog.com/defillama-zapustila-treker-kvantovoj-gotovnosti-blokchejnov"
+"https://forklog.com/defillama-zapustila-treker-kvantovoj-gotovnosti-blokchejnov",
+"https://bits.media/investory-vsego-za-nedelyu-vyveli-iz-bitkoin-etf-1-8-mlrd/",
+"https://bits.media/chanpen-chzhao-pokhvalilsya-pokupkoy-bitkoinov/",
+"https://decrypt.co/384843/google-launches-nano-banana-3-openai-photoshop"
 ],
 "recent_titles": [
-"Криптографы создали группу на случай взлома шифрования",
 "Отстающие правительства рискуют стать «частью угрозы» в сфере криптопреступности: RUSI",
 "Bitmine докупила 7640 ETH",
 "ЦБ пообещал убрать НДС на USDT, но замедлить переводы",
@@ -1184,17 +1186,11 @@
 "DBS выпустил токенизированное золото для розничных клиентов",
 "MetaMask хочет стать местом, куда поступает ваша зарплата, начиная с Бразилии и США",
 "Должен ли Биткоин признавать старые ключи, если квантовые компьютеры могут подделывать подписи?",
-"DefiLlama запустила трекер квантовой готовности блокчейнов"
+"DefiLlama запустила трекер квантовой готовности блокчейнов",
+"Google запускает Nano Banana 3, бросая вызов OpenAI и Photoshop благодаря более точному редактированию изображений"
 ],
-"last_source": "ForkLog",
+"last_source": "Decrypt",
 "posted": [
-{
-"title": "На графике биткоина сформировался «крест смерти». Где может остановиться падение",
-"summary": "Биткоин переживает самую жесткую распродажу за последние годы. За неделю он подешевел более чем на 25%, а ночью 5 декабря опускался до $42 000. Это минимум почти за три года. Мы разобрали данные по ликвидациям, деривативам, ончейн-метрикам и биржевым фондам. По ним можно понять, где падение может…",
-"source": "BeInCrypto",
-"link": "https://ru.beincrypto.com/bitkoin-mozhet-upast-nizhe-40-000-chto-govoryat-dannye/",
-"ts": 1796449827
-},
 {
 "title": "Биткоин опускался ниже $42 000, ликвидации на крипторынке достигли $3,93 млрд",
 "summary": "Цена биткоина в ходе распродажи 5 декабря упала примерно до $41 800, но затем восстановилась. На момент написания первая криптовалюта торгуется в районе $44 880. За последние 24 часа объем ликвидаций на крипторынке достиг $3,93 млрд. Резкое снижение усилило давление на трейдеров, торговавших с…",
@@ -1397,6 +1393,13 @@
 "source": "ForkLog",
 "link": "https://forklog.com/defillama-zapustila-treker-kvantovoj-gotovnosti-blokchejnov",
 "ts": 1796752079
+},
+{
+"title": "Google запускает Nano Banana 3, бросая вызов OpenAI и Photoshop благодаря более точному редактированию изображений",
+"summary": "В новейшей модели изображений от Google представлены редактируемые слои, точные средства управления цветом и типографикой и многое другое, поскольку гонка в области генерации изображений с помощью ИИ смещается в сторону профессионального дизайна и редактирования.",
+"source": "Decrypt",
+"link": "https://decrypt.co/384843/google-launches-nano-banana-3-openai-photoshop",
+"ts": 1796759792
 }
 ]
 }
