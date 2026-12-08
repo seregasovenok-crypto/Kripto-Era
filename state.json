@@ -1101,10 +1101,18 @@
 "https://decrypt.co/384675/strategy-buys-24m-in-bitcoin-says-the-fear-is-louder-than-the-threat",
 "https://decrypt.co/384669/uks-smarter-web-company-sells-over-a-quarter-of-its-bitcoin-to-repay-coinbase-loan",
 "https://decrypt.co/384661/nsa-weighs-security-clearances-for-ai-cryptography-research-report",
-"https://forklog.com/news/blackrock-strategy-i-coinbase-profinansiruyut-postkvantovyj-perehod-bitkoina"
+"https://forklog.com/news/blackrock-strategy-i-coinbase-profinansiruyut-postkvantovyj-perehod-bitkoina",
+"https://bits.media/bolshinstvo-kriptovalyut-mozhet-obestsenitsya-vsled-za-nft-analitik-bloomberg/",
+"https://ru.beincrypto.com/pritok-v-etf-2-trln/",
+"https://ru.beincrypto.com/mosbirzha-vykup-aktsiy-delisting/",
+"https://cointelegraph.com/news/kalshi-supreme-court-new-jersey-sports-betting-case?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero",
+"https://decrypt.co/384753/nvidia-shares-plunge-secret-china-deal-board-sued-jensen-huang",
+"https://decrypt.co/384723/tesla-stock-crashes-spacex-merger-talks-end-what-happens-bitcoin",
+"https://ru.beincrypto.com/vlasti-abu-dabi-vzyalis-za-binance-posle-vzloma/"
 ],
 "recent_titles": [
-"В Японии участились кражи меди с синтоистских храмов на фоне ИИ-бума",
 "Binance выбрала для азиатского хаба Бутан вместо Сингапура и Гонконга",
 "ETF на биткоин побили месячный рекорд оттока средств, составивший в ноябре 5,5 млрд долларов США",
 "Ведущие криптографы создают экспертную группу на фоне слухов о прорывах ИИ в области шифрования",
@@ -1163,17 +1171,11 @@
 "Лучший день биткоина за 10 месяцев: отскоку не хватает ликвидности",
 "BlackRock, Coinbase и Galaxy поддерживают план квантовой защиты Биткоина",
 "BlackRock и Fidelity поддерживают план по защите Биткоина от квантовых атак",
-"BlackRock, Strategy и Coinbase профинансируют постквантовый переход биткоина"
+"BlackRock, Strategy и Coinbase профинансируют постквантовый переход биткоина",
+"Регулятор Абу-Даби проверяет управление и кошельки Binance после кражи $6,3 млрд"
 ],
-"last_source": "ForkLog",
+"last_source": "BeInCrypto",
 "posted": [
-{
-"title": "Hyperliquid заявляет, что ее основной блокчейн «имеет все возможности для перехода к постквантовой эре»",
-"summary": "",
-"source": "CoinDesk",
-"link": "https://www.coindesk.com/business/2026/12/04/hyperliquid-says-its-main-blockchain-is-well-positioned-to-move-to-post-quantum",
-"ts": 1796378229
-},
 {
 "title": "DeepSeek и Moonshot занялись разработкой ИИ для роботов",
 "summary": "Китайские ИИ-лаборатории DeepSeek и Moonshot AI начали набирать специалистов по «физическому ИИ» — моделям для управления роботами, пишет Financial Times. По оценке издания, компании вступили в гонку с Google DeepMind за создание «мозга» для человекоподобных машин.",
@@ -1376,6 +1378,13 @@
 "source": "ForkLog",
 "link": "https://forklog.com/news/blackrock-strategy-i-coinbase-profinansiruyut-postkvantovyj-perehod-bitkoina",
 "ts": 1796709097
+},
+{
+"title": "Регулятор Абу-Даби проверяет управление и кошельки Binance после кражи $6,3 млрд",
+"summary": "Финансовый регулятор Абу-Даби проверяет Binance после октябрьской кражи примерно $6,3 млрд. Об этом сообщило агентство Reuters. Регулятор изучает, как устроены управление биржей, работа с подрядчиками и хранение средств. Что проверяет регулятор Проверку ведет Управление по регулированию финансовых…",
+"source": "BeInCrypto",
+"link": "https://ru.beincrypto.com/vlasti-abu-dabi-vzyalis-za-binance-posle-vzloma/",
+"ts": 1796718118
 }
 ]
 }
