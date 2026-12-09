@@ -1167,10 +1167,18 @@
 "https://decrypt.co/384809/eu-proposes-ban-on-kucoin-in-new-russia-sanctions-package-report",
 "https://decrypt.co/384801/jack-dorsey-backed-bitcoin-wallet-bitkey-hit-by-shipping-partner-data-breach",
 "https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report",
-"https://ru.beincrypto.com/hakery-zayavili-o-krazhe-51-gb-dannyh-nestle/"
+"https://ru.beincrypto.com/hakery-zayavili-o-krazhe-51-gb-dannyh-nestle/",
+"https://bits.media/komissiya-po-tsennym-bumagam-ssha-legalizuet-khranenie-kriptoaktivov-u-brokerov/",
+"https://bits.media/evrokomissiya-sobiraetsya-delat-publichnymi-kriptoadresa-popavshikh-pod-sanktsii-lyudey-i-organizats/",
+"https://bits.media/set-gamestop-s-bolshim-ubytkom-izbavilas-ot-bitkoinov/",
+"https://bits.media/kongressmeny-trebuyut-ne-davat-world-liberty-financial-trampa-bankovskuyu-litsenziyu/",
+"https://bits.media/anthropic-zapretila-ispolzovat-claude-dlya-vzloma-kriptografii/",
+"https://bits.media/ii-pomog-utroit-chislo-vzlomov-kriptoproektov/",
+"https://decrypt.co/384856/gamestop-sells-329m-in-bitcoin-exiting-the-treasury-it-built-for-500m",
+"https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash",
+"https://decrypt.co/384925/ai-productivity-gains-rate-hikes-fed"
 ],
 "recent_titles": [
-"Bitmine докупила 7640 ETH",
 "ЦБ пообещал убрать НДС на USDT, но замедлить переводы",
 "Компания Bitmine Тома Ли добавляет 12,5 млн $ в Ethereum, ссылаясь на опасения, что шифрование может быть взломано",
 "В России иностранцам из десятков стран запретили покупку криптовалют",
@@ -1229,17 +1237,11 @@
 "Должен ли Биткоин признавать старые ключи, если квантовые компьютеры могут подделывать подписи?",
 "DefiLlama запустила трекер квантовой готовности блокчейнов",
 "Google запускает Nano Banana 3, бросая вызов OpenAI и Photoshop благодаря более точному редактированию изображений",
-"Хакеры заявили о краже 51 ГБ данных Nestlé и требуют $80 млн в BTC или XMR"
+"Хакеры заявили о краже 51 ГБ данных Nestlé и требуют $80 млн в BTC или XMR",
+"По словам председателя ФРС, повышение производительности благодаря ИИ не предотвратит дальнейшего повышения процентных ставок"
 ],
-"last_source": "BeInCrypto",
+"last_source": "Decrypt",
 "posted": [
-{
-"title": "Биткоину угрожает не ИИ, а глава Strategy и его обязательства на $7,1 млрд",
-"summary": "Главная угроза для биткоина — не искусственный интеллект и не квантовые компьютеры, а глава компании Strategy. Так считает Ран Ньюнер, трейдер и ведущий программы Crypto Trader на CNBC. Свое мнение он высказал в соцсети X. Речь о Майкле Сейлоре, сооснователе и председателе совета директоров…",
-"source": "BeInCrypto",
-"link": "https://ru.beincrypto.com/glavnaya-ugroza-bitkoinu-ne-ii-a-glava-strategy/",
-"ts": 1796463776
-},
 {
 "title": "IBM сократила требования к ресурсам для квантовой факторизации чисел более чем вдвое",
 "summary": "Исследователи IBM Research представили оптимизированный квантовый алгоритм факторизации целых чисел. В отдельных сценариях он позволяет сократить необходимое количество логических кубитов более чем на 50%, а число операций Тоффоли — примерно на 40%. Результаты могут иметь значение для оценки угрозы…",
@@ -1442,6 +1444,13 @@
 "source": "BeInCrypto",
 "link": "https://ru.beincrypto.com/hakery-zayavili-o-krazhe-51-gb-dannyh-nestle/",
 "ts": 1796797791
+},
+{
+"title": "По словам председателя ФРС, повышение производительности благодаря ИИ не предотвратит дальнейшего повышения процентных ставок",
+"summary": "Председатель Федеральной резервной системы Кевин Уорш оптимистично оценивает долгосрочный экономический потенциал искусственного интеллекта, но предупреждает, что рост производительности, связанный с его использованием, может оказать незначительное влияние на денежно-кредитную политику в ближайшие кварталы.",
+"source": "Decrypt",
+"link": "https://decrypt.co/384925/ai-productivity-gains-rate-hikes-fed",
+"ts": 1796853372
 }
 ]
 }
