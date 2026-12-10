@@ -1176,10 +1176,25 @@
 "https://bits.media/ii-pomog-utroit-chislo-vzlomov-kriptoproektov/",
 "https://decrypt.co/384856/gamestop-sells-329m-in-bitcoin-exiting-the-treasury-it-built-for-500m",
 "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash",
-"https://decrypt.co/384925/ai-productivity-gains-rate-hikes-fed"
+"https://decrypt.co/384925/ai-productivity-gains-rate-hikes-fed",
+"https://bits.media/kongress-ssha-rassmotrit-zakonoproekt-o-zashchite-investorov-kripto-etf-na-sluchay-khardforkov/",
+"https://bits.media/v-gosdume-nazvali-prichinu-nizkikh-oborotov-gosreguliruemogo-kriptorynka/",
+"https://bits.media/vremya-vzloma-klyucha-bitkoina-otsenili-v-21-sekundu/",
+"https://bits.media/mett-khugan-nazval-padenie-bitkoina-luchshim-stsenariem-dlya-rynka/",
+"https://bits.media/kriptokompaniya-trampa-zaymet-pastbishcha-u-londona-pod-data-tsentr/",
+"https://bits.media/frantsuzskie-levye-khotyat-sazhat-v-tyurmu-za-anonimnye-kriptovalyuty/",
+"https://bits.media/pochti-polovina-altkoinov-dostigla-istoricheskogo-minimuma-tseny/",
+"https://bits.media/bitkoin-zamer-na-krayu-gibeli-the-economist/",
+"https://bits.media/tret-zamorozhennykh-tether-koshelkov-s-821-mln-svyazany-mezhdu-soboy-issledovanie/",
+"https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade",
+"https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad",
+"https://decrypt.co/384906/coinbase-ripple-and-a16z-among-83-crypto-firms-pledging-post-quantum-roadmaps",
+"https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price",
+"https://ru.beincrypto.com/kvantovaya-panika-ozhivila-ohotu-na-satoshi/"
 ],
 "recent_titles": [
-"ЦБ пообещал убрать НДС на USDT, но замедлить переводы",
 "Компания Bitmine Тома Ли добавляет 12,5 млн $ в Ethereum, ссылаясь на опасения, что шифрование может быть взломано",
 "В России иностранцам из десятков стран запретили покупку криптовалют",
 "Эксперты призвали расширить набор постквантовых алгоритмов",
@@ -1238,17 +1253,11 @@
 "DefiLlama запустила трекер квантовой готовности блокчейнов",
 "Google запускает Nano Banana 3, бросая вызов OpenAI и Photoshop благодаря более точному редактированию изображений",
 "Хакеры заявили о краже 51 ГБ данных Nestlé и требуют $80 млн в BTC или XMR",
-"По словам председателя ФРС, повышение производительности благодаря ИИ не предотвратит дальнейшего повышения процентных ставок"
+"По словам председателя ФРС, повышение производительности благодаря ИИ не предотвратит дальнейшего повышения процентных ставок",
+"Квантовая паника оживила охоту на Сатоши"
 ],
-"last_source": "Decrypt",
+"last_source": "BeInCrypto",
 "posted": [
-{
-"title": "IBM сократила требования к ресурсам для квантовой факторизации чисел более чем вдвое",
-"summary": "Исследователи IBM Research представили оптимизированный квантовый алгоритм факторизации целых чисел. В отдельных сценариях он позволяет сократить необходимое количество логических кубитов более чем на 50%, а число операций Тоффоли — примерно на 40%. Результаты могут иметь значение для оценки угрозы…",
-"source": "ForkLog",
-"link": "https://forklog.com/ibm-sokratila-trebovaniya-k-resursam-dlya-kvantovoj-faktorizatsii-chisel-bolee-chem-vdvoe",
-"ts": 1796470968
-},
 {
 "title": "Провал рынка труда США не спас биткоин: трейдеры ставят на рост ставки",
 "summary": "США в ноябре потеряли 6 000 рабочих мест, но рынок по-прежнему почти уверен в повышении ставки. На платформе прогнозов Kalshi шансы на повышение на 0,25 процентного пункта на заседании Федеральной резервной системы (ФРС) США 9 декабря держатся на уровне 95%. Данные о занятости вышли 4 декабря…",
@@ -1451,6 +1460,13 @@
 "source": "Decrypt",
 "link": "https://decrypt.co/384925/ai-productivity-gains-rate-hikes-fed",
 "ts": 1796853372
+},
+{
+"title": "Квантовая паника оживила охоту на Сатоши",
+"summary": "Страх перед квантовыми компьютерами вернул криптосообщество к старому вопросу — кто создал биткоин. Если квантовая угроза станет реальной, первыми под удар попадут около миллиона монет Сатоши Накамото на старых адресах. Поэтому на этой неделе в соцсети X снова начали искать автора биткоина, и…",
+"source": "BeInCrypto",
+"link": "https://ru.beincrypto.com/kvantovaya-panika-ozhivila-ohotu-na-satoshi/",
+"ts": 1796934544
 }
 ]
 }
