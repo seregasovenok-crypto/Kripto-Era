@@ -1192,10 +1192,36 @@
 "https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad",
 "https://decrypt.co/384906/coinbase-ripple-and-a16z-among-83-crypto-firms-pledging-post-quantum-roadmaps",
 "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price",
-"https://ru.beincrypto.com/kvantovaya-panika-ozhivila-ohotu-na-satoshi/"
+"https://ru.beincrypto.com/kvantovaya-panika-ozhivila-ohotu-na-satoshi/",
+"https://forklog.com/news/investitsii-sbi-v-xrp-kaznachejstvo-evernorth-obestsenilis-na-111-mln",
+"https://forklog.com/goldman-sachs-otkazalsya-ot-zapuska-dohodnogo-bitkoin-etf",
+"https://forklog.com/news/ai/v-anthropic-usomnilis-v-sposobnosti-predotvratit-samovolnoe-razvertyvanie-ii",
+"https://forklog.com/v-tezos-predlozhili-vnedrit-avarijnye-klyuchi-dlya-zashhity-ot-kvantovyh-ugroz",
+"https://bits.media/1200-bitkoinov-na-koshelkakh-ledger-okazalis-pod-ugrozoy/",
+"https://bits.media/vitalik-buterin-raskritikoval-razrabotchikov-bitkoina-za-navyazyvanie-stsenariev-antikvantovoy-zashch/",
+"https://bits.media/nazvana-dolya-uyazvimykh-dlya-kvantovykh-atak-bitkoinov/",
+"https://bits.media/krupnyy-mayner-rasprodal-bitkoiny-radi-ii/",
+"https://bits.media/tokenizirovannye-aktsii-rost-pochti-v-250-raz-do-5-7-mlrd/",
+"https://bits.media/kraken-sudyat-za-peredachu-lichnykh-dannykh-klienta-vlastyam-belarusi/",
+"https://bits.media/binance-zapretila-sotrudnikam-brat-rabochie-noutbuki-v-poezdki/",
+"https://bits.media/v-luganske-dvukh-chelovek-sudili-za-obmen-griven-na-rubli-cherez-kriptobirzhi/",
+"https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://decrypt.co/384992/free-ai-tool-china-hackers-artex-crowdstrike",
+"https://decrypt.co/384983/nvidia-shares-fall-jensen-huang-scrutiny-ai-chip-china",
+"https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january",
+"https://decrypt.co/384973/anthropic-ai-models-learn-bad-behavior-before-safety-training",
+"https://decrypt.co/384971/bitcoin-senator-final-crypto-bill-quantum-fork-threat",
+"https://decrypt.co/384952/bitcoin-price-below-48000-sticky-us-inflation",
+"https://decrypt.co/384949/anthropic-ceo-book-piracy-3-billion-lawsuit",
+"https://decrypt.co/384934/morning-minute-the-fed-hikes-provides-forward-guidance",
+"https://decrypt.co/384944/another-24m-of-irish-drug-dealers-lost-bitcoin-moves-to-coinbase",
+"https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ],
 "recent_titles": [
-"Компания Bitmine Тома Ли добавляет 12,5 млн $ в Ethereum, ссылаясь на опасения, что шифрование может быть взломано",
 "В России иностранцам из десятков стран запретили покупку криптовалют",
 "Эксперты призвали расширить набор постквантовых алгоритмов",
 "ETH потерял 42% с начала года: ноябрь — второй худший в истории",
@@ -1254,17 +1280,11 @@
 "Google запускает Nano Banana 3, бросая вызов OpenAI и Photoshop благодаря более точному редактированию изображений",
 "Хакеры заявили о краже 51 ГБ данных Nestlé и требуют $80 млн в BTC или XMR",
 "По словам председателя ФРС, повышение производительности благодаря ИИ не предотвратит дальнейшего повышения процентных ставок",
-"Квантовая паника оживила охоту на Сатоши"
+"Квантовая паника оживила охоту на Сатоши",
+"Mesh выходит на рынок Бразилии, приобретая Aurex и используя платежную сеть Pix"
 ],
-"last_source": "BeInCrypto",
+"last_source": "Cointelegraph",
 "posted": [
-{
-"title": "Провал рынка труда США не спас биткоин: трейдеры ставят на рост ставки",
-"summary": "США в ноябре потеряли 6 000 рабочих мест, но рынок по-прежнему почти уверен в повышении ставки. На платформе прогнозов Kalshi шансы на повышение на 0,25 процентного пункта на заседании Федеральной резервной системы (ФРС) США 9 декабря держатся на уровне 95%. Данные о занятости вышли 4 декабря…",
-"source": "BeInCrypto",
-"link": "https://ru.beincrypto.com/rynok-truda-ssha-provalilsya-no-bitkoin-zhdet-rost-stavki/",
-"ts": 1796479076
-},
 {
 "title": "FinCEN откладывает запрет на переводы в США для криптобиржи MEXC из-за опасений, связанных с отмыванием денег",
 "summary": "",
@@ -1467,6 +1487,13 @@
 "source": "BeInCrypto",
 "link": "https://ru.beincrypto.com/kvantovaya-panika-ozhivila-ohotu-na-satoshi/",
 "ts": 1796934544
+},
+{
+"title": "Mesh выходит на рынок Бразилии, приобретая Aurex и используя платежную сеть Pix",
+"summary": "Американский поставщик услуг криптовалютных платежей стремится получить одобрение регулирующих органов в Бразилии, чтобы упростить осуществление трансграничных переводов и платежей торговых предприятий.",
+"source": "Cointelegraph",
+"link": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"ts": 1797025079
 }
 ]
 }
