@@ -1262,10 +1262,29 @@
 "https://decrypt.co/385001/zcash-activates-quantum-resistant-signatures-on-testnet-as-mainnet-upgrade-nears",
 "https://decrypt.co/384997/baltimore-sues-two-bitcoin-atm-firms-as-crypto-kiosk-crackdown-spreads",
 "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw",
-"https://ru.beincrypto.com/ii-knigi-kloni-amazon/"
+"https://ru.beincrypto.com/ii-knigi-kloni-amazon/",
+"https://forklog.com/dohodnost-bitkoin-majninga-upala-do-rekordnogo-minimuma",
+"https://forklog.com/news/ledger-nashla-uyazvimost-eshhe-v-semi-prilozheniyah",
+"https://forklog.com/etsb-poobeshhal-zashhitit-tsifrovoj-evro-ot-kvantovyh-atak",
+"https://forklog.com/exclusive/ai/kak-strah-pered-ii-obrushil-bitkoin",
+"https://forklog.com/news/16-let-bez-satoshi-poiski-sozdatelya-bitkoina-borba-za-ego-monety-i-obval-rynka",
+"https://forklog.com/news/hvatit-li-21-sekundy-na-vzlom-bitkoina",
+"https://bits.media/bitkoin-razrabotchiki-proveli-pervuyu-kvantovo-ustoychivuyu-tranzaktsiyu/",
+"https://bits.media/v-dagestane-unichtozhili-mayningovuyu-fermu-na-14-ustroystv/",
+"https://ru.beincrypto.com/ottoki-iz-bitkoin-etf-shorty-cme/",
+"https://ru.beincrypto.com/sendvich-ataki-mev-boty/",
+"https://ru.beincrypto.com/zoomex-september-2026-report-trading-contest-etf-perpetuals/",
+"https://ru.beincrypto.com/britaniya-zamorozka-kripty-sankcii/",
+"https://ru.beincrypto.com/asiki-lidery-noyabrya/",
+"https://ru.beincrypto.com/trace-act-kyc-ii/",
+"https://ru.beincrypto.com/zoomex-monthly-transparency-report-october-2026/",
+"https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
+"https://bits.media/mayneru-razrushili-fermu-i-obvinili-v-khranenii-boepripasov/"
 ],
 "recent_titles": [
-"Эксперты призвали расширить набор постквантовых алгоритмов",
 "ETH потерял 42% с начала года: ноябрь — второй худший в истории",
 "Мошенник из Лас-Вегаса получил 12 лет тюрьмы за схему майнинга криптовалюты с использованием поддельного ИИ на сумму 24 млн долларов",
 "Криптобанки вместо платежных агентов: что ждет белорусский бизнес",
@@ -1324,17 +1343,11 @@
 "По словам председателя ФРС, повышение производительности благодаря ИИ не предотвратит дальнейшего повышения процентных ставок",
 "Квантовая паника оживила охоту на Сатоши",
 "Mesh выходит на рынок Бразилии, приобретая Aurex и используя платежную сеть Pix",
-"Книги-клоны, созданные ИИ, заполонили Amazon"
+"Книги-клоны, созданные ИИ, заполонили Amazon",
+"Майнеру разрушили ферму и обвинили в хранении боеприпасов"
 ],
-"last_source": "BeInCrypto",
+"last_source": "Bits.media",
 "posted": [
-{
-"title": "Генеральный директор Ripple заявил, что 2028 год «уже не так скоро», чтобы обеспечить квантовую устойчивость XRP",
-"summary": "Ripple ускоряет реализацию своего плана по защите реестра XRP от будущих квантовых компьютеров, сделав его одним из главных приоритетов на 2027 год.",
-"source": "Decrypt",
-"link": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
-"ts": 1796492282
-},
 {
 "title": "Биткоин восстанавливается до $44 600 на фоне того, как OpenAI и Anthropic преуменьшают угрозу шифрования",
 "summary": "",
@@ -1537,6 +1550,13 @@
 "source": "BeInCrypto",
 "link": "https://ru.beincrypto.com/ii-knigi-kloni-amazon/",
 "ts": 1797106754
+},
+{
+"title": "Майнеру разрушили ферму и обвинили в хранении боеприпасов",
+"summary": "В Омской области России суд отправил в следственный изолятор жителя Седельниковского района. Мужчину обвиняют в создании майнинговой фермы. Решения об аресте удалось добиться после предъявления задержанному статьи о хранении боеприпасов.",
+"source": "Bits.media",
+"link": "https://bits.media/mayneru-razrushili-fermu-i-obvinili-v-khranenii-boepripasov/",
+"ts": 1797190752
 }
 ]
 }
