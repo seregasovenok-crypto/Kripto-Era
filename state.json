@@ -1282,10 +1282,18 @@
 "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
-"https://bits.media/mayneru-razrushili-fermu-i-obvinili-v-khranenii-boepripasov/"
+"https://bits.media/mayneru-razrushili-fermu-i-obvinili-v-khranenii-boepripasov/",
+"https://bits.media/bitkoin-etf-prervali-shestinedelnuyu-seriyu-ottoka-kapitala/",
+"https://bits.media/bank-rossii-priznal-obemy-kriptotorgov-slishkom-neznachitelnymi-dlya-novykh-ogranicheniy/",
+"https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
+"https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ],
 "recent_titles": [
-"ETH потерял 42% с начала года: ноябрь — второй худший в истории",
 "Мошенник из Лас-Вегаса получил 12 лет тюрьмы за схему майнинга криптовалюты с использованием поддельного ИИ на сумму 24 млн долларов",
 "Криптобанки вместо платежных агентов: что ждет белорусский бизнес",
 "Первый день криптоторгов на российских фондовых биржах завершился без сделок с USDT",
@@ -1344,17 +1352,11 @@
 "Квантовая паника оживила охоту на Сатоши",
 "Mesh выходит на рынок Бразилии, приобретая Aurex и используя платежную сеть Pix",
 "Книги-клоны, созданные ИИ, заполонили Amazon",
-"Майнеру разрушили ферму и обвинили в хранении боеприпасов"
+"Майнеру разрушили ферму и обвинили в хранении боеприпасов",
+"США наносят удар по сети программы-вымогателя Akira после изъятия 3 млн USDT"
 ],
-"last_source": "Bits.media",
+"last_source": "Cointelegraph",
 "posted": [
-{
-"title": "Биткоин восстанавливается до $44 600 на фоне того, как OpenAI и Anthropic преуменьшают угрозу шифрования",
-"summary": "",
-"source": "CoinDesk",
-"link": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
-"ts": 1796499921
-},
 {
 "title": "OpenAI и Anthropic заявляют, что криптография имеет слабые места, но не сталкивается с непосредственной угрозой",
 "summary": "Компании, работающие в сфере ИИ, заявили, что математические уязвимости существовали всегда, и высказались за более быстрый переход к постквантовой криптографии.",
@@ -1557,6 +1559,13 @@
 "source": "Bits.media",
 "link": "https://bits.media/mayneru-razrushili-fermu-i-obvinili-v-khranenii-boepripasov/",
 "ts": 1797190752
+},
+{
+"title": "США наносят удар по сети программы-вымогателя Akira после изъятия 3 млн USDT",
+"summary": "Международная операция была направлена против более чем 300 серверов и доменов, а власти США конфисковали стейблкоины на основании распоряжений, выданных компании Tether.",
+"source": "Cointelegraph",
+"link": "https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"ts": 1797285208
 }
 ]
 }
