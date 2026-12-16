@@ -1291,10 +1291,37 @@
 "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
-"https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+"https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://forklog.com/circle-zavershit-perevod-usdc-na-kvantovuyu-kriptografiyu-do-marta-2027-goda",
+"https://forklog.com/news/sud-kajmanovyh-ostrovov-peredal-materinskuyu-kompaniyu-bitmart-pod-kontrol-likvidatorov",
+"https://forklog.com/exclusive/menshe-znayut-krepche-spish-chetyre-urovnya-privatnosti-dlya-vladeltsa-kriptovalyuty",
+"https://forklog.com/news/ai/cloudflare-poluchila-kontrakt-na-8-6-mlrd-v-razgar-konflikta-s-kriptosoobshhestvom",
+"https://forklog.com/news/issledovateli-vychislili-po-otkrytym-podpisyam-klyuchi-ot-koshelkov-s-aktivami-na-6-6-mln",
+"https://forklog.com/polymarket-zapustila-novuyu-torgovuyu-sistemu-nex",
+"https://forklog.com/news/ai/deepseek-nachala-izmeryat-sposobnost-ii-uchastvovat-v-sobstvennom-obuchenii",
+"https://forklog.com/postkvantovye-podpisi-solana-pokazali-18-000-tps",
+"https://bits.media/v-yaponii-khotyat-bystree-perevesti-gosobligatsii-na-blokcheyn/",
+"https://bits.media/fbr-izyalo-3-mln-usdt-u-podozrevaemykh-v-svyazyakh-s-rossiey-khakerakh/",
+"https://bits.media/artur-kheys-zhdet-ralli-bitkoina-i-obyasnyaet-prichiny/",
+"https://bits.media/nazvana-data-rassmotreniya-popravok-ob-otmene-nds-s-usdt-gosdumoy/",
+"https://bits.media/bezdeystvovavshie-godami-bitkoin-koshelki-snova-prikhodyat-v-dvizhenie/",
+"https://bits.media/rynochnaya-kapitalizatsiya-memkoinov-obvalilas-na-78/",
+"https://bits.media/tether-zamorozila-3-7-mlrd/",
+"https://bits.media/kyrgyzstanskie-banki-srochno-zakryvayut-scheta-kriptokompaniyam/",
+"https://bits.media/khakery-ukrali-dannye-114-133-vladeltsev-koshelkov-trezor/",
+"https://bits.media/strategy-dokupila-500-bitkoinov-vtoroy-raz-podryad/",
+"https://bits.media/buterin-predlozhil-2-dnya-na-otmenu-kriptotranzaktsij/",
+"https://cointelegraph.com/news/ledger-traces-private-key-vulnerability-operating-system-bug?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/perpetuals-crypto-trading-losses-with-mandatory-stop-loss-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms",
+"https://decrypt.co/385129/cyprus-operation-breaks-up-52m-crypto-investment-scam-with-2600-victims",
+"https://decrypt.co/385126/bitcoin-dips-to-44k-as-strong-dollar-and-central-bank-week-weigh-on-crypto",
+"https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto",
+"https://ru.beincrypto.com/dow-jones-negative-2026/"
 ],
 "recent_titles": [
-"Мошенник из Лас-Вегаса получил 12 лет тюрьмы за схему майнинга криптовалюты с использованием поддельного ИИ на сумму 24 млн долларов",
 "Криптобанки вместо платежных агентов: что ждет белорусский бизнес",
 "Первый день криптоторгов на российских фондовых биржах завершился без сделок с USDT",
 "Binance более года держала на должности руководителя сотрудника, который переводил деньги, связанные с наркоторговцами: NYT",
@@ -1353,17 +1380,11 @@
 "Mesh выходит на рынок Бразилии, приобретая Aurex и используя платежную сеть Pix",
 "Книги-клоны, созданные ИИ, заполонили Amazon",
 "Майнеру разрушили ферму и обвинили в хранении боеприпасов",
-"США наносят удар по сети программы-вымогателя Akira после изъятия 3 млн USDT"
+"США наносят удар по сети программы-вымогателя Akira после изъятия 3 млн USDT",
+"Dow Jones потерял весь рост за 2026 год на фоне паники среди инвесторов Уолл-стрит"
 ],
-"last_source": "Cointelegraph",
+"last_source": "BeInCrypto",
 "posted": [
-{
-"title": "OpenAI и Anthropic заявляют, что криптография имеет слабые места, но не сталкивается с непосредственной угрозой",
-"summary": "Компании, работающие в сфере ИИ, заявили, что математические уязвимости существовали всегда, и высказались за более быстрый переход к постквантовой криптографии.",
-"source": "Cointelegraph",
-"link": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"ts": 1796544480
-},
 {
 "title": "FinCEN на 30 дней отложил запрет на переводы с участием MEXC",
 "summary": "Сеть по борьбе с финансовыми преступлениями Минфина США перенесла на 30 дней вступление в силу запрета на переводы с участием биржи MEXC Global. Американским финансовым организациям придется прекратить такие операции с 9 января 2027 года, а не с 10 декабря. Остальные условия приказа не изменились…",
@@ -1566,6 +1587,13 @@
 "source": "Cointelegraph",
 "link": "https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "ts": 1797285208
+},
+{
+"title": "Dow Jones потерял весь рост за 2026 год на фоне паники среди инвесторов Уолл-стрит",
+"summary": "Индекс Dow Jones ушел в минус по итогам 2026 года, полностью растеряв все накопленное с начала года. Голубые фишки торговались в диапазоне 47 700–48 000. Разворот толкнул рынок в фазу крайнего страха — финальные недели 2026 года проходят на фоне такой динамики. Dow Jones растерял весь рост за 2026…",
+"source": "BeInCrypto",
+"link": "https://ru.beincrypto.com/dow-jones-negative-2026/",
+"ts": 1797382334
 }
 ]
 }
