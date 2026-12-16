@@ -1319,10 +1319,32 @@
 "https://decrypt.co/385129/cyprus-operation-breaks-up-52m-crypto-investment-scam-with-2600-victims",
 "https://decrypt.co/385126/bitcoin-dips-to-44k-as-strong-dollar-and-central-bank-week-weigh-on-crypto",
 "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto",
-"https://ru.beincrypto.com/dow-jones-negative-2026/"
+"https://ru.beincrypto.com/dow-jones-negative-2026/",
+"https://bits.media/vyvesti-efir-iz-steykinga-teper-mozhno-ne-ranshe-budushchego-goda/",
+"https://bits.media/rossiyskie-operatory-kripomikserov-pytayutsya-osporit-ekstraditsiyu-v-ssha/",
+"https://bits.media/strategy-priznala-izbytochnyj-vypusk-strc-radi-btc/",
+"https://bits.media/adresa-s-zamorozhennymi-usdt-sumeli-vyvesti-2-55-mlrd-do-blokirovki-issledovanie/",
+"https://cointelegraph.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
+"https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet",
+"https://decrypt.co/385210/nvidia-halts-shipments-china-ai-chips",
+"https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal",
+"https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
+"https://decrypt.co/385190/saylos-strategy-admits-overissued-strc-fuel-bitcoin-buying",
+"https://decrypt.co/385175/ant-nvda-btc-eth-near-most-traded-perps-on-decrypt",
+"https://decrypt.co/385159/bitcoin-price-down-64-percent-from-peak-what-happens-next",
+"https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps",
+"https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik",
+"https://decrypt.co/385147/morning-minute-will-clavicular-save-bitcoin",
+"https://forklog.com/news/ai/terawulf-dovela-ozhidaemuyu-godovuyu-vyruchku-ot-ii-infrastruktury-do-500-mln"
 ],
 "recent_titles": [
-"Криптобанки вместо платежных агентов: что ждет белорусский бизнес",
 "Первый день криптоторгов на российских фондовых биржах завершился без сделок с USDT",
 "Binance более года держала на должности руководителя сотрудника, который переводил деньги, связанные с наркоторговцами: NYT",
 "Четыре из девяти индикаторов дна биткоина сработали — цена упала на 50% от максимума",
@@ -1381,17 +1403,11 @@
 "Книги-клоны, созданные ИИ, заполонили Amazon",
 "Майнеру разрушили ферму и обвинили в хранении боеприпасов",
 "США наносят удар по сети программы-вымогателя Akira после изъятия 3 млн USDT",
-"Dow Jones потерял весь рост за 2026 год на фоне паники среди инвесторов Уолл-стрит"
+"Dow Jones потерял весь рост за 2026 год на фоне паники среди инвесторов Уолл-стрит",
+"TeraWulf довела ожидаемую годовую выручку от ИИ-инфраструктуры до $500 млн"
 ],
-"last_source": "BeInCrypto",
+"last_source": "ForkLog",
 "posted": [
-{
-"title": "FinCEN на 30 дней отложил запрет на переводы с участием MEXC",
-"summary": "Сеть по борьбе с финансовыми преступлениями Минфина США перенесла на 30 дней вступление в силу запрета на переводы с участием биржи MEXC Global. Американским финансовым организациям придется прекратить такие операции с 9 января 2027 года, а не с 10 декабря. Остальные условия приказа не изменились…",
-"source": "ForkLog",
-"link": "https://forklog.com/fincen-na-30-dnej-otlozhil-zapret-na-perevody-s-uchastiem-mexc",
-"ts": 1796550201
-},
 {
 "title": "По словам Anthropic и OpenAI, обнаруженные ИИ уязвимости в криптографии не представляют собой «непосредственную угрозу».",
 "summary": "Компании, занимающиеся разработкой ИИ, заявляют, что их открытия не влияют на постквантовые стандарты, в то время как держатели биткоина за два дня понесли рекордные убытки в размере 9 миллиардов долларов.",
@@ -1594,6 +1610,13 @@
 "source": "BeInCrypto",
 "link": "https://ru.beincrypto.com/dow-jones-negative-2026/",
 "ts": 1797382334
+},
+{
+"title": "TeraWulf довела ожидаемую годовую выручку от ИИ-инфраструктуры до $500 млн",
+"summary": "Компания TeraWulf увеличила средний годовой объем контрактных арендных платежей примерно до $500 млн после завершения строительства и коммерческого запуска нового дата-центра мощностью 168 МВт.",
+"source": "ForkLog",
+"link": "https://forklog.com/news/ai/terawulf-dovela-ozhidaemuyu-godovuyu-vyruchku-ot-ii-infrastruktury-do-500-mln",
+"ts": 1797435850
 }
 ]
 }
