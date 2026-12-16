@@ -1342,10 +1342,24 @@
 "https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps",
 "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik",
 "https://decrypt.co/385147/morning-minute-will-clavicular-save-bitcoin",
-"https://forklog.com/news/ai/terawulf-dovela-ozhidaemuyu-godovuyu-vyruchku-ot-ii-infrastruktury-do-500-mln"
+"https://forklog.com/news/ai/terawulf-dovela-ozhidaemuyu-godovuyu-vyruchku-ot-ii-infrastruktury-do-500-mln",
+"https://forklog.com/news/ai/ii-agenty-anthropic-chislenno-prevzoshli-sotrudnikov-kompanii",
+"https://forklog.com/galaxy-research-obem-peremeshhenij-bitkoinov-posle-15-let-bezdejstviya-dostig-rekorda",
+"https://forklog.com/news/ai/otchet-69-soiskatelej-doverili-ii-pervichnyj-otbor-rezyume",
+"https://forklog.com/metaplanet-perevela-na-coinbase-bitkoiny-na-381-mln",
+"https://forklog.com/v-kanade-prizvali-naselenie-gotovitsya-k-sboyam-tsifrovyh-servisov",
+"https://bits.media/metaplanet-otpravila-na-birzhu-bolee-poloviny-svoego-bitkoin-rezerva/",
+"https://bits.media/cryptoquant-bitkoin-mozhet-upast-do-30-000/",
+"https://bits.media/uchenye-nashli-410-000-skomprometirovannykh-klyuchey-v-chetyrekh-blokcheynakh/",
+"https://bits.media/kriptoobmenniki-budut-sobirat-nalogi-s-rossiyan/",
+"https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://bits.media/v-gruzii-snizhayut-nalog-dlya-izbrannykh-kriptokompaniy/"
 ],
 "recent_titles": [
-"Первый день криптоторгов на российских фондовых биржах завершился без сделок с USDT",
 "Binance более года держала на должности руководителя сотрудника, который переводил деньги, связанные с наркоторговцами: NYT",
 "Четыре из девяти индикаторов дна биткоина сработали — цена упала на 50% от максимума",
 "По словам контролера, OCC «проведет проверку» в связи с депегом стейблкоина World Liberty от 1 доллара США.",
@@ -1404,17 +1418,11 @@
 "Майнеру разрушили ферму и обвинили в хранении боеприпасов",
 "США наносят удар по сети программы-вымогателя Akira после изъятия 3 млн USDT",
 "Dow Jones потерял весь рост за 2026 год на фоне паники среди инвесторов Уолл-стрит",
-"TeraWulf довела ожидаемую годовую выручку от ИИ-инфраструктуры до $500 млн"
+"TeraWulf довела ожидаемую годовую выручку от ИИ-инфраструктуры до $500 млн",
+"В Грузии снижают налог для избранных криптокомпаний"
 ],
-"last_source": "ForkLog",
+"last_source": "Bits.media",
 "posted": [
-{
-"title": "По словам Anthropic и OpenAI, обнаруженные ИИ уязвимости в криптографии не представляют собой «непосредственную угрозу».",
-"summary": "Компании, занимающиеся разработкой ИИ, заявляют, что их открытия не влияют на постквантовые стандарты, в то время как держатели биткоина за два дня понесли рекордные убытки в размере 9 миллиардов долларов.",
-"source": "Decrypt",
-"link": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
-"ts": 1796557264
-},
 {
 "title": "CFTC утвердила критерии проверки спортивных контрактов на рынках предсказаний",
 "summary": "Комиссия по срочной биржевой торговле США (CFTC) утвердила окончательное правило, по которому будет решать, какие событийные контракты допустимы на рынках предсказаний. По оценке регулятора, торги на итоговые результаты матчей вряд ли противоречат общественным интересам, а на травмы игроков и…",
@@ -1617,6 +1625,13 @@
 "source": "ForkLog",
 "link": "https://forklog.com/news/ai/terawulf-dovela-ozhidaemuyu-godovuyu-vyruchku-ot-ii-infrastruktury-do-500-mln",
 "ts": 1797435850
+},
+{
+"title": "В Грузии снижают налог для избранных криптокомпаний",
+"summary": "С февраля в Грузии компании, получившие от правительства специальный статус, смогут платить налог на прибыль не 15%, а 5%. Этот бизнес будет освобожден от налога на дивиденды и налога на имущество, за исключением земли.",
+"source": "Bits.media",
+"link": "https://bits.media/v-gruzii-snizhayut-nalog-dlya-izbrannykh-kriptokompaniy/",
+"ts": 1797463128
 }
 ]
 }
