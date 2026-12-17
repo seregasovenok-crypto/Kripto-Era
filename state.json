@@ -1389,10 +1389,13 @@
 "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming"
+"https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming",
+"https://bits.media/v-gosdume-odobrili-ugolovnuyu-otvetstvennost-za-mayning-bez-razresheniya/",
+"https://bits.media/veroyatnost-padeniya-bitkoina-do-40-000-na-kalshi-i-polymarket-otsenivayut-vyshe-rosta/",
+"https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ],
 "recent_titles": [
-"По словам контролера, OCC «проведет проверку» в связи с депегом стейблкоина World Liberty от 1 доллара США.",
 "ЭКСКЛЮЗИВ: Как THORChain возобновил торговлю эфиром после взлома Bybit на 1,5 млрд $",
 "Почему время идет для кандидатов Трампа в Комиссию по ценным бумагам и биржам (SEC), которые могут закрепить правила регулирования криптовалют",
 "Почему Coinbase обратилась в ФРС по поводу вознаграждений в стейблкоинах",
@@ -1451,17 +1454,11 @@
 "TeraWulf довела ожидаемую годовую выручку от ИИ-инфраструктуры до $500 млн",
 "В Грузии снижают налог для избранных криптокомпаний",
 "ЕС принял 22-й пакет санкций против России, направленный на криптокомпании",
-"Биткоин восстанавливается, но индекс страха остается низким: формируется ли «двойное дно»?"
+"Биткоин восстанавливается, но индекс страха остается низким: формируется ли «двойное дно»?",
+"Рекордный улов северокорейских хакеров в размере 8 млрд долларов, IPO компаний, занимающихся ИИ, могут повлиять на криптовалюты: Asia Express"
 ],
-"last_source": "Decrypt",
+"last_source": "Cointelegraph",
 "posted": [
-{
-"title": "Запреты не гарантируют США лидерства — Бражников о деле Хуанга",
-"summary": "Исполнительный директор РАКИБ Александр Бражников, в эксклюзивном комментарии BeInCrypto полагает, что нужно отделять обвинения против главы Nvidia Дженсена Хуанга от более глубокого конфликта между бизнесом и государственной политикой. По его словам, запреты могут затруднить технологическое…",
-"source": "BeInCrypto",
-"link": "https://ru.beincrypto.com/brazhnikov-skandal-nvidia-zaprety-na-chipy/",
-"ts": 1796578510
-},
 {
 "title": "Как были раскрыты угрозы криптографии со стороны ИИ: обзор криптоиндустрии",
 "summary": "",
@@ -1664,6 +1661,13 @@
 "source": "Decrypt",
 "link": "https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming",
 "ts": 1797530988
+},
+{
+"title": "Рекордный улов северокорейских хакеров в размере 8 млрд долларов, IPO компаний, занимающихся ИИ, могут повлиять на криптовалюты: Asia Express",
+"summary": "В этом году северокорейские хакеры украли криптовалюту на сумму почти 8 миллиардов долларов. Генеральный директор Bybit заявляет, что IPO DeepSeek и Open AI могут оттянуть инвестиции из криптоиндустрии в течение следующих шести месяцев.",
+"source": "Cointelegraph",
+"link": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"ts": 1797547070
 }
 ]
 }
