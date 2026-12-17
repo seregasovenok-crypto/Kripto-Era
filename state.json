@@ -1383,10 +1383,15 @@
 "https://decrypt.co/385247/nvidias-jensen-huang-admits-more-affairs-legal-troubles-mount",
 "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
 "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
-"https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+"https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://bits.media/komissiya-po-tsennym-bumagam-ssha-razreshila-etf-tokenizirovannye-pai/",
+"https://bits.media/uchenyy-sumel-atakovat-blokcheyn-bitkoina-pri-pomoshchi-chatgpt-bez-kvantovogo-kompyutera/",
+"https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming"
 ],
 "recent_titles": [
-"Четыре из девяти индикаторов дна биткоина сработали — цена упала на 50% от максимума",
 "По словам контролера, OCC «проведет проверку» в связи с депегом стейблкоина World Liberty от 1 доллара США.",
 "ЭКСКЛЮЗИВ: Как THORChain возобновил торговлю эфиром после взлома Bybit на 1,5 млрд $",
 "Почему время идет для кандидатов Трампа в Комиссию по ценным бумагам и биржам (SEC), которые могут закрепить правила регулирования криптовалют",
@@ -1445,17 +1450,11 @@
 "Dow Jones потерял весь рост за 2026 год на фоне паники среди инвесторов Уолл-стрит",
 "TeraWulf довела ожидаемую годовую выручку от ИИ-инфраструктуры до $500 млн",
 "В Грузии снижают налог для избранных криптокомпаний",
-"ЕС принял 22-й пакет санкций против России, направленный на криптокомпании"
+"ЕС принял 22-й пакет санкций против России, направленный на криптокомпании",
+"Биткоин восстанавливается, но индекс страха остается низким: формируется ли «двойное дно»?"
 ],
-"last_source": "Cointelegraph",
+"last_source": "Decrypt",
 "posted": [
-{
-"title": "Пользователям Tornado Cash рекомендовано «спокойно» вывести средства, поскольку Ethereum Foundation выявил уязвимость BN254",
-"summary": "Ethereum Foundation заявляет, что кривая, используемая Tornado Cash и другими инструментами обеспечения конфиденциальности, небезопасна даже в отношении неквантовых атак.",
-"source": "Decrypt",
-"link": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
-"ts": 1796571341
-},
 {
 "title": "Запреты не гарантируют США лидерства — Бражников о деле Хуанга",
 "summary": "Исполнительный директор РАКИБ Александр Бражников, в эксклюзивном комментарии BeInCrypto полагает, что нужно отделять обвинения против главы Nvidia Дженсена Хуанга от более глубокого конфликта между бизнесом и государственной политикой. По его словам, запреты могут затруднить технологическое…",
@@ -1658,6 +1657,13 @@
 "source": "Cointelegraph",
 "link": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "ts": 1797506563
+},
+{
+"title": "Биткоин восстанавливается, но индекс страха остается низким: формируется ли «двойное дно»?",
+"summary": "Биткоин только что показал свой лучший день за последние недели. Криптотрейдеры всё еще слишком напуганы, чтобы это заметить, и индикаторы тренда говорят, что они, возможно, правы.",
+"source": "Decrypt",
+"link": "https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming",
+"ts": 1797530988
 }
 ]
 }
