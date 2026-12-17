@@ -1357,10 +1357,35 @@
 "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://bits.media/v-gruzii-snizhayut-nalog-dlya-izbrannykh-kriptokompaniy/"
+"https://bits.media/v-gruzii-snizhayut-nalog-dlya-izbrannykh-kriptokompaniy/",
+"https://forklog.com/google-soglasilas-vyplatit-1-mlrd-iz-za-ii-funktsij-v-shkolnom-poiske",
+"https://forklog.com/news/initia-ostanovila-blokchejn-posle-tretego-vzloma-za-dva-mesyatsa",
+"https://forklog.com/news/certik-prizvala-zashhitit-bitkoiny-ot-kvantovyh-atak",
+"https://forklog.com/news/d-wave-prodala-pervyj-ventilnyj-kvantovyj-kompyuter-za-15-mln",
+"https://forklog.com/news/ai/ii-bum-priblizil-obem-sdelok-na-uoll-strit-k-rekordu",
+"https://bits.media/ukhod-bitkoina-s-birzh-postavil-rekord-goda/",
+"https://bits.media/u-spryatavshego-fermu-na-svoem-uchastke-maynera-otobrali-asic-i-dengi/",
+"https://bits.media/ubytki-strategy-ot-vlozheniy-v-bitkoin-prevysili-kapitalizatsiyu-kompanii/",
+"https://bits.media/kriptobiznes-trampa-obestsenilsya-na-88-i-prodolzhaet-deshevet/",
+"https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy",
+"https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
+"https://decrypt.co/385254/anthropic-refuses-share-full-ai-safety-report-uk-lawmakers",
+"https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle",
+"https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw",
+"https://decrypt.co/385247/nvidias-jensen-huang-admits-more-affairs-legal-troubles-mount",
+"https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
+"https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
+"https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ],
 "recent_titles": [
-"Binance более года держала на должности руководителя сотрудника, который переводил деньги, связанные с наркоторговцами: NYT",
 "Четыре из девяти индикаторов дна биткоина сработали — цена упала на 50% от максимума",
 "По словам контролера, OCC «проведет проверку» в связи с депегом стейблкоина World Liberty от 1 доллара США.",
 "ЭКСКЛЮЗИВ: Как THORChain возобновил торговлю эфиром после взлома Bybit на 1,5 млрд $",
@@ -1419,17 +1444,11 @@
 "США наносят удар по сети программы-вымогателя Akira после изъятия 3 млн USDT",
 "Dow Jones потерял весь рост за 2026 год на фоне паники среди инвесторов Уолл-стрит",
 "TeraWulf довела ожидаемую годовую выручку от ИИ-инфраструктуры до $500 млн",
-"В Грузии снижают налог для избранных криптокомпаний"
+"В Грузии снижают налог для избранных криптокомпаний",
+"ЕС принял 22-й пакет санкций против России, направленный на криптокомпании"
 ],
-"last_source": "Bits.media",
+"last_source": "Cointelegraph",
 "posted": [
-{
-"title": "CFTC утвердила критерии проверки спортивных контрактов на рынках предсказаний",
-"summary": "Комиссия по срочной биржевой торговле США (CFTC) утвердила окончательное правило, по которому будет решать, какие событийные контракты допустимы на рынках предсказаний. По оценке регулятора, торги на итоговые результаты матчей вряд ли противоречат общественным интересам, а на травмы игроков и…",
-"source": "ForkLog",
-"link": "https://forklog.com/news/cftc-utverdila-kriterii-proverki-sportivnyh-kontraktov-na-rynkah-predskazanij",
-"ts": 1796565308
-},
 {
 "title": "Пользователям Tornado Cash рекомендовано «спокойно» вывести средства, поскольку Ethereum Foundation выявил уязвимость BN254",
 "summary": "Ethereum Foundation заявляет, что кривая, используемая Tornado Cash и другими инструментами обеспечения конфиденциальности, небезопасна даже в отношении неквантовых атак.",
@@ -1632,6 +1651,13 @@
 "source": "Bits.media",
 "link": "https://bits.media/v-gruzii-snizhayut-nalog-dlya-izbrannykh-kriptokompaniy/",
 "ts": 1797463128
+},
+{
+"title": "ЕС принял 22-й пакет санкций против России, направленный на криптокомпании",
+"summary": "Европейский союз расширил санкции против России, включив в них криптоплатежные сети, связанные с A7, и запретив транзакции с платформами в Кыргызстане.",
+"source": "Cointelegraph",
+"link": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"ts": 1797506563
 }
 ]
 }
