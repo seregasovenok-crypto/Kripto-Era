@@ -1420,10 +1420,13 @@
 "https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo",
 "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
 "https://decrypt.co/385273/morning-minute-ai-bitcoin-cryptography",
-"https://decrypt.co/385359/lutnick-expects-indictment-very-soon-for-alice-huang-woman-at-center-of-nvidia-scandal"
+"https://decrypt.co/385359/lutnick-expects-indictment-very-soon-for-alice-huang-woman-at-center-of-nvidia-scandal",
+"https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
+"https://ru.beincrypto.com/otchet-fns-kriptovalyuta-2027/"
 ],
 "recent_titles": [
-"Почему время идет для кандидатов Трампа в Комиссию по ценным бумагам и биржам (SEC), которые могут закрепить правила регулирования криптовалют",
 "Почему Coinbase обратилась в ФРС по поводу вознаграждений в стейблкоинах",
 "ЦБ хочет знать, сколько криптовалюты держит бизнес: новая отчетность с 2028 года",
 "Algorand демонстрирует двузначный рост на фоне опасений по поводу угрозы, которую ИИ представляет для криптографии, что вызывает беспокойство в криптосообществе",
@@ -1482,17 +1485,11 @@
 "ЕС принял 22-й пакет санкций против России, направленный на криптокомпании",
 "Биткоин восстанавливается, но индекс страха остается низким: формируется ли «двойное дно»?",
 "Рекордный улов северокорейских хакеров в размере 8 млрд долларов, IPO компаний, занимающихся ИИ, могут повлиять на криптовалюты: Asia Express",
-"Лутник ожидает предъявления обвинения «в самое ближайшее время» Элис Хуан, женщине, находящейся в центре скандала вокруг Nvidia"
+"Лутник ожидает предъявления обвинения «в самое ближайшее время» Элис Хуан, женщине, находящейся в центре скандала вокруг Nvidia",
+"Отчет в ФНС о криптовалюте с мая 2027 года: кто и о чем должен сообщить"
 ],
-"last_source": "Decrypt",
+"last_source": "BeInCrypto",
 "posted": [
-{
-"title": "TON начнет подготовку кошельков к квантовой угрозе с резервных ключей",
-"summary": "Разработчик TON Core Анатолий Макосов сообщил, что в течение двух недель в TON-кошельки добавят возможность создавать постквантовые ключи. Пользователи смогут по желанию зарегистрировать их в основной сети как резервные. Аналогичная функция появится и в инструментах валидаторов. Переводить сам…",
-"source": "ForkLog",
-"link": "https://forklog.com/ton-nachnet-podgotovku-koshelkov-k-kvantovoj-ugroze-s-rezervnyh-klyuchej",
-"ts": 1796623158
-},
 {
 "title": "Bank of America получил патент на систему идентификации с XRP Ledger",
 "summary": "Bank of America владеет патентом США, в котором XRP Ledger отмечен сразу в трех пунктах. Документ появился на фоне одной из самых тяжелых недель для крипторынка. Банк не анонсировал новый продукт и никак не прокомментировал публикацию. Однако трейдеры сразу обратили внимание на момент появления…",
@@ -1695,6 +1692,13 @@
 "source": "Decrypt",
 "link": "https://decrypt.co/385359/lutnick-expects-indictment-very-soon-for-alice-huang-woman-at-center-of-nvidia-scandal",
 "ts": 1797591263
+},
+{
+"title": "Отчет в ФНС о криптовалюте с мая 2027 года: кто и о чем должен сообщить",
+"summary": "Со 2 мая 2027 года у владельцев криптовалюты в России появится новая обязанность. Резиденты должны будут отчитываться в налоговую об операциях через кошельки и аккаунты вне российских цифровых депозитариев. Норма касается всех, кто держит монеты на иностранных биржах или в собственных кошельках…",
+"source": "BeInCrypto",
+"link": "https://ru.beincrypto.com/otchet-fns-kriptovalyuta-2027/",
+"ts": 1797611669
 }
 ]
 }
