@@ -1424,10 +1424,20 @@
 "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
-"https://ru.beincrypto.com/otchet-fns-kriptovalyuta-2027/"
+"https://ru.beincrypto.com/otchet-fns-kriptovalyuta-2027/",
+"https://forklog.com/news/circle-predlozhila-rasshirit-podderzhku-postkvantovyh-podpisej-v-ethereum",
+"https://forklog.com/mercado-bitcoin-vozobnovila-vyvod-kriptovalyut-cherez-poltora-mesyatsa-posle-vzloma",
+"https://forklog.com/news/razrabotchiki-peresmotreli-plan-kvantovoj-zashhity-bitkoina-posle-kritiki",
+"https://forklog.com/cryptorium/chto-takoe-vredonosnye-navyki-ii-agentov-i-kak-oni-kradut-kriptovalyutu",
+"https://forklog.com/news/analitik-dopustil-zatyazhnuyu-konsolidatsiyu-bitkoina-u-40-000",
+"https://bits.media/ledger-obyavila-o-novoy-utechke-dannykh-klientov/",
+"https://bits.media/bitkoin-teryaet-privlekatelnost-na-fone-gosobligatsiy-ssha-bloomberg/",
+"https://bits.media/rossiyanka-poteryala-6-8-mln-rubley-na-feykovykh-kriptoinvestitsiyakh/",
+"https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ],
 "recent_titles": [
-"Почему Coinbase обратилась в ФРС по поводу вознаграждений в стейблкоинах",
 "ЦБ хочет знать, сколько криптовалюты держит бизнес: новая отчетность с 2028 года",
 "Algorand демонстрирует двузначный рост на фоне опасений по поводу угрозы, которую ИИ представляет для криптографии, что вызывает беспокойство в криптосообществе",
 "IBM и AWS займутся внедрением ИИ в компаниях Азиатско-Тихоокеанского региона",
@@ -1486,17 +1496,11 @@
 "Биткоин восстанавливается, но индекс страха остается низким: формируется ли «двойное дно»?",
 "Рекордный улов северокорейских хакеров в размере 8 млрд долларов, IPO компаний, занимающихся ИИ, могут повлиять на криптовалюты: Asia Express",
 "Лутник ожидает предъявления обвинения «в самое ближайшее время» Элис Хуан, женщине, находящейся в центре скандала вокруг Nvidia",
-"Отчет в ФНС о криптовалюте с мая 2027 года: кто и о чем должен сообщить"
+"Отчет в ФНС о криптовалюте с мая 2027 года: кто и о чем должен сообщить",
+"Парламент Франции принял бюджет на 2027 год без налога на свопы стейблкоинов"
 ],
-"last_source": "BeInCrypto",
+"last_source": "Cointelegraph",
 "posted": [
-{
-"title": "Bank of America получил патент на систему идентификации с XRP Ledger",
-"summary": "Bank of America владеет патентом США, в котором XRP Ledger отмечен сразу в трех пунктах. Документ появился на фоне одной из самых тяжелых недель для крипторынка. Банк не анонсировал новый продукт и никак не прокомментировал публикацию. Однако трейдеры сразу обратили внимание на момент появления…",
-"source": "BeInCrypto",
-"link": "https://ru.beincrypto.com/bank-of-america-patent-xrp-ledger/",
-"ts": 1796632283
-},
 {
 "title": "Квантовый налог: рынок оценил биткоин по готовности к будущему",
 "summary": "В авторской колонке для ForkLog трейдер и автор Telegram-канала Coen+ Владимир Коэн разобрал причины обвала биткоина на фоне квантовых угроз, объяснил, почему отдельные альткоины устояли перед распродажей, и представил сценарии движения рынка в преддверии заседания ФРС.",
@@ -1699,6 +1703,13 @@
 "source": "BeInCrypto",
 "link": "https://ru.beincrypto.com/otchet-fns-kriptovalyuta-2027/",
 "ts": 1797611669
+},
+{
+"title": "Парламент Франции принял бюджет на 2027 год без налога на свопы стейблкоинов",
+"summary": "Отдельный законопроект предусматривает налогообложение прибыли от свопов в определенные стейблкоины и обязывает предоставлять информацию о кошельках, если сумма активов, находящихся в личном хранении, превышает 50 000 евро.",
+"source": "Cointelegraph",
+"link": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"ts": 1797627267
 }
 ]
 }
