@@ -1480,10 +1480,13 @@
 "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
 "https://forklog.com/v-bittensor-poyavilsya-ekstrennyj-tormoz-na-sluchaj-kvantovyh-atak",
 "https://bits.media/bitkoin-po-72-597-i-dazhe-104-038-svezhie-smelye-prognozy/",
-"https://ru.beincrypto.com/kriptovalyuta-v-rossii-itogi-2026/"
+"https://ru.beincrypto.com/kriptovalyuta-v-rossii-itogi-2026/",
+"https://forklog.com/coinbase-otkazalas-ot-uslug-au10tix-posle-utechki-dannyh-klientov",
+"https://forklog.com/news/vzlom-serverov-etherscan-cherv-ai-hulud-v-ii-agentah-i-drugie-sobytiya-kiberbezopasnosti",
+"https://ru.beincrypto.com/reestr-kriptoobmennikov/",
+"https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027"
 ],
 "recent_titles": [
-"IBM и AWS займутся внедрением ИИ в компаниях Азиатско-Тихоокеанского региона",
 "Что такое криптография на основе решеток? Внутри постквантовой безопасности",
 "Акции Strategy обвалились до рекордных значений",
 "Lido открыла кредитный протокол с проверкой залога на краденые активы",
@@ -1542,17 +1545,11 @@
 "Отчет в ФНС о криптовалюте с мая 2027 года: кто и о чем должен сообщить",
 "Парламент Франции принял бюджет на 2027 год без налога на свопы стейблкоинов",
 "В Bittensor появился экстренный «тормоз» на случай квантовых атак",
-"Легализация криптовалюты в России: итоги 2026 года и что ждет инвесторов"
+"Легализация криптовалюты в России: итоги 2026 года и что ждет инвесторов",
+"Base и Arbitrum стремятся сделать ваш криптокошелек квантовоустойчивым к 2027 году"
 ],
-"last_source": "BeInCrypto",
+"last_source": "Decrypt",
 "posted": [
-{
-"title": "Кибератаки затронули поставщиков Tesla и Apple",
-"summary": "Производитель аккумуляторов LG Energy Solution остановил работу всех 15 заводов после кибератаки. За несколько дней до этого о взломе сообщила Foxconn, которая собирает технику Apple.",
-"source": "ForkLog",
-"link": "https://forklog.com/news/kiberataki-zatronuli-postavshhikov-tesla-i-apple",
-"ts": 1796653203
-},
 {
 "title": "Лучший день биткоина за 10 месяцев: отскоку не хватает ликвидности",
 "summary": "Курс биткоина (BTC) подорожал почти на 8% за сутки и показал лучший дневной результат с февраля. Для инвесторов это шанс частично отыграть потери: от минимумов прошлой недели цена поднялась примерно на 17%. Однако аналитик CryptoQuant предупреждает, что отскок идет без притока свежего капитала…",
@@ -1755,6 +1752,13 @@
 "source": "BeInCrypto",
 "link": "https://ru.beincrypto.com/kriptovalyuta-v-rossii-itogi-2026/",
 "ts": 1797694802
+},
+{
+"title": "Base и Arbitrum стремятся сделать ваш криптокошелек квантовоустойчивым к 2027 году",
+"summary": "Сети масштабирования Ethereum Base и Arbitrum стремятся внедрить обновления, устойчивые к квантовым вычислениям. Вот как сети подходят к этому вопросу.",
+"source": "Decrypt",
+"link": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
+"ts": 1797710406
 }
 ]
 }
