@@ -1478,10 +1478,11 @@
 "https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas",
 "https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend",
 "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
-"https://forklog.com/v-bittensor-poyavilsya-ekstrennyj-tormoz-na-sluchaj-kvantovyh-atak"
+"https://forklog.com/v-bittensor-poyavilsya-ekstrennyj-tormoz-na-sluchaj-kvantovyh-atak",
+"https://bits.media/bitkoin-po-72-597-i-dazhe-104-038-svezhie-smelye-prognozy/",
+"https://ru.beincrypto.com/kriptovalyuta-v-rossii-itogi-2026/"
 ],
 "recent_titles": [
-"Algorand демонстрирует двузначный рост на фоне опасений по поводу угрозы, которую ИИ представляет для криптографии, что вызывает беспокойство в криптосообществе",
 "IBM и AWS займутся внедрением ИИ в компаниях Азиатско-Тихоокеанского региона",
 "Что такое криптография на основе решеток? Внутри постквантовой безопасности",
 "Акции Strategy обвалились до рекордных значений",
@@ -1540,17 +1541,11 @@
 "Лутник ожидает предъявления обвинения «в самое ближайшее время» Элис Хуан, женщине, находящейся в центре скандала вокруг Nvidia",
 "Отчет в ФНС о криптовалюте с мая 2027 года: кто и о чем должен сообщить",
 "Парламент Франции принял бюджет на 2027 год без налога на свопы стейблкоинов",
-"В Bittensor появился экстренный «тормоз» на случай квантовых атак"
+"В Bittensor появился экстренный «тормоз» на случай квантовых атак",
+"Легализация криптовалюты в России: итоги 2026 года и что ждет инвесторов"
 ],
-"last_source": "ForkLog",
+"last_source": "BeInCrypto",
 "posted": [
-{
-"title": "Регуляторы Великобритании планируют ввести постоянный режим для токенизированных ценных бумаг к 2028 году",
-"summary": "FCA и Банк Англии опубликовали 18 обязательств, призванных помочь компаниям выпускать токенизированные активы, торговать ими и осуществлять расчеты по ним на оптовых рынках Великобритании.",
-"source": "Decrypt",
-"link": "https://decrypt.co/384672/uk-regulators-target-2028-for-permanent-tokenized-securities-regime",
-"ts": 1796644033
-},
 {
 "title": "Кибератаки затронули поставщиков Tesla и Apple",
 "summary": "Производитель аккумуляторов LG Energy Solution остановил работу всех 15 заводов после кибератаки. За несколько дней до этого о взломе сообщила Foxconn, которая собирает технику Apple.",
@@ -1753,6 +1748,13 @@
 "source": "ForkLog",
 "link": "https://forklog.com/v-bittensor-poyavilsya-ekstrennyj-tormoz-na-sluchaj-kvantovyh-atak",
 "ts": 1797675913
+},
+{
+"title": "Легализация криптовалюты в России: итоги 2026 года и что ждет инвесторов",
+"summary": "В 2026 году в России приняли первый закон о криптовалюте, открыли реестры посредников и запустили биржевые торги биткоином за рубли. Многолетний спор о том, запрещать криптовалюту или легализовать, закончился. Но легализация пришла вместе с жесткими рамками — лимитами, закрытым контуром и концом…",
+"source": "BeInCrypto",
+"link": "https://ru.beincrypto.com/kriptovalyuta-v-rossii-itogi-2026/",
+"ts": 1797694802
 }
 ]
 }
