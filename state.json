@@ -1484,10 +1484,23 @@
 "https://forklog.com/coinbase-otkazalas-ot-uslug-au10tix-posle-utechki-dannyh-klientov",
 "https://forklog.com/news/vzlom-serverov-etherscan-cherv-ai-hulud-v-ii-agentah-i-drugie-sobytiya-kiberbezopasnosti",
 "https://ru.beincrypto.com/reestr-kriptoobmennikov/",
-"https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027"
+"https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
+"https://forklog.com/pyat-indejskih-plemen-poluchat-sobstvennuyu-platformu-rynkov-predskazanij-na-baze-kalshi",
+"https://forklog.com/uchastnika-operatsii-protiv-maduro-priznali-vinovnym-po-delu-o-stavkah-na-polymarket",
+"https://forklog.com/news/kriptonalogi-i-sroki-za-majning-v-rf-chto-izmenilos",
+"https://forklog.com/news/fbr-raskrylo-podstavnuyu-kriptokompaniyu-hakerov-iz-kndr",
+"https://ru.beincrypto.com/zarabotat-na-cifrovom-ruble/",
+"https://ru.beincrypto.com/bitkoin-etf-pritok-posle-ottoka/",
+"https://ru.beincrypto.com/inn-banki-p2p-blokirovki/",
+"https://ru.beincrypto.com/pantera-kriptovalyuta-mozhet-podeshevet/",
+"https://ru.beincrypto.com/kupit-usdt-za-rubli-obmennik-p2p/",
+"https://ru.beincrypto.com/vzlom-mosta-gala-games/",
+"https://ru.beincrypto.com/stejblkoiny-2026-rynok-menshe/",
+"https://ru.beincrypto.com/binance-cita-lab-vzlom-sobesedovanie/",
+"https://ru.beincrypto.com/kriptobirzhi-sankcii-es-kucoin-perevody/",
+"https://forklog.com/news/bitkoin-majnery-obespechili-sebe-v-tehase-dostup-k-energomoshhnostyam-na-9-7-gvt"
 ],
 "recent_titles": [
-"Что такое криптография на основе решеток? Внутри постквантовой безопасности",
 "Акции Strategy обвалились до рекордных значений",
 "Lido открыла кредитный протокол с проверкой залога на краденые активы",
 "Metaplanet отказывается от цели накопить 100 000 биткоинов и может продать около 15% своих запасов",
@@ -1546,17 +1559,11 @@
 "Парламент Франции принял бюджет на 2027 год без налога на свопы стейблкоинов",
 "В Bittensor появился экстренный «тормоз» на случай квантовых атак",
 "Легализация криптовалюты в России: итоги 2026 года и что ждет инвесторов",
-"Base и Arbitrum стремятся сделать ваш криптокошелек квантовоустойчивым к 2027 году"
+"Base и Arbitrum стремятся сделать ваш криптокошелек квантовоустойчивым к 2027 году",
+"Биткоин-майнеры обеспечили себе в Техасе доступ к энергомощностям на 9,7 ГВт"
 ],
-"last_source": "Decrypt",
+"last_source": "ForkLog",
 "posted": [
-{
-"title": "Лучший день биткоина за 10 месяцев: отскоку не хватает ликвидности",
-"summary": "Курс биткоина (BTC) подорожал почти на 8% за сутки и показал лучший дневной результат с февраля. Для инвесторов это шанс частично отыграть потери: от минимумов прошлой недели цена поднялась примерно на 17%. Однако аналитик CryptoQuant предупреждает, что отскок идет без притока свежего капитала…",
-"source": "BeInCrypto",
-"link": "https://ru.beincrypto.com/otskok-bitkoina-luchshij-den-bez-likvidnosti/",
-"ts": 1796658903
-},
 {
 "title": "BlackRock, Coinbase и Galaxy поддерживают план квантовой защиты Биткоина",
 "summary": "Консорциум Bitcoin Security Consortium обязался финансировать, анализировать и тестировать план разработчиков по добавлению постквантовых подписей, соблюдая при этом открытый процесс разработки Биткоина.",
@@ -1759,6 +1766,13 @@
 "source": "Decrypt",
 "link": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
 "ts": 1797710406
+},
+{
+"title": "Биткоин-майнеры обеспечили себе в Техасе доступ к энергомощностям на 9,7 ГВт",
+"summary": "Действующие и бывшие биткоин-майнинговые компании получили подтверждение статуса базовой нагрузки (Base Load) для проектов общей мощностью около 9,7 ГВт в Техасе. Это произошло в рамках первой масштабной проверки заявок на подключение крупных потребителей электроэнергии, сообщает TheEnergyMag.",
+"source": "ForkLog",
+"link": "https://forklog.com/news/bitkoin-majnery-obespechili-sebe-v-tehase-dostup-k-energomoshhnostyam-na-9-7-gvt",
+"ts": 1797762692
 }
 ]
 }
