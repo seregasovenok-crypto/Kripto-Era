@@ -1498,10 +1498,10 @@
 "https://ru.beincrypto.com/stejblkoiny-2026-rynok-menshe/",
 "https://ru.beincrypto.com/binance-cita-lab-vzlom-sobesedovanie/",
 "https://ru.beincrypto.com/kriptobirzhi-sankcii-es-kucoin-perevody/",
-"https://forklog.com/news/bitkoin-majnery-obespechili-sebe-v-tehase-dostup-k-energomoshhnostyam-na-9-7-gvt"
+"https://forklog.com/news/bitkoin-majnery-obespechili-sebe-v-tehase-dostup-k-energomoshhnostyam-na-9-7-gvt",
+"https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months"
 ],
 "recent_titles": [
-"Акции Strategy обвалились до рекордных значений",
 "Lido открыла кредитный протокол с проверкой залога на краденые активы",
 "Metaplanet отказывается от цели накопить 100 000 биткоинов и может продать около 15% своих запасов",
 "Hyperliquid заявляет, что ее основной блокчейн «имеет все возможности для перехода к постквантовой эре»",
@@ -1560,17 +1560,11 @@
 "В Bittensor появился экстренный «тормоз» на случай квантовых атак",
 "Легализация криптовалюты в России: итоги 2026 года и что ждет инвесторов",
 "Base и Arbitrum стремятся сделать ваш криптокошелек квантовоустойчивым к 2027 году",
-"Биткоин-майнеры обеспечили себе в Техасе доступ к энергомощностям на 9,7 ГВт"
+"Биткоин-майнеры обеспечили себе в Техасе доступ к энергомощностям на 9,7 ГВт",
+"Северная Корея может опустошить криптобиржу за считанные минуты. Но вывод средств по-прежнему занимает месяцы"
 ],
-"last_source": "ForkLog",
+"last_source": "Decrypt",
 "posted": [
-{
-"title": "BlackRock, Coinbase и Galaxy поддерживают план квантовой защиты Биткоина",
-"summary": "Консорциум Bitcoin Security Consortium обязался финансировать, анализировать и тестировать план разработчиков по добавлению постквантовых подписей, соблюдая при этом открытый процесс разработки Биткоина.",
-"source": "Decrypt",
-"link": "https://decrypt.co/384739/blackrock-coinbase-galaxy-bitcoin-quantum-defense-plan",
-"ts": 1796666053
-},
 {
 "title": "BlackRock и Fidelity поддерживают план по защите Биткоина от квантовых атак",
 "summary": "Девять членов Консорциума по безопасности Биткоина обязались выделить ресурсы для внедрения постквантовых подписей в сети Биткоина.",
@@ -1773,6 +1767,13 @@
 "source": "ForkLog",
 "link": "https://forklog.com/news/bitkoin-majnery-obespechili-sebe-v-tehase-dostup-k-energomoshhnostyam-na-9-7-gvt",
 "ts": 1797762692
+},
+{
+"title": "Северная Корея может опустошить криптобиржу за считанные минуты. Но вывод средств по-прежнему занимает месяцы",
+"summary": "По данным Chainalysis, Северная Корея теперь переводит украденные стейблкоины за считаные минуты, используя кроссчейн-мосты, миксеры и автоматизацию, но более оперативное замораживание позволило заблокировать рекордную долю средств, похищенных с Binance в октябре.",
+"source": "Decrypt",
+"link": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
+"ts": 1797782104
 }
 ]
 }
