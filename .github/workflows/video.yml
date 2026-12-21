@@ -53,8 +53,8 @@ jobs:
         if: env.VIDEO_TTS == 'cosy'
         uses: actions/cache@v4
         with:
-          path: pretrained_models/CosyVoice2-0.5B
-          key: cosyvoice2-0.5b-v1
+          path: pretrained_models/Fun-CosyVoice3-0.5B
+          key: cosyvoice3-0.5b-2512-v1
       - name: "CosyVoice: зависимости и модель"
         if: env.VIDEO_TTS == 'cosy'
         run: |
@@ -62,7 +62,7 @@ jobs:
           # openai-whisper собирается из исходников и требует старый setuptools
           pip install "setuptools==69.5.1" wheel
           pip install --no-build-isolation openai-whisper==20231117
-          python -c "from huggingface_hub import snapshot_download; snapshot_download('FunAudioLLM/CosyVoice2-0.5B', local_dir='pretrained_models/CosyVoice2-0.5B')"
+          python -c "from huggingface_hub import snapshot_download; snapshot_download('FunAudioLLM/Fun-CosyVoice3-0.5B-2512', local_dir='pretrained_models/Fun-CosyVoice3-0.5B')"
       - run: python video.py
         env:
           VIDEO_NEWS: ${{ github.event.inputs.news || '3' }}
@@ -73,6 +73,12 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHANNEL: ${{ secrets.TELEGRAM_CHANNEL }}
           TELEGRAM_VIDEO_CHAT: ${{ secrets.TELEGRAM_VIDEO_CHAT }}
+      - name: "Проверка: на каком языке озвучка"
+        if: env.VIDEO_TTS == 'cosy'
+        continue-on-error: true
+        run: |
+          ffmpeg -v error -y -i out/*.mp4 -t 25 -ac 1 -ar 16000 /tmp/check.wav
+          python -c "import whisper; r=whisper.load_model('base').transcribe('/tmp/check.wav'); print('ЯЗЫК:', r['language']); print('ТЕКСТ:', r['text'][:400])"
       - uses: actions/upload-artifact@v4
         with:
           name: tiktok-video

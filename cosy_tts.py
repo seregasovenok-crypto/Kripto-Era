@@ -1,7 +1,7 @@
-"""Озвучка через CosyVoice2 (клон голоса): как в «Игро Теме».
+"""Озвучка через CosyVoice3 (клон голоса): как в «Игро Теме».
 
 Образец голоса: короткая фраза нейроголосом Дмитрия (edge-tts), её тембр
-CosyVoice2 клонирует для всего ролика. Числа заранее переводим в слова,
+CosyVoice3 клонирует для всего ролика. Числа заранее переводим в слова,
 иначе модель читает их по-английски.
 """
 import os
@@ -10,7 +10,9 @@ import subprocess
 import sys
 
 CV_DIR = os.environ.get("COSYVOICE_DIR", "CosyVoice")
-MODEL_DIR = os.environ.get("COSYVOICE_MODEL", "pretrained_models/CosyVoice2-0.5B")
+MODEL_DIR = os.environ.get("COSYVOICE_MODEL", "pretrained_models/Fun-CosyVoice3-0.5B")
+# CosyVoice2 не знает русского и выдаёт «не русскую» речь; CosyVoice3 русский поддерживает
+PROMPT_PREFIX = "You are a helpful assistant.<|endofprompt|>"
 REF_TEXT = ("Привет! Это Крипто эра, и сейчас я коротко расскажу о главных событиях "
             "на рынке криптовалют за сегодня.")
 
@@ -61,14 +63,14 @@ def load(work, make_ref):
     global _model
     sys.path.insert(0, CV_DIR)
     sys.path.insert(0, os.path.join(CV_DIR, "third_party", "Matcha-TTS"))
-    from cosyvoice.cli.cosyvoice import CosyVoice2
+    from cosyvoice.cli.cosyvoice import CosyVoice3
 
     ref_mp3 = os.path.join(work, "ref.mp3")
     ref_wav = os.path.join(work, "ref.wav")
     if not make_ref(REF_TEXT, ref_mp3):
         raise RuntimeError("не удалось записать образец голоса")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", ref_mp3, "-ac", "1", "-ar", "16000", ref_wav], check=True)
-    _model = CosyVoice2(MODEL_DIR)
+    _model = CosyVoice3(MODEL_DIR)
     return ref_wav
 
 
@@ -78,7 +80,7 @@ def synth(text, ref_wav, out_wav):
 
     chunks = []
     for part in sentences(prepare(text)):
-        for j in _model.inference_zero_shot(part, REF_TEXT, ref_wav, text_frontend=False):
+        for j in _model.inference_zero_shot(part, PROMPT_PREFIX + REF_TEXT, ref_wav, stream=False, text_frontend=False):
             chunks.append(j["tts_speech"].detach().cpu().numpy().reshape(-1))
         chunks.append(np.zeros(int(_model.sample_rate * 0.15), dtype=np.float32))
     # torchaudio.save падает (segfault) на раннерах GitHub, пишем через soundfile
