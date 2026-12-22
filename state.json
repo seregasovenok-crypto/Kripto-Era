@@ -1545,10 +1545,12 @@
 "https://decrypt.co/385559/senate-confirms-bipartisan-sec-and-cftc-commissioners-in-overnight-vote",
 "https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation",
 "https://decrypt.co/385555/openai-ai-agents-held-a-wedding-and-trained-a-daughter-after-safety-bypass",
-"https://forklog.com/v-ssha-podgotovili-ogranicheniya-dostupa-kitaya-k-amerikanskim-data-tsentram"
+"https://forklog.com/v-ssha-podgotovili-ogranicheniya-dostupa-kitaya-k-amerikanskim-data-tsentram",
+"https://bits.media/investory-bitkoin-etf-nashli-prichinu-prodat-pai-s-ubytkom/",
+"https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://ru.beincrypto.com/milliardery-bunkery-konec-sveta/"
 ],
 "recent_titles": [
-"Техническое предложение Hyperliquid по постквантовой безопасности ожидается в первом квартале 2027 года",
 "Standard Chartered вдвое снижает долгосрочные прогнозы по биткоину из-за рисков, связанных с ИИ и квантовыми вычислениями",
 "В ноябре в экономике США было потеряно 6000 рабочих мест в преддверии решения ФРС по процентной ставке",
 "Биткоину предсказали потерю доминирующего положения среди криптовалют",
@@ -1607,17 +1609,11 @@
 "Hodler’s Digest 2026: апокалипсис ИИ, подтверждение цикла биткоина, Трамп побеждает всех",
 "Отток ETH из Tornado Cash ускорился после предупреждения Джастина Дрейка",
 "Модели ИИ ставят под сомнение перспективы распространения автономных платежей в 2027 году",
-"В США подготовили ограничения доступа Китая к американским дата-центрам"
+"В США подготовили ограничения доступа Китая к американским дата-центрам",
+"Бункеры и золото вместо биткоина: как миллиардеры готовятся к концу света"
 ],
-"last_source": "ForkLog",
+"last_source": "BeInCrypto",
 "posted": [
-{
-"title": "DBS выпустил токенизированное золото для розничных клиентов",
-"summary": "DBS первым в Сингапуре начал продавать токены, обеспеченные физическим золотом. Купить и реализовать DBS Physical Gold Token (PGT) можно в приложении digibank, минимальный объем — 1 грамм. Каждый PGT обеспечен металлом в собственном хранилище банка. Позже DBS планирует вывести активы на свою биржу…",
-"source": "ForkLog",
-"link": "https://forklog.com/dbs-vypustil-tokenizirovannoe-zoloto-dlya-roznichnyh-klientov",
-"ts": 1796730669
-},
 {
 "title": "MetaMask хочет стать местом, куда поступает ваша зарплата, начиная с Бразилии и США",
 "summary": "Самостоятельный кастодиальный кошелек использует платформу MoonPay, чтобы люди в Бразилии и США могли получать зарплату и платежи от клиентов напрямую на баланс стейблкоинов, приносящий доход.",
@@ -1820,6 +1816,13 @@
 "source": "ForkLog",
 "link": "https://forklog.com/v-ssha-podgotovili-ogranicheniya-dostupa-kitaya-k-amerikanskim-data-tsentram",
 "ts": 1797942050
+},
+{
+"title": "Бункеры и золото вместо биткоина: как миллиардеры готовятся к концу света",
+"summary": "Люди, которые создают технологии будущего, тратят десятки миллионов долларов на подготовку к тому, что это будущее пойдет не по плану. Бункеры на Гавайях, ранчо с генераторами в Калифорнии, земля в Новой Зеландии — у самых богатых людей Кремниевой долины «план Б» давно стал нормой. Свежий пример —…",
+"source": "BeInCrypto",
+"link": "https://ru.beincrypto.com/milliardery-bunkery-konec-sveta/",
+"ts": 1797968787
 }
 ]
 }
