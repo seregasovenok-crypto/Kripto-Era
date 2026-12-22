@@ -1520,10 +1520,34 @@
 "https://bits.media/skaramuchchi-otsenil-sereznost-novykh-slukhov-ob-ugroze-kriptografii-bitkoina/",
 "https://bits.media/rekordno-izmenilas-dolya-uyazvimykh-i-kvantovym-vychisleniyam-bitkoinov/",
 "https://cointelegraph.com/news/bitget-mica-austria-european-expansion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+"https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://forklog.com/news/bitkoin-razrabotchik-predlozhil-eshhe-odin-plan-kvantovoj-zashhity",
+"https://forklog.com/bitmine-nakopila-5-predlozheniya-ethereum",
+"https://forklog.com/strategy-vtroe-narastila-pokupki-bitkoina",
+"https://forklog.com/news/ai/razrabotchiki-otvetili-na-ogranicheniya-anthropic-sobstvennoj-litsenziej",
+"https://bits.media/kiyosaki-obyasnil-svoi-pokupki-prodazhi-bitkoina-rekomendatsiyami-yutuberov/",
+"https://bits.media/rossiyanka-poznakomilas-s-kriptoinvestorom-i-poteryala-1-4-mln-rubley/",
+"https://bits.media/bitmine-dostigla-svoey-tseli-i-nakopila-5-dostupnogo-efira/",
+"https://bits.media/strategy-kupila-v-tri-raza-bolshe-bitkoinov/",
+"https://bits.media/belye-khakery-pomogli-spasti-2048-efirov-no-vernut-postradavshemu-ne-smogli/",
+"https://bits.media/abramovich-pomog-emitentu-rublevogo-steyblkoina-poluchit-podderzhku-putina-ft/",
+"https://bits.media/satoshi-nakamoto-zhiv-i-sam-spaset-svoi-bitkoiny-kriptograf-adam-blek/",
+"https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026",
+"https://decrypt.co/385280/decrypt-person-year-2026-nvidia-jensen-huang",
+"https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase",
+"https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move",
+"https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase",
+"https://decrypt.co/385559/senate-confirms-bipartisan-sec-and-cftc-commissioners-in-overnight-vote",
+"https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation",
+"https://decrypt.co/385555/openai-ai-agents-held-a-wedding-and-trained-a-daughter-after-safety-bypass",
+"https://forklog.com/v-ssha-podgotovili-ogranicheniya-dostupa-kitaya-k-amerikanskim-data-tsentram"
 ],
 "recent_titles": [
-"DeepSeek и Moonshot занялись разработкой ИИ для роботов",
 "Техническое предложение Hyperliquid по постквантовой безопасности ожидается в первом квартале 2027 года",
 "Standard Chartered вдвое снижает долгосрочные прогнозы по биткоину из-за рисков, связанных с ИИ и квантовыми вычислениями",
 "В ноябре в экономике США было потеряно 6000 рабочих мест в преддверии решения ФРС по процентной ставке",
@@ -1582,17 +1606,11 @@
 "Северная Корея может опустошить криптобиржу за считанные минуты. Но вывод средств по-прежнему занимает месяцы",
 "Hodler’s Digest 2026: апокалипсис ИИ, подтверждение цикла биткоина, Трамп побеждает всех",
 "Отток ETH из Tornado Cash ускорился после предупреждения Джастина Дрейка",
-"Модели ИИ ставят под сомнение перспективы распространения автономных платежей в 2027 году"
+"Модели ИИ ставят под сомнение перспективы распространения автономных платежей в 2027 году",
+"В США подготовили ограничения доступа Китая к американским дата-центрам"
 ],
-"last_source": "Cointelegraph",
+"last_source": "ForkLog",
 "posted": [
-{
-"title": "Крупнейшие держатели биткоина продолжают избавляться от актива",
-"summary": "Владельцы самых крупных запасов биткоина, с кошельками на 10–10 000 BTC, продолжают продавать свои монеты при цене актива ниже $50 000, обратили внимание аналитики Santiment Intelligence.",
-"source": "Bits.media",
-"link": "https://bits.media/krupneyshie-derzhateli-bitkoina-prodolzhayut-izbavlyatsya-ot-aktiva/",
-"ts": 1796723854
-},
 {
 "title": "DBS выпустил токенизированное золото для розничных клиентов",
 "summary": "DBS первым в Сингапуре начал продавать токены, обеспеченные физическим золотом. Купить и реализовать DBS Physical Gold Token (PGT) можно в приложении digibank, минимальный объем — 1 грамм. Каждый PGT обеспечен металлом в собственном хранилище банка. Позже DBS планирует вывести активы на свою биржу…",
@@ -1795,6 +1813,13 @@
 "source": "Cointelegraph",
 "link": "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "ts": 1797888225
+},
+{
+"title": "В США подготовили ограничения доступа Китая к американским дата-центрам",
+"summary": "Минторг США направил на рассмотрение Белого дома проект правил, ограничивающих удаленный доступ китайских компаний к вычислительным мощностям в стране. Действующие с 19 ноября требования уже предусматривают лицензирование ряда операций с передовыми чипами и предоставления доступа к ним через…",
+"source": "ForkLog",
+"link": "https://forklog.com/v-ssha-podgotovili-ogranicheniya-dostupa-kitaya-k-amerikanskim-data-tsentram",
+"ts": 1797942050
 }
 ]
 }
