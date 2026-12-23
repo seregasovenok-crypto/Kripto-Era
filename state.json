@@ -1548,10 +1548,36 @@
 "https://forklog.com/v-ssha-podgotovili-ogranicheniya-dostupa-kitaya-k-amerikanskim-data-tsentram",
 "https://bits.media/investory-bitkoin-etf-nashli-prichinu-prodat-pai-s-ubytkom/",
 "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://ru.beincrypto.com/milliardery-bunkery-konec-sveta/"
+"https://ru.beincrypto.com/milliardery-bunkery-konec-sveta/",
+"https://forklog.com/gonkong-uzhestochil-trebovaniya-k-bezopasnosti-kriptokompanij",
+"https://forklog.com/news/ai/fda-uskorit-proverku-ii-vaktsiny-ot-raka",
+"https://forklog.com/glava-fireblocks-dopustil-hardfork-bitkoina-iz-za-kvantovoj-ugrozy",
+"https://forklog.com/news/ai/analitiki-vyyavili-reputatsionnye-riski-ispolzovaniya-ii-v-kino",
+"https://bits.media/nazvany-desyat-samykh-dokhodnykh-kriptovalyut-goda/",
+"https://bits.media/buterin-predlozhil-sposob-upravlyat-sredstvami-odnovremenno-v-neskolkikh-koshelkakh/",
+"https://bits.media/krupneyshiy-yuzhnokoreyskiy-publichnyy-derzhatel-bitkoina-rasprodaet-aktiv-s-ubytkom-50/",
+"https://bits.media/v-rossii-opredelilis-s-tyuremnymi-srokami-za-mayning-bez-razresheniya/",
+"https://bits.media/gosduma-odobrila-shtrafy-do-10-mln-rubley-za-mayning-v-zapreshchennykh-regionakh/",
+"https://bits.media/khakery-nauchilis-vorovat-kriptovalyutu-s-iphone-cherez-zarazhennuyu-veb-stranitsu/",
+"https://bits.media/blockchain-forum-2027-obedinit-kriptoindustriyu-banki-i-regulyatorov/",
+"https://bits.media/stali-izvestny-podrobnosti-ugolovnogo-dela-kriptobirzhi-rapira/",
+"https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://decrypt.co/385506/five-best-performing-crypto-stocks-2026",
+"https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai",
+"https://decrypt.co/385607/swedish-prosecutors-target-vpn-friendly-crypto-casino-rainbet",
+"https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k",
+"https://decrypt.co/385603/morning-minute-tom-lees-bitmine-hits-5-of-ethereum-now-what",
+"https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules",
+"https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme",
+"https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ],
 "recent_titles": [
-"Standard Chartered вдвое снижает долгосрочные прогнозы по биткоину из-за рисков, связанных с ИИ и квантовыми вычислениями",
 "В ноябре в экономике США было потеряно 6000 рабочих мест в преддверии решения ФРС по процентной ставке",
 "Биткоину предсказали потерю доминирующего положения среди криптовалют",
 "На графике биткоина сформировался «крест смерти». Где может остановиться падение",
@@ -1610,17 +1636,11 @@
 "Отток ETH из Tornado Cash ускорился после предупреждения Джастина Дрейка",
 "Модели ИИ ставят под сомнение перспективы распространения автономных платежей в 2027 году",
 "В США подготовили ограничения доступа Китая к американским дата-центрам",
-"Бункеры и золото вместо биткоина: как миллиардеры готовятся к концу света"
+"Бункеры и золото вместо биткоина: как миллиардеры готовятся к концу света",
+"Paribu оценивает кражу средств из горячих кошельков в 13,6 млн долларов, вывод средств возобновлен"
 ],
-"last_source": "BeInCrypto",
+"last_source": "Cointelegraph",
 "posted": [
-{
-"title": "MetaMask хочет стать местом, куда поступает ваша зарплата, начиная с Бразилии и США",
-"summary": "Самостоятельный кастодиальный кошелек использует платформу MoonPay, чтобы люди в Бразилии и США могли получать зарплату и платежи от клиентов напрямую на баланс стейблкоинов, приносящий доход.",
-"source": "Decrypt",
-"link": "https://decrypt.co/384792/metamask-paycheck-stablecoins-brazil-us",
-"ts": 1796738855
-},
 {
 "title": "Должен ли Биткоин признавать старые ключи, если квантовые компьютеры могут подделывать подписи?",
 "summary": "BlackRock, Fidelity Digital Assets и Coinbase поддерживают квантовоустойчивый способ расходования биткоинов. Кто сможет тратить монеты, которые никогда не будут переведены на него?",
@@ -1823,6 +1843,13 @@
 "source": "BeInCrypto",
 "link": "https://ru.beincrypto.com/milliardery-bunkery-konec-sveta/",
 "ts": 1797968787
+},
+{
+"title": "Paribu оценивает кражу средств из горячих кошельков в 13,6 млн долларов, вывод средств возобновлен",
+"summary": "Генеральный директор Paribu Ясин Орал заявил, что хакеры украли 13,6 млн долларов из горячих кошельков биржи за 12 минут, прежде чем ее система безопасности заблокировала дальнейшие несанкционированные запросы.",
+"source": "Cointelegraph",
+"link": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"ts": 1798027014
 }
 ]
 }
