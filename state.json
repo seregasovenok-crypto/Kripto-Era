@@ -1575,10 +1575,13 @@
 "https://decrypt.co/385603/morning-minute-tom-lees-bitmine-hits-5-of-ethereum-now-what",
 "https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules",
 "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme",
-"https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+"https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://bits.media/uchitelnitsa-kupila-steyblkoiny-na-milliony-rubley-i-otdala-moshennikam/",
+"https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://ru.beincrypto.com/ii-v-kriptoindustrii-2026/"
 ],
 "recent_titles": [
-"В ноябре в экономике США было потеряно 6000 рабочих мест в преддверии решения ФРС по процентной ставке",
 "Биткоину предсказали потерю доминирующего положения среди криптовалют",
 "На графике биткоина сформировался «крест смерти». Где может остановиться падение",
 "Биткоин опускался ниже $42 000, ликвидации на крипторынке достигли $3,93 млрд",
@@ -1637,17 +1640,11 @@
 "Модели ИИ ставят под сомнение перспективы распространения автономных платежей в 2027 году",
 "В США подготовили ограничения доступа Китая к американским дата-центрам",
 "Бункеры и золото вместо биткоина: как миллиардеры готовятся к концу света",
-"Paribu оценивает кражу средств из горячих кошельков в 13,6 млн долларов, вывод средств возобновлен"
+"Paribu оценивает кражу средств из горячих кошельков в 13,6 млн долларов, вывод средств возобновлен",
+"Двигал цены, взламывал и платил: как ИИ стал игроком криптоиндустрии в 2026 году"
 ],
-"last_source": "Cointelegraph",
+"last_source": "BeInCrypto",
 "posted": [
-{
-"title": "Должен ли Биткоин признавать старые ключи, если квантовые компьютеры могут подделывать подписи?",
-"summary": "BlackRock, Fidelity Digital Assets и Coinbase поддерживают квантовоустойчивый способ расходования биткоинов. Кто сможет тратить монеты, которые никогда не будут переведены на него?",
-"source": "Cointelegraph",
-"link": "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"ts": 1796745120
-},
 {
 "title": "DefiLlama запустила трекер квантовой готовности блокчейнов",
 "summary": "Аналитическая платформа DefiLlama представила инструмент для оценки готовности блокчейнов к переходу на постквантовую криптографию. Сервис отслеживает текущую уязвимость сетей перед квантовыми угрозами, статус предложений по внедрению квантово-устойчивых решений, условия раскрытия публичных ключей…",
@@ -1850,6 +1847,13 @@
 "source": "Cointelegraph",
 "link": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "ts": 1798027014
+},
+{
+"title": "Двигал цены, взламывал и платил: как ИИ стал игроком криптоиндустрии в 2026 году",
+"summary": "В 2026 году ИИ впервые всерьез повлиял на криптовалютный рынок. Он двигал цены, находил уязвимости, совершал платежи и помогал хакерам, а в декабре одно предупреждение американских властей о его возможностях обрушило биткоин. К концу года ИИ-модель Claude одной публикацией разогнала Zcash на 25%, а…",
+"source": "BeInCrypto",
+"link": "https://ru.beincrypto.com/ii-v-kriptoindustrii-2026/",
+"ts": 1798053917
 }
 ]
 }
