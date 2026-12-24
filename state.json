@@ -1602,10 +1602,14 @@
 "https://decrypt.co/385612/welcome-to-the-trenches-decrypt-and-phantoms-new-meme-coin-situation-room",
 "https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial",
 "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
-"https://forklog.com/vlasti-ssha-opredelili-trebovaniya-k-regulirovaniyu-stejblkoinov-na-urovne-shtatov"
+"https://forklog.com/vlasti-ssha-opredelili-trebovaniya-k-regulirovaniyu-stejblkoinov-na-urovne-shtatov",
+"https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://bits.media/zombi-etf-mogut-zanyat-dve-treti-rynka-kriptofondov/"
 ],
 "recent_titles": [
-"На графике биткоина сформировался «крест смерти». Где может остановиться падение",
 "Биткоин опускался ниже $42 000, ликвидации на крипторынке достигли $3,93 млрд",
 "Биткоину угрожает не ИИ, а глава Strategy и его обязательства на $7,1 млрд",
 "IBM сократила требования к ресурсам для квантовой факторизации чисел более чем вдвое",
@@ -1664,17 +1668,11 @@
 "Бункеры и золото вместо биткоина: как миллиардеры готовятся к концу света",
 "Paribu оценивает кражу средств из горячих кошельков в 13,6 млн долларов, вывод средств возобновлен",
 "Двигал цены, взламывал и платил: как ИИ стал игроком криптоиндустрии в 2026 году",
-"Власти США определили требования к регулированию стейблкоинов на уровне штатов"
+"Власти США определили требования к регулированию стейблкоинов на уровне штатов",
+"«Зомби-ETF» могут занять две трети рынка криптофондов"
 ],
-"last_source": "ForkLog",
+"last_source": "Bits.media",
 "posted": [
-{
-"title": "Google запускает Nano Banana 3, бросая вызов OpenAI и Photoshop благодаря более точному редактированию изображений",
-"summary": "В новейшей модели изображений от Google представлены редактируемые слои, точные средства управления цветом и типографикой и многое другое, поскольку гонка в области генерации изображений с помощью ИИ смещается в сторону профессионального дизайна и редактирования.",
-"source": "Decrypt",
-"link": "https://decrypt.co/384843/google-launches-nano-banana-3-openai-photoshop",
-"ts": 1796759792
-},
 {
 "title": "Хакеры заявили о краже 51 ГБ данных Nestlé и требуют $80 млн в BTC или XMR",
 "summary": "Хакеры-вымогатели продолжают атаковать крупные компании. На этот раз их целью стала Nestlé — крупнейший в мире производитель продуктов питания. Группировка Emperador потребовала от компании $80 млн в биткоинах или Monero (XMR). Иначе хакеры грозят выложить украденные данные в открытый доступ 26…",
@@ -1877,6 +1875,13 @@
 "source": "ForkLog",
 "link": "https://forklog.com/vlasti-ssha-opredelili-trebovaniya-k-regulirovaniyu-stejblkoinov-na-urovne-shtatov",
 "ts": 1798113710
+},
+{
+"title": "«Зомби-ETF» могут занять две трети рынка криптофондов",
+"summary": "На крипторынке к концу 2026 года скопилось так много фондов, отслеживающих курс криптовалют, что около двух третей может по факту прекратить работу. Они продолжат существовать в режиме «зомби-ETF», предполагают эксперты агентства Bloomberg.",
+"source": "Bits.media",
+"link": "https://bits.media/zombi-etf-mogut-zanyat-dve-treti-rynka-kriptofondov/",
+"ts": 1798140023
 }
 ]
 }
