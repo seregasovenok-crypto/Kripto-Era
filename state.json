@@ -1607,10 +1607,27 @@
 "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://bits.media/zombi-etf-mogut-zanyat-dve-treti-rynka-kriptofondov/"
+"https://bits.media/zombi-etf-mogut-zanyat-dve-treti-rynka-kriptofondov/",
+"https://bits.media/v-ingushetii-selskiy-mayner-ne-sumel-spryatat-fermu/",
+"https://bits.media/kriptoinvestory-zhdut-ralli-santa-klausa-na-140-aktivnee-nesmotrya-na-plokhoy-dlya-bitkoina-god/",
+"https://bits.media/top-10-majnerov-prodali-17-021-btc-rekord-s-2018/",
+"https://bits.media/bezrabotnaya-reshila-zarabotat-na-kriptovalyutakh-i-lishilas-2-3-mln-rubley/",
+"https://bits.media/glava-bitmine-tom-li-naznachil-sebe-premiyu-188-mln-pri-ubytkakh-kompanii-v-11-mlrd/",
+"https://bits.media/tsb-rossii-potreboval-ot-bankirov-borotsya-s-obmenom-usdt-na-nalichnye/",
+"https://bits.media/binance-obyavila-riskovannymi-vosem-altkoinov/",
+"https://bits.media/v-sberbank-onlayn-stali-dostupny-kriptovalyuty/",
+"https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://decrypt.co/385403/best-ai-large-language-models-2026",
+"https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
+"https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
+"https://ru.beincrypto.com/beincrypto-traders-choice-awards-2026-winners/"
 ],
 "recent_titles": [
-"Биткоин опускался ниже $42 000, ликвидации на крипторынке достигли $3,93 млрд",
 "Биткоину угрожает не ИИ, а глава Strategy и его обязательства на $7,1 млрд",
 "IBM сократила требования к ресурсам для квантовой факторизации чисел более чем вдвое",
 "Провал рынка труда США не спас биткоин: трейдеры ставят на рост ставки",
@@ -1669,17 +1686,11 @@
 "Paribu оценивает кражу средств из горячих кошельков в 13,6 млн долларов, вывод средств возобновлен",
 "Двигал цены, взламывал и платил: как ИИ стал игроком криптоиндустрии в 2026 году",
 "Власти США определили требования к регулированию стейблкоинов на уровне штатов",
-"«Зомби-ETF» могут занять две трети рынка криптофондов"
+"«Зомби-ETF» могут занять две трети рынка криптофондов",
+"Трейдеры выбрали лучшие криптобиржи 2026 года: итоги Traders' Choice Awards"
 ],
-"last_source": "Bits.media",
+"last_source": "BeInCrypto",
 "posted": [
-{
-"title": "Хакеры заявили о краже 51 ГБ данных Nestlé и требуют $80 млн в BTC или XMR",
-"summary": "Хакеры-вымогатели продолжают атаковать крупные компании. На этот раз их целью стала Nestlé — крупнейший в мире производитель продуктов питания. Группировка Emperador потребовала от компании $80 млн в биткоинах или Monero (XMR). Иначе хакеры грозят выложить украденные данные в открытый доступ 26…",
-"source": "BeInCrypto",
-"link": "https://ru.beincrypto.com/hakery-zayavili-o-krazhe-51-gb-dannyh-nestle/",
-"ts": 1796797791
-},
 {
 "title": "По словам председателя ФРС, повышение производительности благодаря ИИ не предотвратит дальнейшего повышения процентных ставок",
 "summary": "Председатель Федеральной резервной системы Кевин Уорш оптимистично оценивает долгосрочный экономический потенциал искусственного интеллекта, но предупреждает, что рост производительности, связанный с его использованием, может оказать незначительное влияние на денежно-кредитную политику в ближайшие кварталы.",
@@ -1882,6 +1893,13 @@
 "source": "Bits.media",
 "link": "https://bits.media/zombi-etf-mogut-zanyat-dve-treti-rynka-kriptofondov/",
 "ts": 1798140023
+},
+{
+"title": "Трейдеры выбрали лучшие криптобиржи 2026 года: итоги Traders' Choice Awards",
+"summary": "BeInCrypto подвела итоги премии Traders’ Choice Awards 2026. Победителей в каждой номинации выбирали сами трейдеры. Обычные рейтинги бирж опираются на объем торгов, ликвидность и комиссии. Но эти цифры мало говорят о том, как платформа ведет себя во время обвала рынка, как быстро проходит вывод…",
+"source": "BeInCrypto",
+"link": "https://ru.beincrypto.com/beincrypto-traders-choice-awards-2026-winners/",
+"ts": 1798199589
 }
 ]
 }
