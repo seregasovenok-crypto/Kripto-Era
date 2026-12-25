@@ -1625,10 +1625,12 @@
 "https://decrypt.co/385403/best-ai-large-language-models-2026",
 "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
 "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
-"https://ru.beincrypto.com/beincrypto-traders-choice-awards-2026-winners/"
+"https://ru.beincrypto.com/beincrypto-traders-choice-awards-2026-winners/",
+"https://bits.media/vlasti-belarusi-khotyat-sobirat-bolshe-svedeniy-o-kriptooperatsiyakh/",
+"https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://bits.media/banki-zablokiruyut-rossiyanam-perevody-nereguliruemym-gosudarstvom-kriptoobmennikam/"
 ],
 "recent_titles": [
-"Биткоину угрожает не ИИ, а глава Strategy и его обязательства на $7,1 млрд",
 "IBM сократила требования к ресурсам для квантовой факторизации чисел более чем вдвое",
 "Провал рынка труда США не спас биткоин: трейдеры ставят на рост ставки",
 "FinCEN откладывает запрет на переводы в США для криптобиржи MEXC из-за опасений, связанных с отмыванием денег",
@@ -1687,17 +1689,11 @@
 "Двигал цены, взламывал и платил: как ИИ стал игроком криптоиндустрии в 2026 году",
 "Власти США определили требования к регулированию стейблкоинов на уровне штатов",
 "«Зомби-ETF» могут занять две трети рынка криптофондов",
-"Трейдеры выбрали лучшие криптобиржи 2026 года: итоги Traders' Choice Awards"
+"Трейдеры выбрали лучшие криптобиржи 2026 года: итоги Traders' Choice Awards",
+"Банки заблокируют россиянам переводы нерегулируемым государством криптообменникам"
 ],
-"last_source": "BeInCrypto",
+"last_source": "Bits.media",
 "posted": [
-{
-"title": "По словам председателя ФРС, повышение производительности благодаря ИИ не предотвратит дальнейшего повышения процентных ставок",
-"summary": "Председатель Федеральной резервной системы Кевин Уорш оптимистично оценивает долгосрочный экономический потенциал искусственного интеллекта, но предупреждает, что рост производительности, связанный с его использованием, может оказать незначительное влияние на денежно-кредитную политику в ближайшие кварталы.",
-"source": "Decrypt",
-"link": "https://decrypt.co/384925/ai-productivity-gains-rate-hikes-fed",
-"ts": 1796853372
-},
 {
 "title": "Квантовая паника оживила охоту на Сатоши",
 "summary": "Страх перед квантовыми компьютерами вернул криптосообщество к старому вопросу — кто создал биткоин. Если квантовая угроза станет реальной, первыми под удар попадут около миллиона монет Сатоши Накамото на старых адресах. Поэтому на этой неделе в соцсети X снова начали искать автора биткоина, и…",
@@ -1900,6 +1896,13 @@
 "source": "BeInCrypto",
 "link": "https://ru.beincrypto.com/beincrypto-traders-choice-awards-2026-winners/",
 "ts": 1798199589
+},
+{
+"title": "Банки заблокируют россиянам переводы нерегулируемым государством криптообменникам",
+"summary": "Российские банки с июля обязаны отказывать в переводе денег, если решат, что клиент переводит их криптообменнику или криптоброкеру, которых нет в госреестре «организаторов обращения цифровых валют». Об этом сообщил в своем докладе для корпоративных клиентов российский Сбер.",
+"source": "Bits.media",
+"link": "https://bits.media/banki-zablokiruyut-rossiyanam-perevody-nereguliruemym-gosudarstvom-kriptoobmennikam/",
+"ts": 1798225724
 }
 ]
 }
