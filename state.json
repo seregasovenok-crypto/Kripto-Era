@@ -1669,10 +1669,16 @@
 "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp",
 "https://ru.beincrypto.com/yaponiya-kripto-etf-nisa/",
 "https://forklog.com/news/fejkovye-novogodnie-korporativy-utechka-dannyh-klientov-coinbase-i-drugie-sobytiya-kiberbezopasnosti",
-"https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below"
+"https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
+"https://forklog.com/news/itogi-2026-goda-dlya-bitkoina-i-nejrosetej-chego-zhdat-dalshe",
+"https://forklog.com/news/ai/bitkoin-majnery-zapustili-1-5-gvt-moshhnostej-dlya-ii-no-kontrakty-poka-operezhayut-vyruchku",
+"https://ru.beincrypto.com/lepard-puzyr-ii-bitkoin-200000/",
+"https://ru.beincrypto.com/volna-kiberatak-banki-coinbase/",
+"https://ru.beincrypto.com/cifrovoj-rubl-limit-1-mln-ogranicheniya/",
+"https://ru.beincrypto.com/majnery-ne-krajnie-a-partnery/",
+"https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ],
 "recent_titles": [
-"FinCEN откладывает запрет на переводы в США для криптобиржи MEXC из-за опасений, связанных с отмыванием денег",
 "Генеральный директор Ripple заявил, что 2028 год «уже не так скоро», чтобы обеспечить квантовую устойчивость XRP",
 "Биткоин восстанавливается до $44 600 на фоне того, как OpenAI и Anthropic преуменьшают угрозу шифрования",
 "OpenAI и Anthropic заявляют, что криптография имеет слабые места, но не сталкивается с непосредственной угрозой",
@@ -1731,17 +1737,11 @@
 "Трейдеры выбрали лучшие криптобиржи 2026 года: итоги Traders' Choice Awards",
 "Банки заблокируют россиянам переводы нерегулируемым государством криптообменникам",
 "Япония закрыла криптовалютным ETF вход в налоговую льготу для новичков",
-"2026 год в истории XRP: Ripple становится банком, а XRP опускается ниже 1 $"
+"2026 год в истории XRP: Ripple становится банком, а XRP опускается ниже 1 $",
+"Регулирование криптовалют в США: итоги года и что поставлено на карту в 2027 году"
 ],
-"last_source": "Decrypt",
+"last_source": "Cointelegraph",
 "posted": [
-{
-"title": "Книги-клоны, созданные ИИ, заполонили Amazon",
-"summary": "На Amazon продают тысячи книг, сгенерированных ИИ, которые маскируются под настоящие бестселлеры. Подделки появляются через несколько часов после выхода новой книги, а иногда и раньше нее. CBS News выпустил расследование об этих книгах-клонах. Журналисты выяснили, что за ними стоят зарубежные…",
-"source": "BeInCrypto",
-"link": "https://ru.beincrypto.com/ii-knigi-kloni-amazon/",
-"ts": 1797106754
-},
 {
 "title": "Майнеру разрушили ферму и обвинили в хранении боеприпасов",
 "summary": "В Омской области России суд отправил в следственный изолятор жителя Седельниковского района. Мужчину обвиняют в создании майнинговой фермы. Решения об аресте удалось добиться после предъявления задержанному статьи о хранении боеприпасов.",
@@ -1944,6 +1944,13 @@
 "source": "Decrypt",
 "link": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
 "ts": 1798307636
+},
+{
+"title": "Регулирование криптовалют в США: итоги года и что поставлено на карту в 2027 году",
+"summary": "В 2026 году регулирующие органы США разработали правила в отношении стейблкоинов, хранения и торговли криптовалютами, однако смена власти в Конгрессе ставит под вопрос будущее более масштабных реформ.",
+"source": "Cointelegraph",
+"link": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"ts": 1798324457
 }
 ]
 }
