@@ -1667,10 +1667,11 @@
 "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
 "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
 "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp",
-"https://ru.beincrypto.com/yaponiya-kripto-etf-nisa/"
+"https://ru.beincrypto.com/yaponiya-kripto-etf-nisa/",
+"https://forklog.com/news/fejkovye-novogodnie-korporativy-utechka-dannyh-klientov-coinbase-i-drugie-sobytiya-kiberbezopasnosti",
+"https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below"
 ],
 "recent_titles": [
-"Провал рынка труда США не спас биткоин: трейдеры ставят на рост ставки",
 "FinCEN откладывает запрет на переводы в США для криптобиржи MEXC из-за опасений, связанных с отмыванием денег",
 "Генеральный директор Ripple заявил, что 2028 год «уже не так скоро», чтобы обеспечить квантовую устойчивость XRP",
 "Биткоин восстанавливается до $44 600 на фоне того, как OpenAI и Anthropic преуменьшают угрозу шифрования",
@@ -1729,17 +1730,11 @@
 "«Зомби-ETF» могут занять две трети рынка криптофондов",
 "Трейдеры выбрали лучшие криптобиржи 2026 года: итоги Traders' Choice Awards",
 "Банки заблокируют россиянам переводы нерегулируемым государством криптообменникам",
-"Япония закрыла криптовалютным ETF вход в налоговую льготу для новичков"
+"Япония закрыла криптовалютным ETF вход в налоговую льготу для новичков",
+"2026 год в истории XRP: Ripple становится банком, а XRP опускается ниже 1 $"
 ],
-"last_source": "BeInCrypto",
+"last_source": "Decrypt",
 "posted": [
-{
-"title": "Mesh выходит на рынок Бразилии, приобретая Aurex и используя платежную сеть Pix",
-"summary": "Американский поставщик услуг криптовалютных платежей стремится получить одобрение регулирующих органов в Бразилии, чтобы упростить осуществление трансграничных переводов и платежей торговых предприятий.",
-"source": "Cointelegraph",
-"link": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"ts": 1797025079
-},
 {
 "title": "Книги-клоны, созданные ИИ, заполонили Amazon",
 "summary": "На Amazon продают тысячи книг, сгенерированных ИИ, которые маскируются под настоящие бестселлеры. Подделки появляются через несколько часов после выхода новой книги, а иногда и раньше нее. CBS News выпустил расследование об этих книгах-клонах. Журналисты выяснили, что за ними стоят зарубежные…",
@@ -1942,6 +1937,13 @@
 "source": "BeInCrypto",
 "link": "https://ru.beincrypto.com/yaponiya-kripto-etf-nisa/",
 "ts": 1798284185
+},
+{
+"title": "2026 год в истории XRP: Ripple становится банком, а XRP опускается ниже 1 $",
+"summary": "Компания Ripple получила федеральную банковскую лицензию, рейтинг Moody's и бизнес Robinhood. Владельцы XRP столкнулись с просадкой в 79%.",
+"source": "Decrypt",
+"link": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
+"ts": 1798307636
 }
 ]
 }
