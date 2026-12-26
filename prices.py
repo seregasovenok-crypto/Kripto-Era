@@ -6,6 +6,7 @@ import sys
 import urllib.error
 import urllib.parse
 import urllib.request
+import uuid
 from datetime import datetime, timedelta, timezone
 
 TOKEN = os.environ["TELEGRAM_BOT_TOKEN"]
@@ -17,6 +18,7 @@ COINS = [
 ]
 UA = "Mozilla/5.0 (compatible; KriptoEraBot/1.0)"
 MSK = timezone(timedelta(hours=3))
+ASSETS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets")
 
 
 def get_json(url):
@@ -67,6 +69,35 @@ def build():
     return "\n".join(lines)
 
 
+def cover_path():
+    name = "cover_utro.png" if datetime.now(MSK).hour < 15 else "cover_itogi.png"
+    path = os.path.join(ASSETS, name)
+    return path if os.path.exists(path) else None
+
+
+def send_photo(path, caption):
+    """Отправляет обложку с подписью (multipart/form-data, без внешних библиотек)."""
+    boundary = uuid.uuid4().hex
+    parts = []
+    for k, v in (("chat_id", CHANNEL), ("caption", caption), ("parse_mode", "HTML")):
+        parts.append(f'--{boundary}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode())
+    with open(path, "rb") as f:
+        img = f.read()
+    parts.append(
+        f'--{boundary}\r\nContent-Disposition: form-data; name="photo"; filename="{os.path.basename(path)}"\r\n'
+        f"Content-Type: image/png\r\n\r\n".encode() + img + b"\r\n"
+    )
+    parts.append(f"--{boundary}--\r\n".encode())
+    req = urllib.request.Request(
+        f"https://api.telegram.org/bot{TOKEN}/sendPhoto", data=b"".join(parts),
+        headers={"Content-Type": f"multipart/form-data; boundary={boundary}"},
+    )
+    try:
+        urllib.request.urlopen(req, timeout=60)
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"Telegram {e.code}: {e.read().decode('utf-8', 'ignore')[:300]}")
+
+
 def send(text):
     data = urllib.parse.urlencode({"chat_id": CHANNEL, "text": text, "parse_mode": "HTML"}).encode()
     try:
@@ -78,5 +109,13 @@ def send(text):
 if __name__ == "__main__":
     text = build()
     print(text)
-    send(text)
+    cover = cover_path()
+    if cover and len(text) <= 1024:  # лимит подписи к фото в Telegram
+        try:
+            send_photo(cover, text)
+        except Exception as e:  # noqa: BLE001
+            print("Не удалось отправить с обложкой, шлю текстом:", e)
+            send(text)
+    else:
+        send(text)
     sys.exit(0)
