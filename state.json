@@ -1676,10 +1676,20 @@
 "https://ru.beincrypto.com/volna-kiberatak-banki-coinbase/",
 "https://ru.beincrypto.com/cifrovoj-rubl-limit-1-mln-ogranicheniya/",
 "https://ru.beincrypto.com/majnery-ne-krajnie-a-partnery/",
-"https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+"https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://forklog.com/irlandiya-privlekla-predstavitelej-ripple-blackrock-i-kraken-k-razrabotke-politiki-v-sfere-tsifrovyh-aktivov",
+"https://forklog.com/news/operator-lido-otklyuchil-1164-validatora-ethereum-posle-vzloma-infrastruktury",
+"https://forklog.com/news/v-yaponii-planiruyut-dobyvat-bitkoin-na-gaze-iz-goryachih-istochnikov",
+"https://ru.beincrypto.com/sbi-vixex-vetnam-kriptobirzha/",
+"https://ru.beincrypto.com/altkoiny-signal-2020/",
+"https://ru.beincrypto.com/bitkoin-krest-smerti-rsi-nupl/",
+"https://ru.beincrypto.com/ibit-shorty-novyj-rekord/",
+"https://ru.beincrypto.com/zapret-majninga-v-mire/",
+"https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://decrypt.co/385526/every-ai-tool-you-need-2027",
+"https://forklog.com/news/v-soobshhestve-xrp-ledger-predlozhili-szhech-tokeny-ripple-na-25-mlrd"
 ],
 "recent_titles": [
-"Генеральный директор Ripple заявил, что 2028 год «уже не так скоро», чтобы обеспечить квантовую устойчивость XRP",
 "Биткоин восстанавливается до $44 600 на фоне того, как OpenAI и Anthropic преуменьшают угрозу шифрования",
 "OpenAI и Anthropic заявляют, что криптография имеет слабые места, но не сталкивается с непосредственной угрозой",
 "FinCEN на 30 дней отложил запрет на переводы с участием MEXC",
@@ -1738,17 +1748,11 @@
 "Банки заблокируют россиянам переводы нерегулируемым государством криптообменникам",
 "Япония закрыла криптовалютным ETF вход в налоговую льготу для новичков",
 "2026 год в истории XRP: Ripple становится банком, а XRP опускается ниже 1 $",
-"Регулирование криптовалют в США: итоги года и что поставлено на карту в 2027 году"
+"Регулирование криптовалют в США: итоги года и что поставлено на карту в 2027 году",
+"В сообществе XRP Ledger предложили сжечь токены Ripple на $25 млрд"
 ],
-"last_source": "Cointelegraph",
+"last_source": "ForkLog",
 "posted": [
-{
-"title": "Майнеру разрушили ферму и обвинили в хранении боеприпасов",
-"summary": "В Омской области России суд отправил в следственный изолятор жителя Седельниковского района. Мужчину обвиняют в создании майнинговой фермы. Решения об аресте удалось добиться после предъявления задержанному статьи о хранении боеприпасов.",
-"source": "Bits.media",
-"link": "https://bits.media/mayneru-razrushili-fermu-i-obvinili-v-khranenii-boepripasov/",
-"ts": 1797190752
-},
 {
 "title": "США наносят удар по сети программы-вымогателя Akira после изъятия 3 млн USDT",
 "summary": "Международная операция была направлена против более чем 300 серверов и доменов, а власти США конфисковали стейблкоины на основании распоряжений, выданных компании Tether.",
@@ -1951,6 +1955,13 @@
 "source": "Cointelegraph",
 "link": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "ts": 1798324457
+},
+{
+"title": "В сообществе XRP Ledger предложили сжечь токены Ripple на $25 млрд",
+"summary": "Участник сообщества XRP Ledger (XRPL) под псевдонимом XRP-Member предложил сжечь все токены XRP, заблокированные компанией Ripple на эскроу-счетах.",
+"source": "ForkLog",
+"link": "https://forklog.com/news/v-soobshhestve-xrp-ledger-predlozhili-szhech-tokeny-ripple-na-25-mlrd",
+"ts": 1798371085
 }
 ]
 }
