@@ -1688,10 +1688,19 @@
 "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://decrypt.co/385526/every-ai-tool-you-need-2027",
 "https://forklog.com/news/v-soobshhestve-xrp-ledger-predlozhili-szhech-tokeny-ripple-na-25-mlrd",
-"https://ru.beincrypto.com/glavnoe-za-nedelyu-26-dekabrya/"
+"https://ru.beincrypto.com/glavnoe-za-nedelyu-26-dekabrya/",
+"https://forklog.com/news/ai/v-povtornom-teste-ii-propustil-77-podozritelnyh-bitkoin-adresov",
+"https://forklog.com/usdc-poteryal-pochti-40-kapitalizatsii-v-seti-solana-s-nachala-goda",
+"https://forklog.com/news/ai/smi-volna-ii-atak-zatronula-bolee-50-platezhnyh-organizatsij-kitaya",
+"https://forklog.com/v-paribu-zayavili-ob-ispolzovanii-ii-pri-vzlome-birzhi-na-13-mln",
+"https://ru.beincrypto.com/blokirovka-usdt-usdc/",
+"https://ru.beincrypto.com/dragonfly-prognoz-bitkoin-80000/",
+"https://ru.beincrypto.com/kak-podarit-kriptovalyutu/",
+"https://ru.beincrypto.com/binance-hakery-kndr-sotrudniki-wsj/",
+"https://ru.beincrypto.com/novogodnie-shemy-moshennikov-kripto/",
+"https://decrypt.co/385032/the-year-in-gaming-2026-ai-changes-the-game"
 ],
 "recent_titles": [
-"OpenAI и Anthropic заявляют, что криптография имеет слабые места, но не сталкивается с непосредственной угрозой",
 "FinCEN на 30 дней отложил запрет на переводы с участием MEXC",
 "По словам Anthropic и OpenAI, обнаруженные ИИ уязвимости в криптографии не представляют собой «непосредственную угрозу».",
 "CFTC утвердила критерии проверки спортивных контрактов на рынках предсказаний",
@@ -1750,17 +1759,11 @@
 "2026 год в истории XRP: Ripple становится банком, а XRP опускается ниже 1 $",
 "Регулирование криптовалют в США: итоги года и что поставлено на карту в 2027 году",
 "В сообществе XRP Ledger предложили сжечь токены Ripple на $25 млрд",
-"Майнинг под статьей, биткоин в Сбере и пустой изъятый кошелек: главное за неделю"
+"Майнинг под статьей, биткоин в Сбере и пустой изъятый кошелек: главное за неделю",
+"Итоги года в игровой индустрии — 2026: ИИ меняет правила игры"
 ],
-"last_source": "BeInCrypto",
+"last_source": "Decrypt",
 "posted": [
-{
-"title": "Dow Jones потерял весь рост за 2026 год на фоне паники среди инвесторов Уолл-стрит",
-"summary": "Индекс Dow Jones ушел в минус по итогам 2026 года, полностью растеряв все накопленное с начала года. Голубые фишки торговались в диапазоне 47 700–48 000. Разворот толкнул рынок в фазу крайнего страха — финальные недели 2026 года проходят на фоне такой динамики. Dow Jones растерял весь рост за 2026…",
-"source": "BeInCrypto",
-"link": "https://ru.beincrypto.com/dow-jones-negative-2026/",
-"ts": 1797382334
-},
 {
 "title": "TeraWulf довела ожидаемую годовую выручку от ИИ-инфраструктуры до $500 млн",
 "summary": "Компания TeraWulf увеличила средний годовой объем контрактных арендных платежей примерно до $500 млн после завершения строительства и коммерческого запуска нового дата-центра мощностью 168 МВт.",
@@ -1963,6 +1966,13 @@
 "source": "BeInCrypto",
 "link": "https://ru.beincrypto.com/glavnoe-za-nedelyu-26-dekabrya/",
 "ts": 1798395546
+},
+{
+"title": "Итоги года в игровой индустрии — 2026: ИИ меняет правила игры",
+"summary": "От миксов Minecraft до неофициальных портов GTA 6 на ПК — энтузиасты-программисты использовали ИИ, чтобы сделать то, на что не решились издатели.",
+"source": "Decrypt",
+"link": "https://decrypt.co/385032/the-year-in-gaming-2026-ai-changes-the-game",
+"ts": 1798411437
 }
 ]
 }
