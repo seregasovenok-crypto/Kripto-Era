@@ -1687,10 +1687,10 @@
 "https://ru.beincrypto.com/zapret-majninga-v-mire/",
 "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://decrypt.co/385526/every-ai-tool-you-need-2027",
-"https://forklog.com/news/v-soobshhestve-xrp-ledger-predlozhili-szhech-tokeny-ripple-na-25-mlrd"
+"https://forklog.com/news/v-soobshhestve-xrp-ledger-predlozhili-szhech-tokeny-ripple-na-25-mlrd",
+"https://ru.beincrypto.com/glavnoe-za-nedelyu-26-dekabrya/"
 ],
 "recent_titles": [
-"Биткоин восстанавливается до $44 600 на фоне того, как OpenAI и Anthropic преуменьшают угрозу шифрования",
 "OpenAI и Anthropic заявляют, что криптография имеет слабые места, но не сталкивается с непосредственной угрозой",
 "FinCEN на 30 дней отложил запрет на переводы с участием MEXC",
 "По словам Anthropic и OpenAI, обнаруженные ИИ уязвимости в криптографии не представляют собой «непосредственную угрозу».",
@@ -1749,17 +1749,11 @@
 "Япония закрыла криптовалютным ETF вход в налоговую льготу для новичков",
 "2026 год в истории XRP: Ripple становится банком, а XRP опускается ниже 1 $",
 "Регулирование криптовалют в США: итоги года и что поставлено на карту в 2027 году",
-"В сообществе XRP Ledger предложили сжечь токены Ripple на $25 млрд"
+"В сообществе XRP Ledger предложили сжечь токены Ripple на $25 млрд",
+"Майнинг под статьей, биткоин в Сбере и пустой изъятый кошелек: главное за неделю"
 ],
-"last_source": "ForkLog",
+"last_source": "BeInCrypto",
 "posted": [
-{
-"title": "США наносят удар по сети программы-вымогателя Akira после изъятия 3 млн USDT",
-"summary": "Международная операция была направлена против более чем 300 серверов и доменов, а власти США конфисковали стейблкоины на основании распоряжений, выданных компании Tether.",
-"source": "Cointelegraph",
-"link": "https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"ts": 1797285208
-},
 {
 "title": "Dow Jones потерял весь рост за 2026 год на фоне паники среди инвесторов Уолл-стрит",
 "summary": "Индекс Dow Jones ушел в минус по итогам 2026 года, полностью растеряв все накопленное с начала года. Голубые фишки торговались в диапазоне 47 700–48 000. Разворот толкнул рынок в фазу крайнего страха — финальные недели 2026 года проходят на фоне такой динамики. Dow Jones растерял весь рост за 2026…",
@@ -1962,6 +1956,13 @@
 "source": "ForkLog",
 "link": "https://forklog.com/news/v-soobshhestve-xrp-ledger-predlozhili-szhech-tokeny-ripple-na-25-mlrd",
 "ts": 1798371085
+},
+{
+"title": "Майнинг под статьей, биткоин в Сбере и пустой изъятый кошелек: главное за неделю",
+"summary": "Последняя полная неделя 2026 года выдалась для криптоиндустрии неожиданно насыщенной. Пока рынок отдыхал перед праздниками, законодатели, регуляторы и даже судебная система подкинули поводов для обсуждения. Редакция BeInCrypto собрала в одном обзоре самые любопытные новости недели, о которых мы…",
+"source": "BeInCrypto",
+"link": "https://ru.beincrypto.com/glavnoe-za-nedelyu-26-dekabrya/",
+"ts": 1798395546
 }
 ]
 }
