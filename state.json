@@ -1698,10 +1698,18 @@
 "https://ru.beincrypto.com/kak-podarit-kriptovalyutu/",
 "https://ru.beincrypto.com/binance-hakery-kndr-sotrudniki-wsj/",
 "https://ru.beincrypto.com/novogodnie-shemy-moshennikov-kripto/",
-"https://decrypt.co/385032/the-year-in-gaming-2026-ai-changes-the-game"
+"https://decrypt.co/385032/the-year-in-gaming-2026-ai-changes-the-game",
+"https://forklog.com/news/itogi-nedeli-bitkoin-vernulsya-k-50-000-v-ukraine-podpisali-zakon-o-kriptovalyutah",
+"https://forklog.com/news/top-menedzher-coinbase-proveril-odnu-iz-starejshih-zatsepok-v-poiskah-satoshi-nakamoto",
+"https://bits.media/u-polzovateley-antarctic-wallet-ukrali-2-4-mln-na-vosmi-blokcheynakh/",
+"https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers",
+"https://forklog.com/news/ai/google-ogranichila-vozmozhnosti-gemini-dlya-vzloma-kriptografii"
 ],
 "recent_titles": [
-"FinCEN на 30 дней отложил запрет на переводы с участием MEXC",
 "По словам Anthropic и OpenAI, обнаруженные ИИ уязвимости в криптографии не представляют собой «непосредственную угрозу».",
 "CFTC утвердила критерии проверки спортивных контрактов на рынках предсказаний",
 "Пользователям Tornado Cash рекомендовано «спокойно» вывести средства, поскольку Ethereum Foundation выявил уязвимость BN254",
@@ -1760,17 +1768,11 @@
 "Регулирование криптовалют в США: итоги года и что поставлено на карту в 2027 году",
 "В сообществе XRP Ledger предложили сжечь токены Ripple на $25 млрд",
 "Майнинг под статьей, биткоин в Сбере и пустой изъятый кошелек: главное за неделю",
-"Итоги года в игровой индустрии — 2026: ИИ меняет правила игры"
+"Итоги года в игровой индустрии — 2026: ИИ меняет правила игры",
+"Google ограничила возможности Gemini для взлома криптографии"
 ],
-"last_source": "Decrypt",
+"last_source": "ForkLog",
 "posted": [
-{
-"title": "TeraWulf довела ожидаемую годовую выручку от ИИ-инфраструктуры до $500 млн",
-"summary": "Компания TeraWulf увеличила средний годовой объем контрактных арендных платежей примерно до $500 млн после завершения строительства и коммерческого запуска нового дата-центра мощностью 168 МВт.",
-"source": "ForkLog",
-"link": "https://forklog.com/news/ai/terawulf-dovela-ozhidaemuyu-godovuyu-vyruchku-ot-ii-infrastruktury-do-500-mln",
-"ts": 1797435850
-},
 {
 "title": "В Грузии снижают налог для избранных криптокомпаний",
 "summary": "С февраля в Грузии компании, получившие от правительства специальный статус, смогут платить налог на прибыль не 15%, а 5%. Этот бизнес будет освобожден от налога на дивиденды и налога на имущество, за исключением земли.",
@@ -1973,6 +1975,13 @@
 "source": "Decrypt",
 "link": "https://decrypt.co/385032/the-year-in-gaming-2026-ai-changes-the-game",
 "ts": 1798411437
+},
+{
+"title": "Google ограничила возможности Gemini для взлома криптографии",
+"summary": "Google начала внедрять ограничения, которые должны помешать использовать ИИ-продукты Gemini для взлома распространенных криптографических алгоритмов. Новые меры распространяются на модели Carbon и Neon.",
+"source": "ForkLog",
+"link": "https://forklog.com/news/ai/google-ogranichila-vozmozhnosti-gemini-dlya-vzloma-kriptografii",
+"ts": 1798465792
 }
 ]
 }
