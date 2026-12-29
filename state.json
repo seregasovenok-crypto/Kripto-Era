@@ -1722,10 +1722,28 @@
 "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://bits.media/bitmine-prodolzhila-pokupat-efir/"
+"https://bits.media/bitmine-prodolzhila-pokupat-efir/",
+"https://bits.media/na-github-rasprostranyayut-poddelnye-ii-instrumenty-dlya-bitget-wallet/",
+"https://bits.media/stala-izvestna-data-vstupleniya-v-silu-ugolovnogo-nakazaniya-za-mayning/",
+"https://bits.media/mayner-popytalsya-spryatat-fermu-v-sobstvennom-magazine/",
+"https://bits.media/strategy-prekratila-pokupki-bitkoinov/",
+"https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption",
+"https://decrypt.co/385708/china-ai-law-safety-liability-rules",
+"https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic",
+"https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
+"https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
+"https://decrypt.co/385676/michael-saylor-strategy-raises-300-million-buys-zero-bitcoin",
+"https://decrypt.co/385036/the-year-in-quantum-computing-2026-forcing-cryptos-hand",
+"https://decrypt.co/385639/the-year-in-stablecoins-2026-wall-street-moves-in-as-supply-shrinks",
+"https://forklog.com/news/ai/anthropic-udalila-iz-claude-desktop-skrytyj-modul-sbora-dannyh-o-kompyuterah"
 ],
 "recent_titles": [
-"CFTC утвердила критерии проверки спортивных контрактов на рынках предсказаний",
 "Пользователям Tornado Cash рекомендовано «спокойно» вывести средства, поскольку Ethereum Foundation выявил уязвимость BN254",
 "Запреты не гарантируют США лидерства — Бражников о деле Хуанга",
 "Как были раскрыты угрозы криптографии со стороны ИИ: обзор криптоиндустрии",
@@ -1784,17 +1802,11 @@
 "Майнинг под статьей, биткоин в Сбере и пустой изъятый кошелек: главное за неделю",
 "Итоги года в игровой индустрии — 2026: ИИ меняет правила игры",
 "Google ограничила возможности Gemini для взлома криптографии",
-"Bitmine продолжила покупать эфир"
+"Bitmine продолжила покупать эфир",
+"Anthropic удалила из Claude Desktop скрытый модуль сбора данных о компьютерах"
 ],
-"last_source": "Bits.media",
+"last_source": "ForkLog",
 "posted": [
-{
-"title": "ЕС принял 22-й пакет санкций против России, направленный на криптокомпании",
-"summary": "Европейский союз расширил санкции против России, включив в них криптоплатежные сети, связанные с A7, и запретив транзакции с платформами в Кыргызстане.",
-"source": "Cointelegraph",
-"link": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"ts": 1797506563
-},
 {
 "title": "Биткоин восстанавливается, но индекс страха остается низким: формируется ли «двойное дно»?",
 "summary": "Биткоин только что показал свой лучший день за последние недели. Криптотрейдеры всё еще слишком напуганы, чтобы это заметить, и индикаторы тренда говорят, что они, возможно, правы.",
@@ -1997,6 +2009,13 @@
 "source": "Bits.media",
 "link": "https://bits.media/bitmine-prodolzhila-pokupat-efir/",
 "ts": 1798502465
+},
+{
+"title": "Anthropic удалила из Claude Desktop скрытый модуль сбора данных о компьютерах",
+"summary": "Anthropic отключила и удалила из Claude Desktop модуль Umber Finch, который собирал сведения об устройствах пользователей. Компания признала, что код позволял получать доступ к большему объему информации, чем требовалось для эксперимента по борьбе с мошенничеством.",
+"source": "ForkLog",
+"link": "https://forklog.com/news/ai/anthropic-udalila-iz-claude-desktop-skrytyj-modul-sbora-dannyh-o-kompyuterah",
+"ts": 1798550047
 }
 ]
 }
