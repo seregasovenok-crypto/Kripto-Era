@@ -1707,10 +1707,24 @@
 "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers",
-"https://forklog.com/news/ai/google-ogranichila-vozmozhnosti-gemini-dlya-vzloma-kriptografii"
+"https://forklog.com/news/ai/google-ogranichila-vozmozhnosti-gemini-dlya-vzloma-kriptografii",
+"https://forklog.com/news/ai/tramp-nazval-napadenie-kitaya-na-tajvan-neizbezhnym-iz-za-ogranichenij-na-eksport-chipov",
+"https://forklog.com/news/slozhnost-majninga-bitkoina-vpervye-v-istorii-snizilas-po-itogam-goda",
+"https://forklog.com/exclusive/ai/agenty-prosili-ne-bespokoit-chem-zanyat-ii-bez-prismotra",
+"https://forklog.com/mt-gox-perevela-bitkoiny-na-1-66-mlrd-posle-polugoda-bezdejstviya",
+"https://forklog.com/news/itogi-2026-go-marzhin-kolly-kvant-i-nadezhda-chto-2027-j-budet-skuchnee",
+"https://bits.media/krupnye-bitkoin-investory-izbavlyayutsya-ot-monet-mnogie-s-ubytkami/",
+"https://bits.media/slozhnost-seti-bitkoina-vpervye-zakanchivaet-god-v-minuse/",
+"https://bits.media/mt-gox-perevela-na-dva-neizvestnykh-koshelka-pochti-vse-svoi-bitkoiny/",
+"https://bits.media/khakery-neskolko-raz-vzlomali-kompyutery-top-menedzherov-binance/",
+"https://cointelegraph.com/magazine/self-custody-hardware-wallets-next-decade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/uk-tokenized-fund-tax-rules-05-transfer-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://bits.media/bitmine-prodolzhila-pokupat-efir/"
 ],
 "recent_titles": [
-"По словам Anthropic и OpenAI, обнаруженные ИИ уязвимости в криптографии не представляют собой «непосредственную угрозу».",
 "CFTC утвердила критерии проверки спортивных контрактов на рынках предсказаний",
 "Пользователям Tornado Cash рекомендовано «спокойно» вывести средства, поскольку Ethereum Foundation выявил уязвимость BN254",
 "Запреты не гарантируют США лидерства — Бражников о деле Хуанга",
@@ -1769,17 +1783,11 @@
 "В сообществе XRP Ledger предложили сжечь токены Ripple на $25 млрд",
 "Майнинг под статьей, биткоин в Сбере и пустой изъятый кошелек: главное за неделю",
 "Итоги года в игровой индустрии — 2026: ИИ меняет правила игры",
-"Google ограничила возможности Gemini для взлома криптографии"
+"Google ограничила возможности Gemini для взлома криптографии",
+"Bitmine продолжила покупать эфир"
 ],
-"last_source": "ForkLog",
+"last_source": "Bits.media",
 "posted": [
-{
-"title": "В Грузии снижают налог для избранных криптокомпаний",
-"summary": "С февраля в Грузии компании, получившие от правительства специальный статус, смогут платить налог на прибыль не 15%, а 5%. Этот бизнес будет освобожден от налога на дивиденды и налога на имущество, за исключением земли.",
-"source": "Bits.media",
-"link": "https://bits.media/v-gruzii-snizhayut-nalog-dlya-izbrannykh-kriptokompaniy/",
-"ts": 1797463128
-},
 {
 "title": "ЕС принял 22-й пакет санкций против России, направленный на криптокомпании",
 "summary": "Европейский союз расширил санкции против России, включив в них криптоплатежные сети, связанные с A7, и запретив транзакции с платформами в Кыргызстане.",
@@ -1982,6 +1990,13 @@
 "source": "ForkLog",
 "link": "https://forklog.com/news/ai/google-ogranichila-vozmozhnosti-gemini-dlya-vzloma-kriptografii",
 "ts": 1798465792
+},
+{
+"title": "Bitmine продолжила покупать эфир",
+"summary": "Компания Bitmine Immersion Technologies, самый крупный держатель эфира из торгующихся на фондовой бирже, продолжила покупать вторую по капитализации криптовалюту. Однако за последнюю неделю Bitmine приобрела всего 1106 ETH ($1,7 млн) — почти в шесть раз меньше, чем неделей ранее (6548 ETH).",
+"source": "Bits.media",
+"link": "https://bits.media/bitmine-prodolzhila-pokupat-efir/",
+"ts": 1798502465
 }
 ]
 }
