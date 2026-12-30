@@ -1768,10 +1768,26 @@
 "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
 "https://decrypt.co/384816/the-year-in-crypto-policy-2026-clarity-act-stalls-as-washington-braces-for-change",
 "https://decrypt.co/resources/who-are-lazarus-group-and-tradertraitor-inside-north-koreas-hacking-groups",
-"https://forklog.com/uchenye-iz-gonkonga-ispytali-set-kvantovogo-shifrovaniya-protyazhennostyu-150-km"
+"https://forklog.com/uchenye-iz-gonkonga-ispytali-set-kvantovogo-shifrovaniya-protyazhennostyu-150-km",
+"https://forklog.com/nyt-raskryla-detali-otnoshenij-glavy-nvidia-s-top-menedzherom-megaspeed",
+"https://forklog.com/news/razrabotchiki-zcash-predstavili-postkvantovoe-reshenie-hinoki",
+"https://forklog.com/news/ethereum-peresmotrit-mehanizm-sleshinga-na-fone-ugroz-so-storony-ii",
+"https://forklog.com/smi-oracle-dogovorilas-s-broadcom-o-kredite-do-15-7-mlrd-na-pokupku-chipov-openai",
+"https://forklog.com/sud-v-ssha-priostanovil-razresheniya-cftc-na-bessrochnye-fyuchersy-na-aktsii",
+"https://forklog.com/news/mnenie-satoshi-nakamoto-majnil-bitkoin-na-playstation-3",
+"https://forklog.com/exclusive/zhivoe-zhelezo",
+"https://forklog.com/news/razrabotchiki-ostanovili-set-bittensor-posle-podozritelnyh-perevodov-na-39-mln",
+"https://forklog.com/news/ai/kndr-pohitila-rekordnye-6-3-mlrd-v-kriptovalyutah",
+"https://forklog.com/news/initia-zakroet-l1-blokchejn-i-pereneset-token-init-v-ethereum",
+"https://bits.media/khaker-ukral-u-bittensor-tokeny-na-39-mln/",
+"https://bits.media/likvidatory-birzhi-bitmart-zayavili-o-nesanktsionirovannom-ischeznovenii-kriptoaktivov-s-koshelkov/",
+"https://bits.media/zcash-podorozhala-na-13-posle-anonsa-kvantovoy-zashchity/",
+"https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits",
+"https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ],
 "recent_titles": [
-"Как были раскрыты угрозы криптографии со стороны ИИ: обзор криптоиндустрии",
 "TON начнет подготовку кошельков к квантовой угрозе с резервных ключей",
 "Bank of America получил патент на систему идентификации с XRP Ledger",
 "Квантовый налог: рынок оценил биткоин по готовности к будущему",
@@ -1830,17 +1846,11 @@
 "Bitmine продолжила покупать эфир",
 "Anthropic удалила из Claude Desktop скрытый модуль сбора данных о компьютерах",
 "По словам аналитиков, хакер, взломавший Coinbase, готовился к этому 19 месяцев и похитил 87 миллионов долларов",
-"Ученые из Гонконга испытали сеть квантового шифрования протяженностью 150 км"
+"Ученые из Гонконга испытали сеть квантового шифрования протяженностью 150 км",
+"Трамп подписал закон, запрещающий ставки на войну и смерть на американских рынках прогнозов: отчет"
 ],
-"last_source": "ForkLog",
+"last_source": "Cointelegraph",
 "posted": [
-{
-"title": "Лутник ожидает предъявления обвинения «в самое ближайшее время» Элис Хуан, женщине, находящейся в центре скандала вокруг Nvidia",
-"summary": "Министр торговли столкнулся с гневом представителей обеих партий на слушаниях в Сенате по вопросу о контрабанде чипов, в то время как генеральный прокурор дистанцировался от этой темы.",
-"source": "Decrypt",
-"link": "https://decrypt.co/385359/lutnick-expects-indictment-very-soon-for-alice-huang-woman-at-center-of-nvidia-scandal",
-"ts": 1797591263
-},
 {
 "title": "Отчет в ФНС о криптовалюте с мая 2027 года: кто и о чем должен сообщить",
 "summary": "Со 2 мая 2027 года у владельцев криптовалюты в России появится новая обязанность. Резиденты должны будут отчитываться в налоговую об операциях через кошельки и аккаунты вне российских цифровых депозитариев. Норма касается всех, кто держит монеты на иностранных биржах или в собственных кошельках…",
@@ -2043,6 +2053,13 @@
 "source": "ForkLog",
 "link": "https://forklog.com/uchenye-iz-gonkonga-ispytali-set-kvantovogo-shifrovaniya-protyazhennostyu-150-km",
 "ts": 1798633684
+},
+{
+"title": "Трамп подписал закон, запрещающий ставки на войну и смерть на американских рынках прогнозов: отчет",
+"summary": "Выгодные ставки на Polymarket в преддверии военных ударов США по Кубе вновь вызвали опасения по поводу инсайдерской торговли, подчеркнув ограниченность сферы действия нового закона.",
+"source": "Cointelegraph",
+"link": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"ts": 1798673131
 }
 ]
 }
