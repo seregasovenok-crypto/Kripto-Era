@@ -1746,10 +1746,31 @@
 "https://bits.media/salvador-svorachivaet-programmu-grazhdanstva-za-bitkoiny/",
 "https://bits.media/azerbaydzhan-zapreshchaet-kriptokompaniyam-rabotat-bez-litsenzii-i-otchetnosti/",
 "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss"
+"https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
+"https://bits.media/bitkoiny-satoshi-nakamoto-udastsya-razblokirovat-dzhon-d-agostino/",
+"https://bits.media/bitkoin-vpervye-preodolel-planku-v-1-mln-ezhednevnykh-tranzaktsiy/",
+"https://bits.media/kazakhstanskiy-goskriptorezerv-vpervye-popolnili-za-schet-mayninga/",
+"https://bits.media/starknet-ukhodit-s-efiriuma-na-svoy-blokcheyn-obyasnyaya-zashchitoy-ot-ii-i-kvantovykh-kompyuterov/",
+"https://bits.media/rasprostranyavshiysya-cherez-chatgpt-skrytnyy-mayner-teper-okhotitsya-za-dannymi-cherez-claude/",
+"https://bits.media/rossiyanka-prodala-dom-radi-kriptoinvestitsiy-i-poteryala-50-mln-rubley/",
+"https://bits.media/sberbank-vypustil-rublevyy-steyblkoin-tsfa-na-efiriume/",
+"https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
+"https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase",
+"https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
+"https://decrypt.co/385758/fca-uk-adults-ai-agents-invest-without-approving-trade",
+"https://decrypt.co/385755/anthropic-spyware-claude-desktop-smartphone-too",
+"https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
+"https://decrypt.co/384816/the-year-in-crypto-policy-2026-clarity-act-stalls-as-washington-braces-for-change",
+"https://decrypt.co/resources/who-are-lazarus-group-and-tradertraitor-inside-north-koreas-hacking-groups",
+"https://forklog.com/uchenye-iz-gonkonga-ispytali-set-kvantovogo-shifrovaniya-protyazhennostyu-150-km"
 ],
 "recent_titles": [
-"Запреты не гарантируют США лидерства — Бражников о деле Хуанга",
 "Как были раскрыты угрозы криптографии со стороны ИИ: обзор криптоиндустрии",
 "TON начнет подготовку кошельков к квантовой угрозе с резервных ключей",
 "Bank of America получил патент на систему идентификации с XRP Ledger",
@@ -1808,17 +1829,11 @@
 "Google ограничила возможности Gemini для взлома криптографии",
 "Bitmine продолжила покупать эфир",
 "Anthropic удалила из Claude Desktop скрытый модуль сбора данных о компьютерах",
-"По словам аналитиков, хакер, взломавший Coinbase, готовился к этому 19 месяцев и похитил 87 миллионов долларов"
+"По словам аналитиков, хакер, взломавший Coinbase, готовился к этому 19 месяцев и похитил 87 миллионов долларов",
+"Ученые из Гонконга испытали сеть квантового шифрования протяженностью 150 км"
 ],
-"last_source": "Decrypt",
+"last_source": "ForkLog",
 "posted": [
-{
-"title": "Рекордный улов северокорейских хакеров в размере 8 млрд долларов, IPO компаний, занимающихся ИИ, могут повлиять на криптовалюты: Asia Express",
-"summary": "В этом году северокорейские хакеры украли криптовалюту на сумму почти 8 миллиардов долларов. Генеральный директор Bybit заявляет, что IPO DeepSeek и Open AI могут оттянуть инвестиции из криптоиндустрии в течение следующих шести месяцев.",
-"source": "Cointelegraph",
-"link": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"ts": 1797547070
-},
 {
 "title": "Лутник ожидает предъявления обвинения «в самое ближайшее время» Элис Хуан, женщине, находящейся в центре скандала вокруг Nvidia",
 "summary": "Министр торговли столкнулся с гневом представителей обеих партий на слушаниях в Сенате по вопросу о контрабанде чипов, в то время как генеральный прокурор дистанцировался от этой темы.",
@@ -2021,6 +2036,13 @@
 "source": "Decrypt",
 "link": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
 "ts": 1798580437
+},
+{
+"title": "Ученые из Гонконга испытали сеть квантового шифрования протяженностью 150 км",
+"summary": "29 декабря Гонконгский политехнический университет объявил о создании сети шифрования на квантовых чипах. Она связала кампус вуза с дата-центрами на востоке и западе города. В проекте участвовали операторы China Mobile Hong Kong и Hong Kong Broadband Network. Система сочетает квантовое…",
+"source": "ForkLog",
+"link": "https://forklog.com/uchenye-iz-gonkonga-ispytali-set-kvantovogo-shifrovaniya-protyazhennostyu-150-km",
+"ts": 1798633684
 }
 ]
 }
