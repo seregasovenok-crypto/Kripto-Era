@@ -1785,10 +1785,37 @@
 "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits",
-"https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+"https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://forklog.com/news/rigetti-postavila-v-indiyu-108-kubitnyj-kvantovyj-kompyuter",
+"https://forklog.com/news/ai/neizvestnyj-zayavil-o-dokazatelstve-chasti-programmy-lenglendsa",
+"https://forklog.com/news/solana-otchitalas-o-6-trln-perevodov-v-stejblkoinah",
+"https://forklog.com/news/ai/lyudi-takie-glupye-glava-ii-napravleniya-meta-izvinilsya-za-vyskazyvaniya-na-zakrytoj-vstreche",
+"https://bits.media/spetsialist-po-kvantovoy-kriptografii-podschital-zatraty-na-vzlom-bitkoina/",
+"https://bits.media/initia-svorachivaet-svoy-blokcheyn-i-ukhodit-na-efirium/",
+"https://bits.media/obrabotka-perevodov-steyblkoinov-setyu-solana-sokratilas-vdvoe/",
+"https://bits.media/oleg-tinkov-padenie-bitkoina-s-khayev-dokazalo-moyu-pravotu/",
+"https://bits.media/bank-rossii-pytalsya-priznat-vypusk-rublevogo-steyblkoiina-kontrabandoy-ft/",
+"https://bits.media/fong-le-obyasnil-pochemu-strategy-ne-speshit-pokupat-btc/",
+"https://bits.media/na-kuzbasse-energetiki-unichtozhili-devyat-taynykh-mayningovykh-ferm/",
+"https://ru.beincrypto.com/fed-minutes-cyberbezopasnost-riski-ekonomika-ssha/",
+"https://ru.beincrypto.com/rubl-2026-itogi-53-valyuty/",
+"https://ru.beincrypto.com/kit-zcash-14-mln-shielded/",
+"https://ru.beincrypto.com/kndr-ii-hakery-rassledovanie/",
+"https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals",
+"https://decrypt.co/385827/anonymous-github-user-solved-math-biggest-problems-claude",
+"https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
+"https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
+"https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
+"https://forklog.com/v-kambodzhe-zaderzhali-severokorejtsa-po-delu-o-kriptooperatsiyah-na-1-2-mlrd"
 ],
 "recent_titles": [
-"TON начнет подготовку кошельков к квантовой угрозе с резервных ключей",
 "Bank of America получил патент на систему идентификации с XRP Ledger",
 "Квантовый налог: рынок оценил биткоин по готовности к будущему",
 "Регуляторы Великобритании планируют ввести постоянный режим для токенизированных ценных бумаг к 2028 году",
@@ -1847,17 +1874,11 @@
 "Anthropic удалила из Claude Desktop скрытый модуль сбора данных о компьютерах",
 "По словам аналитиков, хакер, взломавший Coinbase, готовился к этому 19 месяцев и похитил 87 миллионов долларов",
 "Ученые из Гонконга испытали сеть квантового шифрования протяженностью 150 км",
-"Трамп подписал закон, запрещающий ставки на войну и смерть на американских рынках прогнозов: отчет"
+"Трамп подписал закон, запрещающий ставки на войну и смерть на американских рынках прогнозов: отчет",
+"В Камбодже задержали северокорейца по делу о криптооперациях на $1,2 млрд"
 ],
-"last_source": "Cointelegraph",
+"last_source": "ForkLog",
 "posted": [
-{
-"title": "Отчет в ФНС о криптовалюте с мая 2027 года: кто и о чем должен сообщить",
-"summary": "Со 2 мая 2027 года у владельцев криптовалюты в России появится новая обязанность. Резиденты должны будут отчитываться в налоговую об операциях через кошельки и аккаунты вне российских цифровых депозитариев. Норма касается всех, кто держит монеты на иностранных биржах или в собственных кошельках…",
-"source": "BeInCrypto",
-"link": "https://ru.beincrypto.com/otchet-fns-kriptovalyuta-2027/",
-"ts": 1797611669
-},
 {
 "title": "Парламент Франции принял бюджет на 2027 год без налога на свопы стейблкоинов",
 "summary": "Отдельный законопроект предусматривает налогообложение прибыли от свопов в определенные стейблкоины и обязывает предоставлять информацию о кошельках, если сумма активов, находящихся в личном хранении, превышает 50 000 евро.",
@@ -2060,6 +2081,13 @@
 "source": "Cointelegraph",
 "link": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "ts": 1798673131
+},
+{
+"title": "В Камбодже задержали северокорейца по делу о криптооперациях на $1,2 млрд",
+"summary": "В Камбодже поместили под предварительное заключение 25-летнего гражданина КНДР Тонг Кан Река, обвиняемого в организации онлайн-мошенничества и отмывании денег. По данным суда, за год и семь месяцев он провел 1154 криптовалютные транзакции на общую сумму около $1,21 млрд. По версии следствия, схема…",
+"source": "ForkLog",
+"link": "https://forklog.com/v-kambodzhe-zaderzhali-severokorejtsa-po-delu-o-kriptooperatsiyah-na-1-2-mlrd",
+"ts": 1798721381
 }
 ]
 }
