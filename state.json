@@ -1813,10 +1813,15 @@
 "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
 "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
 "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
-"https://forklog.com/v-kambodzhe-zaderzhali-severokorejtsa-po-delu-o-kriptooperatsiyah-na-1-2-mlrd"
+"https://forklog.com/v-kambodzhe-zaderzhali-severokorejtsa-po-delu-o-kriptooperatsiyah-na-1-2-mlrd",
+"https://forklog.com/news/ai/nyt-spacex-bolshe-goda-ispolzovala-claude-dlya-obucheniya-chat-bota-grok",
+"https://forklog.com/exclusive/tsena-legalizatsii-kak-rossijskij-kriptorynok-vhodit-v-2027-god",
+"https://forklog.com/news/ai/ssha-nazvali-kriptograficheskie-algoritmy-kotorye-nuzhno-zamenit-iz-za-novyh-issledovanij-ii",
+"https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://ru.beincrypto.com/beincrypto-itogi-2026/"
 ],
 "recent_titles": [
-"Bank of America получил патент на систему идентификации с XRP Ledger",
 "Квантовый налог: рынок оценил биткоин по готовности к будущему",
 "Регуляторы Великобритании планируют ввести постоянный режим для токенизированных ценных бумаг к 2028 году",
 "Кибератаки затронули поставщиков Tesla и Apple",
@@ -1875,17 +1880,11 @@
 "По словам аналитиков, хакер, взломавший Coinbase, готовился к этому 19 месяцев и похитил 87 миллионов долларов",
 "Ученые из Гонконга испытали сеть квантового шифрования протяженностью 150 км",
 "Трамп подписал закон, запрещающий ставки на войну и смерть на американских рынках прогнозов: отчет",
-"В Камбодже задержали северокорейца по делу о криптооперациях на $1,2 млрд"
+"В Камбодже задержали северокорейца по делу о криптооперациях на $1,2 млрд",
+"Минус 42% у биткоина и больше 7500 статей: каким 2026 год был для BeInCrypto"
 ],
-"last_source": "ForkLog",
+"last_source": "BeInCrypto",
 "posted": [
-{
-"title": "Парламент Франции принял бюджет на 2027 год без налога на свопы стейблкоинов",
-"summary": "Отдельный законопроект предусматривает налогообложение прибыли от свопов в определенные стейблкоины и обязывает предоставлять информацию о кошельках, если сумма активов, находящихся в личном хранении, превышает 50 000 евро.",
-"source": "Cointelegraph",
-"link": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"ts": 1797627267
-},
 {
 "title": "В Bittensor появился экстренный «тормоз» на случай квантовых атак",
 "summary": "Производящие блоки узлы в Bittensor перешли на постквантовый алгоритм подписи ML-DSA-44. Кошельки по умолчанию остались на классической криптографии, но их можно перевести на ML-DSA или Falcon. Если квантовые атаки станут практически осуществимыми, механизм управления сети сможет включить…",
@@ -2088,6 +2087,13 @@
 "source": "ForkLog",
 "link": "https://forklog.com/v-kambodzhe-zaderzhali-severokorejtsa-po-delu-o-kriptooperatsiyah-na-1-2-mlrd",
 "ts": 1798721381
+},
+{
+"title": "Минус 42% у биткоина и больше 7500 статей: каким 2026 год был для BeInCrypto",
+"summary": "Для рынка криптовалют 2026 год выдался тяжелым. Биткоин начинал его около $87 500, а провожает примерно у $51 000. В середине пути были квантовая паника, рекордный страх и ликвидации на десятки миллиардов долларов. Для BeInCrypto этот год получился одним из самых насыщенных. Мы получили несколько…",
+"source": "BeInCrypto",
+"link": "https://ru.beincrypto.com/beincrypto-itogi-2026/",
+"ts": 1798748469
 }
 ]
 }
