@@ -1819,10 +1819,31 @@
 "https://forklog.com/news/ai/ssha-nazvali-kriptograficheskie-algoritmy-kotorye-nuzhno-zamenit-iz-za-novyh-issledovanij-ii",
 "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://ru.beincrypto.com/beincrypto-itogi-2026/"
+"https://ru.beincrypto.com/beincrypto-itogi-2026/",
+"https://forklog.com/dzhastin-drejk-v-tretij-raz-za-mesyats-prizval-vyvesti-sredstva-iz-tornado-cash",
+"https://forklog.com/mask-zayavil-o-prevoshodstve-grok-5-nad-drugimi-ii-modelyami-v-inzhenernyh-zadachah",
+"https://forklog.com/news/bitkoin-koshelek-bither-prekratit-rabotu-posle-bolee-chem-desyati-let-razrabotki",
+"https://forklog.com/news/ai/smi-ukazali-na-zavisimost-kitaya-ot-zarubezhnyh-tehnologij-v-proizvodstve-chipov",
+"https://forklog.com/base-vozglavila-rejting-l2-setej-ethereum-po-chislu-tranzaktsij",
+"https://forklog.com/news/ai/kitajskij-konkurent-nvidia-predstavil-videokarty-s-96-gb-i-192-gb-pamyati",
+"https://bits.media/ii-dominirovanie-zhestkoe-regulirovanie-mir-vo-vsem-mire-i-bitkoin-nizhe-40-000-chego-my-vse-zhdem-o/",
+"https://ru.beincrypto.com/ironiya-sudby-oshibki-investorov/",
+"https://ru.beincrypto.com/pentoshi-ushel-v-ii/",
+"https://ru.beincrypto.com/bitkoinery-kvantovaya-panika-ironiya/",
+"https://ru.beincrypto.com/ai-agents-crypto-wallet-security-2027/",
+"https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers",
+"https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026",
+"https://decrypt.co/385228/crypto-crystal-ball-2027-will-congress-ever-pass-clarity-act",
+"https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ],
 "recent_titles": [
-"Квантовый налог: рынок оценил биткоин по готовности к будущему",
 "Регуляторы Великобритании планируют ввести постоянный режим для токенизированных ценных бумаг к 2028 году",
 "Кибератаки затронули поставщиков Tesla и Apple",
 "Лучший день биткоина за 10 месяцев: отскоку не хватает ликвидности",
@@ -1881,17 +1902,11 @@
 "Ученые из Гонконга испытали сеть квантового шифрования протяженностью 150 км",
 "Трамп подписал закон, запрещающий ставки на войну и смерть на американских рынках прогнозов: отчет",
 "В Камбодже задержали северокорейца по делу о криптооперациях на $1,2 млрд",
-"Минус 42% у биткоина и больше 7500 статей: каким 2026 год был для BeInCrypto"
+"Минус 42% у биткоина и больше 7500 статей: каким 2026 год был для BeInCrypto",
+"Биткоин начинает 2027 год с цены ниже 50 000 долларов, а экономист предупреждает об уже известных рисках"
 ],
-"last_source": "BeInCrypto",
+"last_source": "Cointelegraph",
 "posted": [
-{
-"title": "В Bittensor появился экстренный «тормоз» на случай квантовых атак",
-"summary": "Производящие блоки узлы в Bittensor перешли на постквантовый алгоритм подписи ML-DSA-44. Кошельки по умолчанию остались на классической криптографии, но их можно перевести на ML-DSA или Falcon. Если квантовые атаки станут практически осуществимыми, механизм управления сети сможет включить…",
-"source": "ForkLog",
-"link": "https://forklog.com/v-bittensor-poyavilsya-ekstrennyj-tormoz-na-sluchaj-kvantovyh-atak",
-"ts": 1797675913
-},
 {
 "title": "Легализация криптовалюты в России: итоги 2026 года и что ждет инвесторов",
 "summary": "В 2026 году в России приняли первый закон о криптовалюте, открыли реестры посредников и запустили биржевые торги биткоином за рубли. Многолетний спор о том, запрещать криптовалюту или легализовать, закончился. Но легализация пришла вместе с жесткими рамками — лимитами, закрытым контуром и концом…",
@@ -2094,6 +2109,13 @@
 "source": "BeInCrypto",
 "link": "https://ru.beincrypto.com/beincrypto-itogi-2026/",
 "ts": 1798748469
+},
+{
+"title": "Биткоин начинает 2027 год с цены ниже 50 000 долларов, а экономист предупреждает об уже известных рисках",
+"summary": "Биткоин упал ниже 50 000 $ всего за несколько часов до конца 2026 года, закрыв год с понижением на 43,6 % после потери 17,2 % только в декабре.",
+"source": "Cointelegraph",
+"link": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"ts": 1798809625
 }
 ]
 }
