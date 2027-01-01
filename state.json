@@ -1841,10 +1841,15 @@
 "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers",
 "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026",
 "https://decrypt.co/385228/crypto-crystal-ball-2027-will-congress-ever-pass-clarity-act",
-"https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+"https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://forklog.com/exclusive/slomannoe-lego-komu-teper-nuzhen-defi",
+"https://ru.beincrypto.com/prognoz-bitkoina-2027-finam-bks/",
+"https://ru.beincrypto.com/bingx-unwrap-the-future-2027/",
+"https://ru.beincrypto.com/pentagon-iranskaya-kriptovalyuta-voennym/",
+"https://ru.beincrypto.com/glavnye-sobytiya-kriptoindustrii-2026/",
+"https://ru.beincrypto.com/binance-predosterezhenie-iphone-safari/"
 ],
 "recent_titles": [
-"Регуляторы Великобритании планируют ввести постоянный режим для токенизированных ценных бумаг к 2028 году",
 "Кибератаки затронули поставщиков Tesla и Apple",
 "Лучший день биткоина за 10 месяцев: отскоку не хватает ликвидности",
 "BlackRock, Coinbase и Galaxy поддерживают план квантовой защиты Биткоина",
@@ -1903,17 +1908,11 @@
 "Трамп подписал закон, запрещающий ставки на войну и смерть на американских рынках прогнозов: отчет",
 "В Камбодже задержали северокорейца по делу о криптооперациях на $1,2 млрд",
 "Минус 42% у биткоина и больше 7500 статей: каким 2026 год был для BeInCrypto",
-"Биткоин начинает 2027 год с цены ниже 50 000 долларов, а экономист предупреждает об уже известных рисках"
+"Биткоин начинает 2027 год с цены ниже 50 000 долларов, а экономист предупреждает об уже известных рисках",
+"Binance опубликовала важное предупреждение о безопасности для пользователей iPhone"
 ],
-"last_source": "Cointelegraph",
+"last_source": "BeInCrypto",
 "posted": [
-{
-"title": "Легализация криптовалюты в России: итоги 2026 года и что ждет инвесторов",
-"summary": "В 2026 году в России приняли первый закон о криптовалюте, открыли реестры посредников и запустили биржевые торги биткоином за рубли. Многолетний спор о том, запрещать криптовалюту или легализовать, закончился. Но легализация пришла вместе с жесткими рамками — лимитами, закрытым контуром и концом…",
-"source": "BeInCrypto",
-"link": "https://ru.beincrypto.com/kriptovalyuta-v-rossii-itogi-2026/",
-"ts": 1797694802
-},
 {
 "title": "Base и Arbitrum стремятся сделать ваш криптокошелек квантовоустойчивым к 2027 году",
 "summary": "Сети масштабирования Ethereum Base и Arbitrum стремятся внедрить обновления, устойчивые к квантовым вычислениям. Вот как сети подходят к этому вопросу.",
@@ -2116,6 +2115,13 @@
 "source": "Cointelegraph",
 "link": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "ts": 1798809625
+},
+{
+"title": "Binance опубликовала важное предупреждение о безопасности для пользователей iPhone",
+"summary": "Предупреждение Binance для пользователей iPhone касается d0wnp0ur — атаки через Safari, которая угрожает сессиям входа. Узнайте, кто находится в зоне риска и как защититься.",
+"source": "BeInCrypto",
+"link": "https://ru.beincrypto.com/binance-predosterezhenie-iphone-safari/",
+"ts": 1798839112
 }
 ]
 }
