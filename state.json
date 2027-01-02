@@ -1847,10 +1847,30 @@
 "https://ru.beincrypto.com/bingx-unwrap-the-future-2027/",
 "https://ru.beincrypto.com/pentagon-iranskaya-kriptovalyuta-voennym/",
 "https://ru.beincrypto.com/glavnye-sobytiya-kriptoindustrii-2026/",
-"https://ru.beincrypto.com/binance-predosterezhenie-iphone-safari/"
+"https://ru.beincrypto.com/binance-predosterezhenie-iphone-safari/",
+"https://bits.media/doplata-za-khranenie-steyblkoinov-perestaet-deystvovat-v-ssha/",
+"https://bits.media/vlasti-ssha-nashli-primenenie-konfiskovannym-u-irana-475-mln-usdt/",
+"https://ru.beincrypto.com/bitcoin-price-crash-us-israel-iran-2027/",
+"https://ru.beincrypto.com/kity-skupayut-hype-60-mln/",
+"https://ru.beincrypto.com/vzlomy-i-moshenniki-2026-hronika/",
+"https://ru.beincrypto.com/worldcoin-komanda-prodala-wld/",
+"https://ru.beincrypto.com/dzhastin-san-upustil-anthropic/",
+"https://ru.beincrypto.com/prognoz-ethereum-2027-finam-bks/",
+"https://ru.beincrypto.com/alatau-defi-ii-agenty-2027/",
+"https://ru.beincrypto.com/kladbishche-kriptoproektov-24-proekta/",
+"https://ru.beincrypto.com/zakon-o-kriptovalyute-rossiya-2027/",
+"https://ru.beincrypto.com/shortist-zcash-likvidaciya-novyj-short/",
+"https://ru.beincrypto.com/pokupatel-dna-bitkoina-long-eth/",
+"https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026",
+"https://decrypt.co/385787/is-your-bitcoin-exposed-quantum-computers-how-to-check",
+"https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback",
+"https://bits.media/artur-kheys-rasprodal-vsyu-kriptovalyutu/"
 ],
 "recent_titles": [
-"Кибератаки затронули поставщиков Tesla и Apple",
 "Лучший день биткоина за 10 месяцев: отскоку не хватает ликвидности",
 "BlackRock, Coinbase и Galaxy поддерживают план квантовой защиты Биткоина",
 "BlackRock и Fidelity поддерживают план по защите Биткоина от квантовых атак",
@@ -1909,17 +1929,11 @@
 "В Камбодже задержали северокорейца по делу о криптооперациях на $1,2 млрд",
 "Минус 42% у биткоина и больше 7500 статей: каким 2026 год был для BeInCrypto",
 "Биткоин начинает 2027 год с цены ниже 50 000 долларов, а экономист предупреждает об уже известных рисках",
-"Binance опубликовала важное предупреждение о безопасности для пользователей iPhone"
+"Binance опубликовала важное предупреждение о безопасности для пользователей iPhone",
+"Артур Хейс распродал всю криптовалюту"
 ],
-"last_source": "BeInCrypto",
+"last_source": "Bits.media",
 "posted": [
-{
-"title": "Base и Arbitrum стремятся сделать ваш криптокошелек квантовоустойчивым к 2027 году",
-"summary": "Сети масштабирования Ethereum Base и Arbitrum стремятся внедрить обновления, устойчивые к квантовым вычислениям. Вот как сети подходят к этому вопросу.",
-"source": "Decrypt",
-"link": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
-"ts": 1797710406
-},
 {
 "title": "Биткоин-майнеры обеспечили себе в Техасе доступ к энергомощностям на 9,7 ГВт",
 "summary": "Действующие и бывшие биткоин-майнинговые компании получили подтверждение статуса базовой нагрузки (Base Load) для проектов общей мощностью около 9,7 ГВт в Техасе. Это произошло в рамках первой масштабной проверки заявок на подключение крупных потребителей электроэнергии, сообщает TheEnergyMag.",
@@ -2122,6 +2136,13 @@
 "source": "BeInCrypto",
 "link": "https://ru.beincrypto.com/binance-predosterezhenie-iphone-safari/",
 "ts": 1798839112
+},
+{
+"title": "Артур Хейс распродал всю криптовалюту",
+"summary": "Сооснователь биржи BitMEX и инвестфонда Maelstrom Артур Хейс (Arthur Hayes) полностью распродал свой криптовалютный портфель и вложил средства в краткосрочные казначейские облигации США. Такой шаг он объяснил эскалацией конфликта между США и Ираном.",
+"source": "Bits.media",
+"link": "https://bits.media/artur-kheys-rasprodal-vsyu-kriptovalyutu/",
+"ts": 1798890756
 }
 ]
 }
